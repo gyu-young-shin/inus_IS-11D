@@ -1,0 +1,923 @@
+
+
+
+78K0R Assembler V1.91                                                                                    Date: 7 Apr 2022 Page:   1
+
+
+
+Command:  -cf100le -yC:\Program Files (x86)\Renesas Electronics\CS+\CACX\Device\RL78\Devicefile DefaultBuild\eel_descriptor.asm -_ms
+          goff -iSource -pDefaultBuild -oDefaultBuild -zs
+Para-file:
+In-file:  DefaultBuild\eel_descriptor.asm
+Obj-file: DefaultBuild\eel_descriptor.rel
+Prn-file: DefaultBuild\eel_descriptor.prn
+
+      Assemble list
+
+ ALNO  STNO ADRS   OBJECT   M I  SOURCE STATEMENT
+
+    1     1                      ; 78K0R C Compiler V2.71 Assembler Source        Date: 7 Apr 2022 Time:15:34:34
+    2     2                      
+    3     3                      ; Command   : -cf100le -yC:\Program Files (x86)\Renesas Electronics\CS+\CACX\De
+    4     4                      ;             vice\RL78\Devicefile Source\smprl78\C\eel_descriptor.c -oDefaultB
+    5     5                      ;             uild -_msgoff -qx2 -iSource -iSource\smprl78\C -iSource\incrl78 -
+    6     6                      ;             iSource -iSource\smprl78 -zpn -mm -mi0 -aDefaultBuild -no -xDefau
+    7     7                      ;             ltBuild -g2
+    8     8                      ; In-file   : Source\smprl78\C\eel_descriptor.c
+    9     9                      ; Asm-file  : DefaultBuild\eel_descriptor.asm
+   10    10                      ; Para-file : 
+   11    11                      
+   12    12                      $PROCESSOR(F100LE)
+   13    13                      $DEBUG
+   14    14                      $NODEBUGA
+   15    15                      $KANJICODE NONE
+   16    16                      $TOL_INF        03FH, 0271H, 00H, 04000H, 00H, 00H, 00H
+   17    17                      
+   18    18                      $DGS    FIL_NAM, .file,         03EH,   0FFFEH, 03FH,   067H,   01H,    00H
+   19    19                      $DGS    AUX_FIL, eel_descriptor.c
+   20    20                      $DGS    MOD_NAM, EEL_DESCRIPTOR,        00H,    0FFFEH, 00H,    077H,   00H,    00H
+   21    21                      $DGS    SEC_NAM, @@BITS,        U,      U,      00H,    078H,   00H,    00H
+   22    22                      $DGS    SEC_NAM, @@CNST,        U,      U,      00H,    078H,   00H,    00H
+   23    23                      $DGS    SEC_NAM, @@R_INIT,      U,      U,      00H,    078H,   00H,    00H
+   24    24                      $DGS    SEC_NAM, @@INIT,        U,      U,      00H,    078H,   00H,    00H
+   25    25                      $DGS    SEC_NAM, @@DATA,        U,      U,      00H,    078H,   00H,    00H
+   26    26                      $DGS    SEC_NAM, @@R_INIS,      U,      U,      00H,    078H,   00H,    00H
+   27    27                      $DGS    SEC_NAM, @@INIS,        U,      U,      00H,    078H,   00H,    00H
+   28    28                      $DGS    SEC_NAM, @@DATS,        U,      U,      00H,    078H,   00H,    00H
+   29    29                      $DGS    SEC_NAM, EEL_CNST,      U,      U,      00H,    078H,   00H,    00H
+   30    30                      $DGS    SEC_NAM, @@RLINIT,      U,      U,      00H,    078H,   00H,    00H
+   31    31                      $DGS    SEC_NAM, @@INITL,       U,      U,      00H,    078H,   00H,    00H
+   32    32                      $DGS    SEC_NAM, @@DATAL,       U,      U,      00H,    078H,   00H,    00H
+   33    33                      $DGS    SEC_NAM, @@CALT,        U,      U,      00H,    078H,   00H,    00H
+   34    34                      $DGS    SEC_NAM, @@CODE,        U,      U,      00H,    078H,   00H,    00H
+   35    35                      $DGS    SEC_NAM, @@CODEL,       U,      U,      00H,    078H,   00H,    00H
+   36    36                      $DGS    SEC_NAM, @@BASE,        U,      U,      00H,    078H,   00H,    00H
+   37    37                      $DGS    STA_SYM, _D_Stack,      U,      U,      0CH,    03H,    00H,    00H
+   38    38                      $DGS    STA_SYM, _NZPhaseDB,    U,      U,      0500CH, 03H,    01H,    03H
+   39    39                      $DGS    AUX_STR, 00H,           00H,    04H,    04H,    00H,    00H,    00H,    00H
+   40    40                      $DGS    STA_SYM, _RearLocation, U,      U,      0500EH, 03H,    01H,    03H
+   41    41                      $DGS    AUX_STR, 00H,           00H,    0EH,    07H,    00H,    00H,    00H,    00H
+   42    42                      $DGS    STA_SYM, _FrontLocation,        U,      U,      0500EH, 03H,    01H,    03H
+   43    43                      $DGS    AUX_STR, 00H,           00H,    0EH,    07H,    00H,    00H,    00H,    00H
+   44    44                      $DGS    STA_SYM, _WidRearLocation,      U,      U,      0500EH, 03H,    01H,    03H
+   45    45                      $DGS    AUX_STR, 00H,           00H,    0EH,    07H,    00H,    00H,    00H,    00H
+   46    46                      $DGS    STA_SYM, _RearMLocation,        U,      U,      0500EH, 03H,    01H,    03H
+   47    47                      $DGS    AUX_STR, 00H,           00H,    014H,   0AH,    00H,    00H,    00H,    00H
+   48    48                      $DGS    STA_SYM, _FrontMLocation,       U,      U,      0500EH, 03H,    01H,    03H
+   49    49                      $DGS    AUX_STR, 00H,           00H,    014H,   0AH,    00H,    00H,    00H,    00H
+   50    50                      $DGS    STA_SYM, _WidRearMLocation,     U,      U,      0500EH, 03H,    01H,    03H
+   51    51                      $DGS    AUX_STR, 00H,           00H,    014H,   0AH,    00H,    00H,    00H,    00H
+   52    52                      $DGS    STA_SYM, _FVPhaseDB,    U,      U,      0500CH, 03H,    01H,    03H
+   53    53                      $DGS    AUX_STR, 00H,           00H,    04H,    04H,    00H,    00H,    00H,    00H
+   54    54                      $DGS    STA_SYM, _DT_FVRLocation,       U,      U,      0500EH, 03H,    01H,    03H
+   55    55                      $DGS    AUX_STR, 00H,           00H,    0EH,    07H,    00H,    00H,    00H,    00H
+   56    56                      $DGS    STA_SYM, _DT_FVFLocation,       U,      U,      0500EH, 03H,    01H,    03H
+   57    57                      $DGS    AUX_STR, 00H,           00H,    0CH,    06H,    00H,    00H,    00H,    00H
+   58    58                      $DGS    STA_SYM, _DT_FVWLocation,       U,      U,      0500EH, 03H,    01H,    03H
+   59    59                      $DGS    AUX_STR, 00H,           00H,    0CH,    06H,    00H,    00H,    00H,    00H
+   60    60                      $DGS    STA_SYM, _DT_AdcChannel,        U,      U,      0500CH, 03H,    01H,    03H
+   61    61                      $DGS    AUX_STR, 00H,           00H,    03H,    03H,    00H,    00H,    00H,    00H
+   62    62                      $DGS    STA_SYM, _DT_WtParametor,       U,      U,      0500EH, 03H,    01H,    03H
+   63    63                      $DGS    AUX_STR, 00H,           00H,    0DCH,   06EH,   00H,    00H,    00H,    00H
+   64    64                      $DGS    STA_SYM, _DT_WtSetTemp, U,      U,      0500EH, 03H,    01H,    03H
+   65    65                      $DGS    AUX_STR, 00H,           00H,    0AH,    05H,    00H,    00H,    00H,    00H
+   66    66                      $DGS    STA_SYM, _DT_SsSetTemp, U,      U,      0500EH, 03H,    01H,    03H
+   67    67                      $DGS    AUX_STR, 00H,           00H,    0AH,    05H,    00H,    00H,    00H,    00H
+   68    68                      $DGS    STA_SYM, _DT_DYFan,     U,      U,      0500CH, 03H,    01H,    03H
+   69    69                      $DGS    AUX_STR, 00H,           00H,    02H,    02H,    00H,    00H,    00H,    00H
+   70    70                      $DGS    STA_SYM, _DT_DYHeat_Turbo,      U,      U,      0500CH, 03H,    01H,    03H
+   71    71                      $DGS    AUX_STR, 00H,           00H,    06H,    06H,    00H,    00H,    00H,    00H
+   72    72                      $DGS    STA_SYM, _DT_DYHeat_Soft,       U,      U,      0500CH, 03H,    01H,    03H
+   73    73                      $DGS    AUX_STR, 00H,           00H,    06H,    06H,    00H,    00H,    00H,    00H
+   74    74                      $DGS    STA_SYM, _DRYPhaseDB,   U,      U,      0500CH, 03H,    01H,    03H
+   75    75                      $DGS    AUX_STR, 00H,           00H,    04H,    04H,    00H,    00H,    00H,    00H
+   76    76                      $DGS    STA_SYM, _DryLocation,  U,      U,      0500EH, 03H,    01H,    03H
+   77    77                      $DGS    AUX_STR, 00H,           00H,    0AH,    05H,    00H,    00H,    00H,    00H
+   78    78                      $DGS    STA_SYM, _DT_EepBlockInit,      U,      U,      0500CH, 03H,    01H,    03H
+   79    79                      $DGS    AUX_STR, 00H,           00H,    011H,   011H,   00H,    00H,    00H,    00H
+   80    80                      $DGS    GLV_SYM, _eel_descriptor,       U,      U,      0D00CH, 026H,   01H,    03H
+   81    81                      $DGS    AUX_STR, 00H,           00H,    012H,   012H,   00H,    00H,    00H,    00H
+   82    82                      $DGS    GLV_SYM, _eel_internal_cfg_cau08,       U,      U,      0D00CH, 026H,   01H,    03H
+   83    83                      $DGS    AUX_STR, 00H,           00H,    01H,    01H,    00H,    00H,    00H,    00H
+   84    84                      
+   85    85                              PUBLIC  _eel_descriptor
+   86    86                              PUBLIC  _eel_internal_cfg_cau08
+   87    87        (FEF00)       _D_Stack        EQU     0FEF00H
+   88    88                      
+   89    89 -----                @@BITS  BSEG
+   90    90                      
+   91    91 -----                @@CNST  CSEG    MIRRORP
+   92    92 00000  0A            _NZPhaseDB:     DB      0AH     ; 10
+   93    93 00001  0C                    DB      0CH     ; 12
+   94    94 00002  05                    DB      05H     ; 5
+   95    95 00003  03                    DB      03H     ; 3
+   96    96 00004  E803          _RearLocation:  DW      03E8H   ; 1000
+   97    97 00006  E605                  DW      05E6H   ; 1510
+   98    98 00008  3606                  DW      0636H   ; 1590
+   99    99 0000A  8606                  DW      0686H   ; 1670
+  100   100 0000C  D606                  DW      06D6H   ; 1750
+  101   101 0000E  2607                  DW      0726H   ; 1830
+  102   102 00010  3408                  DW      0834H   ; 2100
+  103   103 00012  E803          _FrontLocation: DW      03E8H   ; 1000
+  104   104 00014  E605                  DW      05E6H   ; 1510
+  105   105 00016  3606                  DW      0636H   ; 1590
+  106   106 00018  8606                  DW      0686H   ; 1670
+  107   107 0001A  D606                  DW      06D6H   ; 1750
+  108   108 0001C  2607                  DW      0726H   ; 1830
+  109   109 0001E  3408                  DW      0834H   ; 2100
+  110   110 00020  E803          _WidRearLocation:       DW      03E8H   ; 1000
+  111   111 00022  E605                  DW      05E6H   ; 1510
+  112   112 00024  3606                  DW      0636H   ; 1590
+  113   113 00026  8606                  DW      0686H   ; 1670
+  114   114 00028  D606                  DW      06D6H   ; 1750
+  115   115 0002A  2607                  DW      0726H   ; 1830
+  116   116 0002C  3408                  DW      0834H   ; 2100
+  117   117 0002E  DC05          _RearMLocation: DW      05DCH   ; 1500
+  118   118 00030  5E06                  DW      065EH   ; 1630
+  119   119 00032  F005                  DW      05F0H   ; 1520
+  120   120 00034  7C06                  DW      067CH   ; 1660
+  121   121 00036  4006                  DW      0640H   ; 1600
+  122   122 00038  CC06                  DW      06CCH   ; 1740
+  123   123 0003A  9006                  DW      0690H   ; 1680
+  124   124 0003C  1C07                  DW      071CH   ; 1820
+  125   125 0003E  E006                  DW      06E0H   ; 1760
+  126   126 00040  6C07                  DW      076CH   ; 1900
+  127   127 00042  A005          _FrontMLocation:        DW      05A0H   ; 1440
+  128   128 00044  2C06                  DW      062CH   ; 1580
+  129   129 00046  F005                  DW      05F0H   ; 1520
+  130   130 00048  7C06                  DW      067CH   ; 1660
+  131   131 0004A  4006                  DW      0640H   ; 1600
+  132   132 0004C  CC06                  DW      06CCH   ; 1740
+  133   133 0004E  9006                  DW      0690H   ; 1680
+  134   134 00050  1C07                  DW      071CH   ; 1820
+  135   135 00052  E006                  DW      06E0H   ; 1760
+  136   136 00054  6C07                  DW      076CH   ; 1900
+  137   137 00056  A005          _WidRearMLocation:      DW      05A0H   ; 1440
+  138   138 00058  2C06                  DW      062CH   ; 1580
+  139   139 0005A  F005                  DW      05F0H   ; 1520
+  140   140 0005C  7C06                  DW      067CH   ; 1660
+  141   141 0005E  4006                  DW      0640H   ; 1600
+  142   142 00060  CC06                  DW      06CCH   ; 1740
+  143   143 00062  9006                  DW      0690H   ; 1680
+  144   144 00064  1C07                  DW      071CH   ; 1820
+  145   145 00066  E006                  DW      06E0H   ; 1760
+  146   146 00068  6C07                  DW      076CH   ; 1900
+  147   147 0006A  90            _FVPhaseDB:     DB      090H    ; 144
+  148   148 0006B  C0                    DB      0C0H    ; 192
+  149   149 0006C  60                    DB      060H    ; 96
+  150   150 0006D  30                    DB      030H    ; 48
+  151   151 0006E  5406          _DT_FVRLocation:        DW      0654H   ; 1620
+  152   152 00070  4E07                  DW      074EH   ; 1870
+  153   153 00072  8007                  DW      0780H   ; 1920
+  154   154 00074  BC07                  DW      07BCH   ; 1980
+  155   155 00076  F807                  DW      07F8H   ; 2040
+  156   156 00078  4808                  DW      0848H   ; 2120
+  157   157 0007A  8E08                  DW      088EH   ; 2190
+  158   158 0007C  5406          _DT_FVFLocation:        DW      0654H   ; 1620
+  159   159 0007E  6405                  DW      0564H   ; 1380
+  160   160 00080  5005                  DW      0550H   ; 1360
+  161   161 00082  3205                  DW      0532H   ; 1330
+  162   162 00084  F604                  DW      04F6H   ; 1270
+  163   163 00086  CE04                  DW      04CEH   ; 1230
+  164   164 00088  5406          _DT_FVWLocation:        DW      0654H   ; 1620
+  165   165 0008A  BA09                  DW      09BAH   ; 2490
+  166   166 0008C  EC09                  DW      09ECH   ; 2540
+  167   167 0008E  500A                  DW      0A50H   ; 2640
+  168   168 00090  820A                  DW      0A82H   ; 2690
+  169   169 00092  040B                  DW      0B04H   ; 2820
+  170   170 00094  00            _DT_AdcChannel: DB      00H     ; 0
+  171   171 00095  01                    DB      01H     ; 1
+  172   172 00096  02                    DB      02H     ; 2
+  173   173 00097  00                    DB      (1)
+  174   174 00098  0000          _DT_WtParametor:        DW      00H     ; 0
+  175   175 0009A  0000                  DW      00H     ; 0
+  176   176 0009C  0000                  DW      00H     ; 0
+  177   177 0009E  0000                  DW      00H     ; 0
+  178   178 000A0  0000                  DW      00H     ; 0
+  179   179 000A2  0000                  DW      00H     ; 0
+  180   180 000A4  0000                  DW      00H     ; 0
+  181   181 000A6  0000                  DW      00H     ; 0
+  182   182 000A8  0000                  DW      00H     ; 0
+  183   183 000AA  0000                  DW      00H     ; 0
+  184   184 000AC  0000                  DW      00H     ; 0
+  185   185 000AE  0000                  DW      00H     ; 0
+  186   186 000B0  0000                  DW      00H     ; 0
+  187   187 000B2  0000                  DW      00H     ; 0
+  188   188 000B4  0000                  DW      00H     ; 0
+  189   189 000B6  0000                  DW      00H     ; 0
+  190   190 000B8  0000                  DW      00H     ; 0
+  191   191 000BA  0000                  DW      00H     ; 0
+  192   192 000BC  0000                  DW      00H     ; 0
+  193   193 000BE  0000                  DW      00H     ; 0
+  194   194 000C0  C800                  DW      0C8H    ; 200
+  195   195 000C2  CD00                  DW      0CDH    ; 205
+  196   196 000C4  DC00                  DW      0DCH    ; 220
+  197   197 000C6  E100                  DW      0E1H    ; 225
+  198   198 000C8  EB00                  DW      0EBH    ; 235
+  199   199 000CA  F000                  DW      0F0H    ; 240
+  200   200 000CC  FA00                  DW      0FAH    ; 250
+  201   201 000CE  FF00                  DW      0FFH    ; 255
+  202   202 000D0  0901                  DW      0109H   ; 265
+  203   203 000D2  0E01                  DW      010EH   ; 270
+  204   204 000D4  1801                  DW      0118H   ; 280
+  205   205 000D6  1D01                  DW      011DH   ; 285
+  206   206 000D8  2201                  DW      0122H   ; 290
+  207   207 000DA  2701                  DW      0127H   ; 295
+  208   208 000DC  3101                  DW      0131H   ; 305
+  209   209 000DE  3601                  DW      0136H   ; 310
+  210   210 000E0  4001                  DW      0140H   ; 320
+  211   211 000E2  4501                  DW      0145H   ; 325
+  212   212 000E4  4A01                  DW      014AH   ; 330
+  213   213 000E6  5401                  DW      0154H   ; 340
+  214   214 000E8  5901                  DW      0159H   ; 345
+  215   215 000EA  5E01                  DW      015EH   ; 350
+  216   216 000EC  6301                  DW      0163H   ; 355
+  217   217 000EE  6801                  DW      0168H   ; 360
+  218   218 000F0  6D01                  DW      016DH   ; 365
+  219   219 000F2  7201                  DW      0172H   ; 370
+  220   220 000F4  7C01                  DW      017CH   ; 380
+  221   221 000F6  8601                  DW      0186H   ; 390
+  222   222 000F8  8B01                  DW      018BH   ; 395
+  223   223 000FA  9001                  DW      0190H   ; 400
+  224   224 000FC  9501                  DW      0195H   ; 405
+  225   225 000FE  9A01                  DW      019AH   ; 410
+  226   226 00100  A401                  DW      01A4H   ; 420
+  227   227 00102  A901                  DW      01A9H   ; 425
+  228   228 00104  AE01                  DW      01AEH   ; 430
+  229   229 00106  B801                  DW      01B8H   ; 440
+  230   230 00108  BD01                  DW      01BDH   ; 445
+  231   231 0010A  C701                  DW      01C7H   ; 455
+  232   232 0010C  CC01                  DW      01CCH   ; 460
+  233   233 0010E  D601                  DW      01D6H   ; 470
+  234   234 00110  DB01                  DW      01DBH   ; 475
+  235   235 00112  E001                  DW      01E0H   ; 480
+  236   236 00114  E501                  DW      01E5H   ; 485
+  237   237 00116  EA01                  DW      01EAH   ; 490
+  238   238 00118  EF01                  DW      01EFH   ; 495
+  239   239 0011A  F401                  DW      01F4H   ; 500
+  240   240 0011C  F901                  DW      01F9H   ; 505
+  241   241 0011E  FE01                  DW      01FEH   ; 510
+  242   242 00120  0802                  DW      0208H   ; 520
+  243   243 00122  0D02                  DW      020DH   ; 525
+  244   244 00124  1702                  DW      0217H   ; 535
+  245   245 00126  1C02                  DW      021CH   ; 540
+  246   246 00128  2602                  DW      0226H   ; 550
+  247   247 0012A  3002                  DW      0230H   ; 560
+  248   248 0012C  3A02                  DW      023AH   ; 570
+  249   249 0012E  3F02                  DW      023FH   ; 575
+  250   250 00130  4902                  DW      0249H   ; 585
+  251   251 00132  4E02                  DW      024EH   ; 590
+  252   252 00134  4E02                  DW      024EH   ; 590
+  253   253 00136  5302                  DW      0253H   ; 595
+  254   254 00138  5802                  DW      0258H   ; 600
+  255   255 0013A  5D02                  DW      025DH   ; 605
+  256   256 0013C  6202                  DW      0262H   ; 610
+  257   257 0013E  6702                  DW      0267H   ; 615
+  258   258 00140  6C02                  DW      026CH   ; 620
+  259   259 00142  7102                  DW      0271H   ; 625
+  260   260 00144  7602                  DW      0276H   ; 630
+  261   261 00146  7B02                  DW      027BH   ; 635
+  262   262 00148  8502                  DW      0285H   ; 645
+  263   263 0014A  8502                  DW      0285H   ; 645
+  264   264 0014C  8A02                  DW      028AH   ; 650
+  265   265 0014E  8A02                  DW      028AH   ; 650
+  266   266 00150  8A02                  DW      028AH   ; 650
+  267   267 00152  9402                  DW      0294H   ; 660
+  268   268 00154  9402                  DW      0294H   ; 660
+  269   269 00156  9402                  DW      0294H   ; 660
+  270   270 00158  9402                  DW      0294H   ; 660
+  271   271 0015A  9402                  DW      0294H   ; 660
+  272   272 0015C  9402                  DW      0294H   ; 660
+  273   273 0015E  9402                  DW      0294H   ; 660
+  274   274 00160  9E02                  DW      029EH   ; 670
+  275   275 00162  9E02                  DW      029EH   ; 670
+  276   276 00164  9E02                  DW      029EH   ; 670
+  277   277 00166  9E02                  DW      029EH   ; 670
+  278   278 00168  9E02                  DW      029EH   ; 670
+  279   279 0016A  9E02                  DW      029EH   ; 670
+  280   280 0016C  A802                  DW      02A8H   ; 680
+  281   281 0016E  A802                  DW      02A8H   ; 680
+  282   282 00170  A802                  DW      02A8H   ; 680
+  283   283 00172  A802                  DW      02A8H   ; 680
+  284   284 00174  0000          _DT_WtSetTemp:  DW      00H     ; 0
+  285   285 00176  4A01                  DW      014AH   ; 330
+  286   286 00178  6801                  DW      0168H   ; 360
+  287   287 0017A  8B01                  DW      018BH   ; 395
+  288   288 0017C  3200                  DW      032H    ; 50
+  289   289 0017E  0000          _DT_SsSetTemp:  DW      00H     ; 0
+  290   290 00180  6301                  DW      0163H   ; 355
+  291   291 00182  8101                  DW      0181H   ; 385
+  292   292 00184  A701                  DW      01A7H   ; 423
+  293   293 00186  2701                  DW      0127H   ; 295
+  294   294 00188  32            _DT_DYFan:      DB      032H    ; 50
+  295   295 00189  64                    DB      064H    ; 100
+  296   296 0018A  00            _DT_DYHeat_Turbo:       DB      00H     ; 0
+  297   297 0018B  04                    DB      04H     ; 4
+  298   298 0018C  06                    DB      06H     ; 6
+  299   299 0018D  07                    DB      07H     ; 7
+  300   300 0018E  09                    DB      09H     ; 9
+  301   301 0018F  0B                    DB      0BH     ; 11
+  302   302 00190  00            _DT_DYHeat_Soft:        DB      00H     ; 0
+  303   303 00191  03                    DB      03H     ; 3
+  304   304 00192  05                    DB      05H     ; 5
+  305   305 00193  06                    DB      06H     ; 6
+  306   306 00194  07                    DB      07H     ; 7
+  307   307 00195  08                    DB      08H     ; 8
+  308   308 00196  0C            _DRYPhaseDB:    DB      0CH     ; 12
+  309   309 00197  06                    DB      06H     ; 6
+  310   310 00198  03                    DB      03H     ; 3
+  311   311 00199  09                    DB      09H     ; 9
+  312   312 0019A  E803          _DryLocation:   DW      03E8H   ; 1000
+  313   313 0019C  B004                  DW      04B0H   ; 1200
+  314   314 0019E  7805                  DW      0578H   ; 1400
+  315   315 001A0  4006                  DW      0640H   ; 1600
+  316   316 001A2  9E07                  DW      079EH   ; 1950
+  317   317 001A4  00            _DT_EepBlockInit:       DB      00H     ; 0
+  318   318 001A5  00                    DB      00H     ; 0
+  319   319 001A6  80                    DB      080H    ; 128
+  320   320 001A7  22                    DB      022H    ; 34
+  321   321 001A8  22                    DB      022H    ; 34
+  322   322 001A9  22                    DB      022H    ; 34
+  323   323 001AA  80                    DB      080H    ; 128
+  324   324 001AB  35                    DB      035H    ; 53
+  325   325 001AC  40                    DB      040H    ; 64
+  326   326 001AD  80                    DB      080H    ; 128
+  327   327 001AE  00                    DB      00H     ; 0
+  328   328 001AF  20                    DB      020H    ; 32
+  329   329 001B0  10                    DB      010H    ; 16
+  330   330 001B1  08                    DB      08H     ; 8
+  331   331 001B2  04                    DB      04H     ; 4
+  332   332 001B3  02                    DB      02H     ; 2
+  333   333 001B4  02                    DB      02H     ; 2
+  334   334 001B5  00                    DB      (1)
+  335   335                      
+  336   336 -----                @@R_INIT        CSEG    UNIT64KP
+  337   337                      
+  338   338 -----                @@INIT  DSEG    BASEP
+  339   339                      
+  340   340 -----                @@DATA  DSEG    BASEP
+  341   341                      
+  342   342 -----                @@R_INIS        CSEG    UNIT64KP
+  343   343                      
+  344   344 -----                @@INIS  DSEG    SADDRP
+  345   345                      
+  346   346 -----                @@DATS  DSEG    SADDRP
+  347   347                      
+  348   348 -----                EEL_CNST        CSEG    PAGE64KP
+  349   349 00000  10            _eel_descriptor:        DB      010H    ; 16
+  350   350 00001  01                    DB      01H     ; 1
+  351   351 00002  01                    DB      01H     ; 1
+  352   352 00003  01                    DB      01H     ; 1
+  353   353 00004  01                    DB      01H     ; 1
+  354   354 00005  01                    DB      01H     ; 1
+  355   355 00006  01                    DB      01H     ; 1
+  356   356 00007  01                    DB      01H     ; 1
+  357   357 00008  01                    DB      01H     ; 1
+  358   358 00009  01                    DB      01H     ; 1
+  359   359 0000A  01                    DB      01H     ; 1
+  360   360 0000B  01                    DB      01H     ; 1
+  361   361 0000C  01                    DB      01H     ; 1
+  362   362 0000D  01                    DB      01H     ; 1
+  363   363 0000E  01                    DB      01H     ; 1
+  364   364 0000F  01                    DB      01H     ; 1
+  365   365 00010  01                    DB      01H     ; 1
+  366   366 00011  00                    DB      00H     ; 0
+  367   367 00012  40            _eel_internal_cfg_cau08:        DB      040H    ; 64
+  368   368 00013  00                    DB      (1)
+  369   369                      
+  370   370 -----                @@RLINIT        CSEG    UNIT64KP
+  371   371                      
+  372   372 -----                @@INITL DSEG    UNIT64KP
+  373   373                      
+  374   374 -----                @@DATAL DSEG    UNIT64KP
+  375   375                      
+  376   376 -----                @@CALT  CSEG    CALLT0
+  377   377                      
+  378   378                      ; line    22
+  379   379                      ; line    23
+  380   380                      ; line    24
+  381   381                      ; line    25
+  382   382                      ; line    26
+  383   383                      ; line    27
+  384   384                      ; line    28
+  385   385                      ; line    39
+  386   386                      ; line    52
+  387   387                      ; line    59
+  388   388                      ; line    67
+  389   389                      ; line   101
+  390   390                      ; line   113
+  391   391                      ; line   122
+  392   392                      ; line   130
+  393   393                      ; line   135
+  394   394                      ; line   142
+  395   395                      ; line   143
+  396   396                      ; line    17
+  397   397                      ; line    27
+  398   398                      ; line    28
+  399   399                      ; line    29
+  400   400                      ; line    30
+  401   401                      ; line    31
+  402   402                      ; line    32
+  403   403                      ; line    37
+  404   404                      ; line    38
+  405   405                      ; line    39
+  406   406                      ; line    38
+  407   407                      ; line    39
+  408   408                      ; line    44
+  409   409                      ; line    45
+  410   410                      ; line    46
+  411   411                      ; line    47
+  412   412                      ; line    48
+  413   413                      ; line    49
+  414   414                      ; line    35
+  415   415                      ; line    36
+  416   416                      ; line    37
+  417   417                      ; line    38
+  418   418                      ; line    39
+  419   419                      ; line    40
+  420   420                      ; line    44
+  421   421                      ; line    51
+  422   422                      ; line    52
+  423   423                      ; line    53
+  424   424                      ; line    58
+  425   425                      ; line    59
+  426   426                      ; line    60
+  427   427                      ; line    64
+  428   428                      ; line    65
+  429   429                      ; line    66
+  430   430                      ; line    67
+  431   431                      ; line    68
+  432   432                      ; line    69
+  433   433                      ; line    70
+  434   434                      ; line    71
+  435   435                      ; line    72
+  436   436                      ; line    73
+  437   437                      ; line    74
+  438   438                      ; line    75
+  439   439                      ; line    76
+  440   440                      ; line   102
+  441   441                      ; line   103
+  442   442                      ; line   104
+  443   443                      ; line   105
+  444   444                      ; line   106
+  445   445                      ; line   107
+  446   446                      ; line   108
+  447   447                      ; line   112
+  448   448                      ; line   114
+  449   449                      ; line   115
+  450   450                      ; line   116
+  451   451                      ; line   118
+  452   452                      ; line   119
+  453   453                      ; line   120
+  454   454                      ; line   121
+  455   455                      ; line   122
+  456   456                      ; line   123
+  457   457                      ; line   124
+  458   458                      ; line   125
+  459   459                      ; line   126
+  460   460                      ; line   127
+  461   461                      ; line   128
+  462   462                      ; line   129
+  463   463                      ; line   130
+  464   464                      ; line   131
+  465   465                      ; line   132
+  466   466                      ; line   133
+  467   467                      ; line   134
+  468   468                      ; line   136
+  469   469                      ; line    32
+  470   470                      ; line    33
+  471   471                      ; line    38
+  472   472                      ; line    39
+  473   473                      ; line    40
+  474   474                      ; line    41
+  475   475                      ; line    44
+  476   476                      ; line    29
+  477   477                      ; line    30
+  478   478                      ; line    31
+  479   479                      ; line    32
+  480   480                      ; line    37
+  481   481                      ; line    38
+  482   482                      ; line    32
+  483   483                      ; line    33
+  484   484                      ; line    38
+  485   485                      ; line    39
+  486   486                      ; line    32
+  487   487                      ; line    33
+  488   488                      ; line    34
+  489   489                      ; line    35
+  490   490                      ; line    36
+  491   491                      ; line    37
+  492   492                      ; line    43
+  493   493                      ; line    44
+  494   494                      ; line    45
+  495   495                      ; line    46
+  496   496                      ; line    47
+  497   497                      ; line    48
+  498   498                      ; line    51
+  499   499                      ; line    56
+  500   500                      ; line    59
+  501   501                      ; line    84
+  502   502                      ; line    85
+  503   503                      ; line    86
+  504   504                      ; line    87
+  505   505                      ; line    88
+  506   506                      ; line    89
+  507   507                      ; line    90
+  508   508                      ; line    91
+  509   509                      ; line    92
+  510   510                      ; line    93
+  511   511                      ; line    98
+  512   512                      ; line    99
+  513   513                      ; line   100
+  514   514                      ; line   101
+  515   515                      ; line   102
+  516   516                      ; line   103
+  517   517                      ; line   104
+  518   518                      ; line   105
+  519   519                      ; line   106
+  520   520                      ; line   107
+  521   521                      ; line   108
+  522   522                      ; line   109
+  523   523                      ; line   110
+  524   524                      ; line   111
+  525   525                      ; line   112
+  526   526                      ; line   114
+  527   527                      ; line   115
+  528   528                      ; line   116
+  529   529                      ; line   117
+  530   530                      ; line   118
+  531   531                      ; line   119
+  532   532                      ; line   121
+  533   533                      ; line   127
+  534   534                      ; line   137
+  535   535                      ; line   138
+  536   536                      ; line    34
+  537   537                      ; line    35
+  538   538                      ; line    40
+  539   539                      ; line    41
+  540   540                      ; line    42
+  541   541                      ; line    43
+  542   542                      ; line    44
+  543   543                      ; line    51
+  544   544                      ; line    57
+  545   545                      ; line    58
+  546   546                      ; line    59
+  547   547                      ; line    60
+  548   548                      ; line    61
+  549   549                      ; line    62
+  550   550                      ; line    63
+  551   551                      ; line    93
+  552   552                      ; line    94
+  553   553                      ; line    95
+  554   554                      ; line    96
+  555   555                      ; line    97
+  556   556                      ; line    98
+  557   557                      ; line    99
+  558   558                      ; line   100
+  559   559                      ; line   101
+  560   560                      ; line   102
+  561   561                      ; line   104
+  562   562                      ; line   105
+  563   563                      ; line   112
+  564   564                      ; line   113
+  565   565                      ; line   114
+  566   566                      ; line   118
+  567   567                      ; line   119
+  568   568                      ; line   120
+  569   569                      ; line   121
+  570   570                      ; line   122
+  571   571                      ; line   123
+  572   572                      ; line   124
+  573   573                      ; line   125
+  574   574                      ; line   126
+  575   575                      ; line   127
+  576   576                      ; line   129
+  577   577                      ; line   130
+  578   578                      ; line   131
+  579   579                      ; line   132
+  580   580                      ; line   133
+  581   581                      ; line   136
+  582   582                      ; line   143
+  583   583                      ; line   148
+  584   584                      ; line   165
+  585   585                      ; line   176
+  586   586                      ; line   193
+  587   587                      ; line   210
+  588   588                      ; line   222
+  589   589                      ; line   227
+  590   590                      ; line   245
+  591   591                      ; line   246
+  592   592                      ; line   247
+  593   593                      ; line   248
+  594   594                      ; line   249
+  595   595                      ; line   250
+  596   596                      ; line   251
+  597   597                      ; line   252
+  598   598                      ; line   253
+  599   599                      ; line   254
+  600   600                      ; line   255
+  601   601                      ; line   256
+  602   602                      ; line   257
+  603   603                      ; line   258
+  604   604                      ; line   259
+  605   605                      ; line   260
+  606   606                      ; line   261
+  607   607                      ; line   262
+  608   608                      ; line    75
+  609   609                      ; line    76
+  610   610                      ; line    77
+  611   611                      ; line    78
+  612   612                      ; line    79
+  613   613                      ; line    80
+  614   614                      ; line    81
+  615   615                      ; line    82
+  616   616                      ; line    83
+  617   617                      ; line    84
+  618   618                      ; line    88
+  619   619                      ; line    89
+  620   620                      ; line    90
+  621   621                      ; line    91
+  622   622                      ; line    92
+  623   623                      ; line    93
+  624   624                      ; line    94
+  625   625                      ; line    95
+  626   626                      ; line    96
+  627   627                      ; line    97
+  628   628                      ; line   100
+  629   629                      ; line   101
+  630   630                      ; line   102
+  631   631                      ; line   103
+  632   632                      ; line   104
+  633   633                      ; line   105
+  634   634                      ; line   106
+  635   635                      ; line   114
+  636   636                      ; line   116
+  637   637                      ; line   117
+  638   638                      ; line   118
+  639   639                      ; line   119
+  640   640                      ; line   120
+  641   641                      ; line   121
+  642   642                      ; line   123
+  643   643                      ; line   128
+  644   644                      ; line   129
+  645   645                      ; line   130
+  646   646                      ; line   131
+  647   647                      ; line   132
+  648   648                      ; line   133
+  649   649                      ; line   134
+  650   650                      ; line   135
+  651   651                      ; line   136
+  652   652                      ; line   137
+  653   653                      ; line   138
+  654   654                      ; line   141
+  655   655                      ; line   143
+  656   656                      ; line   144
+  657   657                      ; line   145
+  658   658                      ; line   147
+  659   659                      ; line   148
+  660   660                      ; line   150
+  661   661                      ; line   151
+  662   662                      ; line   152
+  663   663                      ; line   153
+  664   664                      ; line   155
+  665   665                      ; line   156
+  666   666                      ; line   157
+  667   667                      ; line   158
+  668   668                      ; line    43
+  669   669                      ; line    44
+  670   670                      ; line    45
+  671   671                      ; line    46
+  672   672                      ; line    47
+  673   673                      ; line    55
+  674   674                      ; line    57
+  675   675                      ; line    58
+  676   676                      ; line    59
+  677   677                      ; line    60
+  678   678                      ; line    61
+  679   679                      ; line    62
+  680   680                      ; line    63
+  681   681                      ; line    64
+  682   682                      ; line    65
+  683   683                      ; line    68
+  684   684                      ; line    69
+  685   685                      ; line    71
+  686   686                      ; line    73
+  687   687                      ; line    76
+  688   688                      ; line    78
+  689   689                      ; line    81
+  690   690                      ; line    82
+  691   691                      ; line    83
+  692   692                      ; line    84
+  693   693                      ; line    86
+  694   694                      ; line    37
+  695   695                      ; line    44
+  696   696                      ; line    46
+  697   697                      ; line    51
+  698   698                      ; line    54
+  699   699                      ; line    63
+  700   700                      ; line    64
+  701   701                      ; line    65
+  702   702                      ; line    66
+  703   703                      ; line    67
+  704   704                      ; line    68
+  705   705                      ; line    73
+  706   706                      ; line    74
+  707   707                      ; line    75
+  708   708                      ; line    76
+  709   709                      ; line    79
+  710   710                      ; line    80
+  711   711                      ; line    81
+  712   712                      ; line    82
+  713   713                      ; line    84
+  714   714                      ; line    85
+  715   715                      ; line    87
+  716   716                      ; line    88
+  717   717                      ; line    89
+  718   718                      ; line    90
+  719   719                      ; line    92
+  720   720                      ; line    94
+  721   721                      ; line    45
+  722   722                      ; line    46
+  723   723                      ; line    47
+  724   724                      ; line    48
+  725   725                      ; line    49
+  726   726                      ; line    50
+  727   727                      ; line    51
+  728   728                      ; line    52
+  729   729                      ; line    53
+  730   730                      ; line    56
+  731   731                      ; line    57
+  732   732                      ; line    58
+  733   733                      ; line    59
+  734   734                      ; line    60
+  735   735                      ; line    61
+  736   736                      ; line    62
+  737   737                      ; line    63
+  738   738                      ; line    64
+  739   739                      ; line    65
+  740   740                      ; line    66
+  741   741                      ; line    75
+  742   742                      ; line    79
+  743   743                      ; line    80
+  744   744                      ; line    81
+  745   745                      ; line    82
+  746   746                      ; line    83
+  747   747                      ; line    84
+  748   748                      ; line    85
+  749   749                      ; line    86
+  750   750                      ; line    87
+  751   751                      ; line    88
+  752   752                      ; line    89
+  753   753                      ; line    90
+  754   754                      ; line    91
+  755   755                      ; line    92
+  756   756                      ; line    93
+  757   757                      ; line    94
+  758   758                      ; line    95
+  759   759                      ; line    96
+  760   760                      ; line    97
+  761   761                      ; line    99
+  762   762                      ; line   100
+  763   763                      ; line   101
+  764   764                      ; line   102
+  765   765                      ; line   103
+  766   766                      ; line   104
+  767   767                      ; line   144
+  768   768                      ; line    34
+  769   769                      ; line    35
+  770   770                      ; line    36
+  771   771                      ; line    37
+  772   772                      ; line    38
+  773   773                      ; line    39
+  774   774                      ; line    40
+  775   775                      ; line    41
+  776   776                      ; line    42
+  777   777                      ; line    43
+  778   778                      ; line    44
+  779   779                      ; line    45
+  780   780                      ; line    47
+  781   781                      ; line    48
+  782   782                      ; line    49
+  783   783                      ; line    50
+  784   784                      ; line    51
+  785   785                      ; line    52
+  786   786                      ; line    53
+  787   787                      ; line    54
+  788   788                      ; line    21
+  789   789                      ; line    22
+  790   790                      ; line    23
+  791   791                      ; line    39
+  792   792                      ; line    46
+  793   793                      ; line    63
+  794   794                      ; line    71
+  795   795                      ; line    76
+  796   796                      ; line    77
+  797   797                      ; line    78
+  798   798                      ; line   100
+  799   799                      ; line   121
+  800   800                      ; line   132
+  801   801                      ; line   147
+  802   802                      ; line   177
+  803   803                      ; line   178
+  804   804                      ; line   189
+  805   805                      ; line   198
+  806   806                      ; line   208
+  807   807                      ; line   219
+  808   808                      ; line   229
+  809   809                      ; line   240
+  810   810                      ; line   252
+  811   811                      ; line   263
+  812   812                      ; line   283
+  813   813                      ; line   295
+  814   814                      ; line   309
+  815   815                      ; line   328
+  816   816                      ; line   339
+  817   817                      ; line   352
+  818   818                      ; line   366
+  819   819                      ; line   380
+  820   820                      ; line   391
+  821   821                      ; line   443
+  822   822                      ; line   444
+  823   823                      ; line   445
+  824   824                      ; line   446
+  825   825                      ; line   447
+  826   826                      ; line   448
+  827   827                      ; line   449
+  828   828                      ; line   450
+  829   829                      ; line   451
+  830   830                      ; line   452
+  831   831                      ; line   453
+  832   832                      ; line   454
+  833   833                      ; line   455
+  834   834                      ; line   456
+  835   835                      ; line   457
+  836   836                      ; line   458
+  837   837                      ; line   473
+  838   838                      ; line   476
+  839   839                      ; line   477
+  840   840                      ; line   478
+  841   841                      ; line   479
+  842   842                      ; line   480
+  843   843                      ; line   482
+  844   844                      ; line   483
+  845   845                      ; line   484
+  846   846                      ; line   485
+  847   847                      ; line   486
+  848   848                      ; line   487
+  849   849                      ; line   488
+  850   850                      ; line   489
+  851   851                      ; line   490
+  852   852                      ; line   496
+  853   853                      ; line   498
+  854   854                      ; line   499
+  855   855                      ; line   500
+  856   856                      ; line   501
+  857   857                      ; line   504
+  858   858                      ; line   505
+  859   859                      ; line   506
+  860   860                      ; line   507
+  861   861                      ; line   508
+  862   862                      ; line   509
+  863   863                      ; line   510
+  864   864                      ; line    58
+  865   865                      ; line    60
+  866   866                      ; line    94
+  867   867                      
+  868   868 -----                @@CODE  CSEG    BASE
+  869   869                      
+  870   870 -----                @@CODEL CSEG
+  871   871                      
+  872   872 -----                @@BASE  CSEG    BASE
+  873   873                              END
+  874   874                      
+  875   875                      
+  876   876                      ; *** Code Information ***
+  877   877                      
+  878   878                      ; Target chip : R5F100LE
+  879   879                      ; Device file : V1.14 
+
+Segment informations:
+
+ADRS  LEN      NAME
+
+00000 00000H.0 @@BITS
+00000 001B6H   @@CNST
+00000 00000H   @@R_INIT
+00000 00000H   @@INIT
+00000 00000H   @@DATA
+00000 00000H   @@R_INIS
+00000 00000H   @@INIS
+00000 00000H   @@DATS
+00000 00014H   EEL_CNST
+00000 00000H   @@RLINIT
+00000 00000H   @@INITL
+00000 00000H   @@DATAL
+00000 00000H   @@CALT
+00000 00000H   @@CODE
+00000 00000H   @@CODEL
+00000 00000H   @@BASE
+
+ Target chip : R5F100LE
+ Device file : V1.14
+Assembly complete,     0 error(s) and     0 warning(s) found. (    0)
+

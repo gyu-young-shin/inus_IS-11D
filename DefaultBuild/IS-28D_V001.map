@@ -1,0 +1,3325 @@
+
+
+
+78K0R Linker W1.80                            Date: 9 Dec 2021 Page:   1
+
+Command:   -yC:\Program Files (x86)\Renesas Electronics\CS+\CACX\Device\
+           RL78\Devicefile -_msgoff -dSource\r_lk.dr -oHEX\IS-28D_V001.l
+           mf -gi00000000000000000000h -go84h,0FE00h,128 -mi0 -sSTK -pDe
+           faultBuild\IS-28D_V001.map -kl -kp DefaultBuild\cstart.rel De
+           faultBuild\option.rel DefaultBuild\00_lib.rel DefaultBuild\01
+           _Initial.rel DefaultBuild\03_buzzer.rel DefaultBuild\05_nozzl
+           e.rel DefaultBuild\06_flowvalve.rel DefaultBuild\07_deodorant
+           .rel DefaultBuild\10_main.rel DefaultBuild\20_timer.rel Defau
+           ltBuild\30_adc.rel DefaultBuild\40_digital_IO.rel DefaultBuil
+           d\50_interrupt.rel DefaultBuild\60_operation.rel DefaultBuild
+           \70_watercontrol.rel DefaultBuild\80_seatcontrol.rel DefaultB
+           uild\90_drycontrol.rel DefaultBuild\A0_rfmodule.rel DefaultBu
+           ild\C0_error.rel DefaultBuild\FF_eeprom.rel DefaultBuild\eel_
+           descriptor.rel DefaultBuild\fdl_descriptor.rel DefaultBuild\r
+           _eel_sample_c.rel -bSource\librl78\eel.lib -bSource\librl78\f
+           dl.lib -bcl0ram.lib -bcl0rm.lib -bcl0rmf.lib -iSource\librl78
+            -iC:\Program Files (x86)\Renesas Electronics\CS+\CACX\CA78K0
+           R\V1.71\lib78k0r
+Para-file:
+Out-file:  HEX\IS-28D_V001.lmf
+Map-file:  DefaultBuild\IS-28D_V001.map
+Direc-file:Source\r_lk.dr
+Directive: ;/*
+           ;************************************************************
+           ******************
+           ;* Copyright(C) 2010, 2011 Renesas Electronics Corporation
+           ;* RENESAS ELECTRONICS CONFIDENTIAL AND PROPRIETARY
+           ;* This program must be used solely for the purpose for which
+           
+           ;* it was furnished by Renesas Electronics Corporation. No pa
+           rt of this
+           ;* program may be reproduced or disclosed to others, in any
+           ;* form, without the prior written permission of Renesas Elec
+           tronics
+           ;* Corporation.
+           ;*
+           ;* This device driver was created by CodeGenerator for RL78/G
+           13
+           ;* 16-Bit Single-Chip Microcontrollers
+           ;* Filename:    r_lk.dr
+           ;* Abstract:    This is the link file.
+           ;* APIlib:      CodeGenerator for RL78/G13 V1.01.00 [31 May 2
+           011]
+           ;* Device:      R5F100LE
+           ;* Compiler:    CARL78
+           ;* Creation date:       2011/06/06
+           ;************************************************************
+           ******************
+           ;*/
+           ; [Sample of Link Directive File]
+           ; ***********************************************************
+           **
+           ; Link Directive File is created by users when memory or segm
+           ent
+           ; location needs to be changed from the default as the follow
+           ing
+           ; cases, for instance:
+           ;    1. In case the stack area should be in fixed area
+           ;    2. In case the external memory should be used
+           ;
+           ; Please change the start address, the size of memory, 
+           ; and the name of memory or segment according to your system,
+           
+           ; and link this file with -D linker option if necessary.
+           ;
+           ;   MEMORY directive : Declares an address in installed memor
+           y.
+           ;                      Devides memory into two or more areas 
+           and
+           ;                      specifies a memory area
+           ;   MERGE directive  : Specifies location of a segment
+           ; ***********************************************************
+           **
+           
+           ; <Example on how to specify the stack area>
+           ;  Please specify the linker option -SSTK.
+           ;  The stack area should be in the internal RAM area.
+           ;
+           ;      START ADDRESS, STACK SIZE
+           ;memory STK : ( 0FB000H, 100H )
+           ; <Example of locating data in external memory>
+           ; The section name output by C compiler can be changed with
+           ; #pragma section function.
+           ;
+           ; If the name of ROMization-related section which has global
+           ; variables with initial values is changed, the modification 
+           of
+           ; C start-up routine will be required. 
+           ; Please refer the CC78K0R C Compiler Language User's Manual 
+           
+           ; Language Chap.11 in detail.
+           ;
+           ; ex. This is the example of renaming the @@DATAL segment.
+           ;   #pragma section @@DATAL EXTDATA
+           ;
+           ;   By the following directives, "EXTDATA" segment is located
+            in EXMEM area.
+           ;
+           ;        START ADDRESS, MEMORY SIZE
+           
+           
+           ;memory STK : ( 0FF700H, 100H )                 ; STACK SIZE 
+           = 256 BYTE
+           ;memory RAM : ( 0FF800H, 61FH )                 ; RAM전체 - S
+           TK SIZE = 1759 BYTE
+           
+           ;R5F100LG
+           ;memory STK : ( 0FCF00H, 100H )                 ; STACK SIZE 
+           = 256 BYTE
+           ;memory RAM : ( 0FD000H, 2E1FH )                        ; RAM
+           전체 - STK SIZE = 1759 BYTE 11807BYTE
+           
+           ;R5F100LE
+           ;memory STK : ( 0FEF00H, 100H )                 ;
+           ;memory RAM : ( 0FF000H, E1FH )                 ; 
+           memory SELFRAM : (0FEF00H, 00017FH)
+           memory STK : ( 0FF080H, 100H )                  ;
+           memory RAM : ( 0FF181H, 000C9EH )               ; 
+           
+           ;memory STK : ( 0FF080H, 100H )                 ; STACK SIZE 
+           = 256 BYTE
+           ;MEMORY RAM     : ( 0FF180H, 000AA0H )
+           ; ----------------------------------------------------------
+           ; Redefined default data segment RAM
+           ; ----------------------------------------------------------
+           ;MEMORY SELFRAM   : ( 0FEF00H, 00017FH )
+           ; ----------------------------------------------------------
+           ; Define new memory entry for saddr area
+           ; ----------------------------------------------------------
+           memory RAM_SADDR : ( 0FFE20H, 0001E0H )
+           
+           
+           
+           
+           ;MERGE @@DATA :=RAM
+           ;MERGE @@INIT :=RAM
+           
+           ;       -------------------------------------   FFEDF        
+                   -
+           ;       |                                                    
+                            |                                      ↑
+           ;       |               RAM - STACK  = 1503BYTE          |   
+                                           |
+           ;       |                                                    
+                            |                                      2K
+           ;       -------------------------------------   FF9100       
+                   |
+           ;       |               STACK AREA = 512 BYTE            |   
+                                           ↓
+           ;       -------------------------------------   FF700        
+                   -
+           
+
+
+*** Link information ***
+
+    56 output segment(s)
+ B559H byte(s) real data
+  9274 symbol(s) defined
+
+
+*** Memory map ***
+
+
+  SPACE=REGULAR
+
+  MEMORY=ROM
+  BASE ADDRESS=00000H   SIZE=10000H
+         OUTPUT   INPUT    INPUT      BASE      SIZE
+         SEGMENT  SEGMENT  MODULE     ADDRESS
+         @@VECT00                     00000H    00002H  CSEG AT
+                  @@VECT00 @cstart    00000H    00002H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  @cstart    00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  00_lib     00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  01_Initial
+                                      00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  03_buzzer
+                                      00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  05_nozzle
+                                      00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  06_flowvalve
+                                      00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  07_deodorant
+                                      00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  10_main    00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  20_timer   00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  30_adc     00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  40_digital_IO
+                                      00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  50_interrupt
+                                      00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  60_operation
+                                      00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  70_watercontrol
+                                      00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  80_seatcontrol
+                                      00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  90_drycontrol
+                                      00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  A0_rfmodule
+                                      00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  C0_error   00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  FF_eeprom
+                                      00002H    00000H
+         @@CNSTL                      00002H    00000H  CSEG PAGE64KP
+                  @@CNSTL  r_eel_sample_c
+                                      00002H    00000H
+         @@R_INIS                     00002H    00000H  CSEG UNIT64KP
+                  @@R_INIS @cstart    00002H    00000H
+                  @@R_INIS 00_lib     00002H    00000H
+                  @@R_INIS 01_Initial
+                                      00002H    00000H
+                  @@R_INIS 03_buzzer
+                                      00002H    00000H
+                  @@R_INIS 05_nozzle
+                                      00002H    00000H
+                  @@R_INIS 06_flowvalve
+                                      00002H    00000H
+                  @@R_INIS 07_deodorant
+                                      00002H    00000H
+                  @@R_INIS 10_main    00002H    00000H
+                  @@R_INIS 20_timer   00002H    00000H
+                  @@R_INIS 30_adc     00002H    00000H
+                  @@R_INIS 40_digital_IO
+                                      00002H    00000H
+                  @@R_INIS 50_interrupt
+                                      00002H    00000H
+                  @@R_INIS 60_operation
+                                      00002H    00000H
+                  @@R_INIS 70_watercontrol
+                                      00002H    00000H
+                  @@R_INIS 80_seatcontrol
+                                      00002H    00000H
+                  @@R_INIS 90_drycontrol
+                                      00002H    00000H
+                  @@R_INIS A0_rfmodule
+                                      00002H    00000H
+                  @@R_INIS C0_error   00002H    00000H
+                  @@R_INIS FF_eeprom
+                                      00002H    00000H
+                  @@R_INIS EEL_DESCRIPTOR
+                                      00002H    00000H
+                  @@R_INIS FDL_DESCR
+                                      00002H    00000H
+                  @@R_INIS r_eel_sample_c
+                                      00002H    00000H
+                  @@R_INIS @rom       00002H    00000H
+         @@CALT                       00002H    00000H  CSEG
+                  @@CALT   @cstart    00002H    00000H
+                  @@CALT   00_lib     00002H    00000H
+                  @@CALT   01_Initial
+                                      00002H    00000H
+                  @@CALT   03_buzzer
+                                      00002H    00000H
+                  @@CALT   05_nozzle
+                                      00002H    00000H
+                  @@CALT   06_flowvalve
+                                      00002H    00000H
+                  @@CALT   07_deodorant
+                                      00002H    00000H
+                  @@CALT   10_main    00002H    00000H
+                  @@CALT   20_timer   00002H    00000H
+                  @@CALT   30_adc     00002H    00000H
+                  @@CALT   40_digital_IO
+                                      00002H    00000H
+                  @@CALT   50_interrupt
+                                      00002H    00000H
+                  @@CALT   60_operation
+                                      00002H    00000H
+                  @@CALT   70_watercontrol
+                                      00002H    00000H
+                  @@CALT   80_seatcontrol
+                                      00002H    00000H
+                  @@CALT   90_drycontrol
+                                      00002H    00000H
+                  @@CALT   A0_rfmodule
+                                      00002H    00000H
+                  @@CALT   C0_error   00002H    00000H
+                  @@CALT   FF_eeprom
+                                      00002H    00000H
+                  @@CALT   EEL_DESCRIPTOR
+                                      00002H    00000H
+                  @@CALT   FDL_DESCR
+                                      00002H    00000H
+                  @@CALT   r_eel_sample_c
+                                      00002H    00000H
+         @@RLINIT                     00002H    00000H  CSEG UNIT64KP
+                  @@RLINIT 00_lib     00002H    00000H
+                  @@RLINIT 01_Initial
+                                      00002H    00000H
+                  @@RLINIT 03_buzzer
+                                      00002H    00000H
+                  @@RLINIT 05_nozzle
+                                      00002H    00000H
+                  @@RLINIT 06_flowvalve
+                                      00002H    00000H
+                  @@RLINIT 07_deodorant
+                                      00002H    00000H
+                  @@RLINIT 10_main    00002H    00000H
+                  @@RLINIT 20_timer   00002H    00000H
+                  @@RLINIT 30_adc     00002H    00000H
+                  @@RLINIT 40_digital_IO
+                                      00002H    00000H
+                  @@RLINIT 50_interrupt
+                                      00002H    00000H
+                  @@RLINIT 60_operation
+                                      00002H    00000H
+                  @@RLINIT 70_watercontrol
+                                      00002H    00000H
+                  @@RLINIT 80_seatcontrol
+                                      00002H    00000H
+                  @@RLINIT 90_drycontrol
+                                      00002H    00000H
+                  @@RLINIT A0_rfmodule
+                                      00002H    00000H
+                  @@RLINIT C0_error   00002H    00000H
+                  @@RLINIT FF_eeprom
+                                      00002H    00000H
+                  @@RLINIT EEL_DESCRIPTOR
+                                      00002H    00000H
+                  @@RLINIT FDL_DESCR
+                                      00002H    00000H
+                  @@RLINIT r_eel_sample_c
+                                      00002H    00000H
+                  @@RLINIT @rom       00002H    00000H
+         ??NMIROM                     00002H    00002H  CSEG
+         @@R_INIT                     00004H    00002H  CSEG UNIT64KP
+                  @@R_INIT @cstart    00004H    00000H
+                  @@R_INIT 00_lib     00004H    00000H
+                  @@R_INIT 01_Initial
+                                      00004H    00000H
+                  @@R_INIT 03_buzzer
+                                      00004H    00000H
+                  @@R_INIT 05_nozzle
+                                      00004H    00000H
+                  @@R_INIT 06_flowvalve
+                                      00004H    00000H
+                  @@R_INIT 07_deodorant
+                                      00004H    00000H
+                  @@R_INIT 10_main    00004H    00000H
+                  @@R_INIT 20_timer   00004H    00000H
+                  @@R_INIT 30_adc     00004H    00000H
+                  @@R_INIT 40_digital_IO
+                                      00004H    00000H
+                  @@R_INIT 50_interrupt
+                                      00004H    00000H
+                  @@R_INIT 60_operation
+                                      00004H    00000H
+                  @@R_INIT 70_watercontrol
+                                      00004H    00000H
+                  @@R_INIT 80_seatcontrol
+                                      00004H    00000H
+                  @@R_INIT 90_drycontrol
+                                      00004H    00000H
+                  @@R_INIT A0_rfmodule
+                                      00004H    00000H
+                  @@R_INIT C0_error   00004H    00000H
+                  @@R_INIT FF_eeprom
+                                      00004H    00000H
+                  @@R_INIT EEL_DESCRIPTOR
+                                      00004H    00000H
+                  @@R_INIT FDL_DESCR
+                                      00004H    00000H
+                  @@R_INIT r_eel_sample_c
+                                      00004H    00002H
+                  @@R_INIT @rom       00006H    00000H
+* gap *                               00006H    00002H
+         @@VECT08                     00008H    00002H  CSEG AT
+                  @@VECT08 50_interrupt
+                                      00008H    00002H
+         FDL_CNST                     0000AH    0000AH  CSEG PAGE64KP
+                  FDL_CNST FDL_DESCR
+                                      0000AH    0000AH
+         @@VECT14                     00014H    00004H  CSEG AT
+                  @@VECT14 A0_rfmodule
+                                      00014H    00004H
+         EEL_CNST                     00018H    00014H  CSEG PAGE64KP
+                  EEL_CNST EEL_DESCRIPTOR
+                                      00018H    00014H
+* gap *                               0002CH    00004H
+         @@VECT30                     00030H    00002H  CSEG AT
+                  @@VECT30 20_timer   00030H    00002H
+* gap *                               00032H    0008EH
+         OPT                          000C0H    00004H  CSEG OPT_BYTE
+                  OPT      option     000C0H    00004H
+         @@CODE                       000C4H    00000H  CSEG BASE
+                  @@CODE   00_lib     000C4H    00000H
+                  @@CODE   01_Initial
+                                      000C4H    00000H
+                  @@CODE   03_buzzer
+                                      000C4H    00000H
+                  @@CODE   05_nozzle
+                                      000C4H    00000H
+                  @@CODE   06_flowvalve
+                                      000C4H    00000H
+                  @@CODE   07_deodorant
+                                      000C4H    00000H
+                  @@CODE   10_main    000C4H    00000H
+                  @@CODE   20_timer   000C4H    00000H
+                  @@CODE   30_adc     000C4H    00000H
+                  @@CODE   40_digital_IO
+                                      000C4H    00000H
+                  @@CODE   50_interrupt
+                                      000C4H    00000H
+                  @@CODE   60_operation
+                                      000C4H    00000H
+                  @@CODE   70_watercontrol
+                                      000C4H    00000H
+                  @@CODE   80_seatcontrol
+                                      000C4H    00000H
+                  @@CODE   90_drycontrol
+                                      000C4H    00000H
+                  @@CODE   A0_rfmodule
+                                      000C4H    00000H
+                  @@CODE   C0_error   000C4H    00000H
+                  @@CODE   FF_eeprom
+                                      000C4H    00000H
+                  @@CODE   EEL_DESCRIPTOR
+                                      000C4H    00000H
+                  @@CODE   FDL_DESCR
+                                      000C4H    00000H
+                  @@CODE   r_eel_sample_c
+                                      000C4H    00000H
+         ?CSEGSI                      000C4H    0000AH  CSEG
+         ?OCDSTAD                     000CEH    0000AH  CSEG
+         @@LCODE                      000D8H    0060DH  CSEG BASE
+                  @@LCODE  @cstart    000D8H    000A8H
+                  @@LCODE  @divuw     00180H    00034H
+                  @@LCODE  m_fmul     001B4H    0012BH
+                  @@LCODE  @lscmp     002DFH    00014H
+                  @@LCODE  m_fcom1    002F3H    000CFH
+                  @@LCODE  m_fcom5    003C2H    0002AH
+                  @@LCODE  m_fcom6    003ECH    0001FH
+                  @@LCODE  m_fadd     0040BH    0013AH
+                  @@LCODE  m_fsub     00545H    00014H
+                  @@LCODE  m_fdec     00559H    00013H
+                  @@LCODE  m_fcmp     0056CH    00073H
+                  @@LCODE  m_ftols    005DFH    00078H
+                  @@LCODE  m_ftolu    00657H    0002BH
+                  @@LCODE  m_lstof    00682H    00016H
+                  @@LCODE  m_lutof    00698H    0004DH
+         @@BASE                       006E5H    002D7H  CSEG BASE
+                  @@BASE   00_lib     006E5H    00000H
+                  @@BASE   01_Initial
+                                      006E5H    00000H
+                  @@BASE   03_buzzer
+                                      006E5H    00000H
+                  @@BASE   05_nozzle
+                                      006E5H    00000H
+                  @@BASE   06_flowvalve
+                                      006E5H    00000H
+                  @@BASE   07_deodorant
+                                      006E5H    00000H
+                  @@BASE   10_main    006E5H    00000H
+                  @@BASE   20_timer   006E5H    00060H
+                  @@BASE   30_adc     00745H    00000H
+                  @@BASE   40_digital_IO
+                                      00745H    00000H
+                  @@BASE   50_interrupt
+                                      00745H    001DCH
+                  @@BASE   60_operation
+                                      00921H    00000H
+                  @@BASE   70_watercontrol
+                                      00921H    00000H
+                  @@BASE   80_seatcontrol
+                                      00921H    00000H
+                  @@BASE   90_drycontrol
+                                      00921H    00000H
+                  @@BASE   A0_rfmodule
+                                      00921H    0009BH
+                  @@BASE   C0_error   009BCH    00000H
+                  @@BASE   FF_eeprom
+                                      009BCH    00000H
+                  @@BASE   EEL_DESCRIPTOR
+                                      009BCH    00000H
+                  @@BASE   FDL_DESCR
+                                      009BCH    00000H
+                  @@BASE   r_eel_sample_c
+                                      009BCH    00000H
+         @@CNSTL                      009BCH    000CEH  CSEG PAGE64KP
+                  @@CNSTL  m_fcom5    009BCH    000CEH
+         EEL_CODE                     00A8AH    00AB9H  CSEG UNIT64KP
+                  EEL_CODE eel        00A8AH    00062H
+                  EEL_CODE eel_common
+                                      00AECH    00001H
+                  EEL_CODE eel_data   00AEEH    0003DH
+                  EEL_CODE eel_format
+                                      00B2CH    00127H
+                  EEL_CODE eel_read   00C54H    00037H
+                  EEL_CODE eel_shutdown
+                                      00C8CH    0000BH
+                  EEL_CODE eel_verify
+                                      00C98H    0002CH
+                  EEL_CODE eel_bios   00CC4H    000DDH
+                  EEL_CODE eel_functions
+                                      00DA2H    002F6H
+                  EEL_CODE eel_refresh
+                                      01098H    001F2H
+                  EEL_CODE eel_startup
+                                      0128AH    00184H
+                  EEL_CODE eel_write
+                                      0140EH    000CFH
+                  EEL_CODE eel_gdrv_sts
+                                      014DEH    0002EH
+                  EEL_CODE eel_gspace
+                                      0150CH    00037H
+* gap *                               01543H    00001H
+         FDL_CODE                     01544H    0023CH  CSEG UNIT64KP
+                  FDL_CODE fdl        01544H    000CFH
+                  FDL_CODE fdl_data   01614H    0001DH
+                  FDL_CODE fdl_functions
+                                      01632H    0014EH
+         @@LCODEL                     01780H    0001CH  CSEG
+                  @@LCODEL exit       01780H    0001CH
+* gap *                               0179CH    00864H
+         @@CNST                       02000H    030B2H  CSEG MIRRORP
+                  @@CNST   @cstart    02000H    00000H
+                  @@CNST   00_lib     02000H    001B4H
+                  @@CNST   01_Initial
+                                      021B4H    001B4H
+                  @@CNST   03_buzzer
+                                      02368H    001B4H
+                  @@CNST   05_nozzle
+                                      0251CH    001B4H
+                  @@CNST   06_flowvalve
+                                      026D0H    001B4H
+                  @@CNST   07_deodorant
+                                      02884H    001B4H
+                  @@CNST   10_main    02A38H    001B4H
+                  @@CNST   20_timer   02BECH    001B4H
+                  @@CNST   30_adc     02DA0H    00E42H
+                  @@CNST   40_digital_IO
+                                      03BE2H    001B4H
+                  @@CNST   50_interrupt
+                                      03D96H    001B4H
+                  @@CNST   60_operation
+                                      03F4AH    001D8H
+                  @@CNST   70_watercontrol
+                                      04122H    001B4H
+                  @@CNST   80_seatcontrol
+                                      042D6H    001B4H
+                  @@CNST   90_drycontrol
+                                      0448AH    001B4H
+                  @@CNST   A0_rfmodule
+                                      0463EH    001C4H
+                  @@CNST   C0_error   04802H    001E0H
+                  @@CNST   FF_eeprom
+                                      049E2H    001B4H
+                  @@CNST   EEL_DESCRIPTOR
+                                      04B96H    001B4H
+                  @@CNST   FDL_DESCR
+                                      04D4AH    001B4H
+                  @@CNST   r_eel_sample_c
+                                      04EFEH    001B4H
+         @@CODEL                      050B2H    03E80H  CSEG
+                  @@CODEL  00_lib     050B2H    00159H
+                  @@CODEL  01_Initial
+                                      0520BH    0021FH
+                  @@CODEL  06_flowvalve
+                                      0542AH    003D7H
+                  @@CODEL  07_deodorant
+                                      05801H    0009AH
+                  @@CODEL  10_main    0589BH    0007EH
+                  @@CODEL  20_timer   05919H    002EBH
+                  @@CODEL  30_adc     05C04H    001A0H
+                  @@CODEL  40_digital_IO
+                                      05DA4H    0041EH
+                  @@CODEL  50_interrupt
+                                      061C2H    00068H
+                  @@CODEL  70_watercontrol
+                                      0622AH    01A6AH
+                  @@CODEL  80_seatcontrol
+                                      07C94H    00138H
+                  @@CODEL  90_drycontrol
+                                      07DCCH    001EDH
+                  @@CODEL  A0_rfmodule
+                                      07FB9H    00A9AH
+                  @@CODEL  C0_error   08A53H    00115H
+                  @@CODEL  FF_eeprom
+                                      08B68H    002F7H
+                  @@CODEL  EEL_DESCRIPTOR
+                                      08E5FH    00000H
+                  @@CODEL  FDL_DESCR
+                                      08E5FH    00000H
+                  @@CODEL  r_eel_sample_c
+                                      08E5FH    000D3H
+         subCODEL                     08F32H    02EA9H  CSEG
+                  subCODEL 03_buzzer
+                                      08F32H    0015EH
+                  subCODEL 05_nozzle
+                                      09090H    003C0H
+                  subCODEL 60_operation
+                                      09450H    0298BH
+* gap *                               0BDDBH    04025H
+         ??OCDROM                     0FE00H    00080H  CSEG
+* gap *                               0FE80H    00180H
+
+  MEMORY=SELFRAM
+  BASE ADDRESS=FEF00H   SIZE=0017FH
+         OUTPUT   INPUT    INPUT      BASE      SIZE
+         SEGMENT  SEGMENT  MODULE     ADDRESS
+* gap *                               FEF00H    0017FH
+
+  MEMORY=STK
+  BASE ADDRESS=FF080H   SIZE=00100H
+         OUTPUT   INPUT    INPUT      BASE      SIZE
+         SEGMENT  SEGMENT  MODULE     ADDRESS
+         @@INIT                       FF080H    00002H  DSEG BASEP
+                  @@INIT   @cstart    FF080H    00000H
+                  @@INIT   00_lib     FF080H    00000H
+                  @@INIT   01_Initial
+                                      FF080H    00000H
+                  @@INIT   03_buzzer
+                                      FF080H    00000H
+                  @@INIT   05_nozzle
+                                      FF080H    00000H
+                  @@INIT   06_flowvalve
+                                      FF080H    00000H
+                  @@INIT   07_deodorant
+                                      FF080H    00000H
+                  @@INIT   10_main    FF080H    00000H
+                  @@INIT   20_timer   FF080H    00000H
+                  @@INIT   30_adc     FF080H    00000H
+                  @@INIT   40_digital_IO
+                                      FF080H    00000H
+                  @@INIT   50_interrupt
+                                      FF080H    00000H
+                  @@INIT   60_operation
+                                      FF080H    00000H
+                  @@INIT   70_watercontrol
+                                      FF080H    00000H
+                  @@INIT   80_seatcontrol
+                                      FF080H    00000H
+                  @@INIT   90_drycontrol
+                                      FF080H    00000H
+                  @@INIT   A0_rfmodule
+                                      FF080H    00000H
+                  @@INIT   C0_error   FF080H    00000H
+                  @@INIT   FF_eeprom
+                                      FF080H    00000H
+                  @@INIT   EEL_DESCRIPTOR
+                                      FF080H    00000H
+                  @@INIT   FDL_DESCR
+                                      FF080H    00000H
+                  @@INIT   r_eel_sample_c
+                                      FF080H    00002H
+                  @@INIT   @rom       FF082H    00000H
+* gap *                               FF082H    000FEH
+
+  MEMORY=RAM
+  BASE ADDRESS=FF181H   SIZE=00C9EH
+         OUTPUT   INPUT    INPUT      BASE      SIZE
+         SEGMENT  SEGMENT  MODULE     ADDRESS
+         @@INIS                       FF181H    00000H  DSEG UNITP
+                  @@INIS   @cstart    FF181H    00000H
+                  @@INIS   00_lib     FF181H    00000H
+                  @@INIS   01_Initial
+                                      FF181H    00000H
+                  @@INIS   03_buzzer
+                                      FF181H    00000H
+                  @@INIS   05_nozzle
+                                      FF181H    00000H
+                  @@INIS   06_flowvalve
+                                      FF181H    00000H
+                  @@INIS   07_deodorant
+                                      FF181H    00000H
+                  @@INIS   10_main    FF181H    00000H
+                  @@INIS   20_timer   FF181H    00000H
+                  @@INIS   30_adc     FF181H    00000H
+                  @@INIS   40_digital_IO
+                                      FF181H    00000H
+                  @@INIS   50_interrupt
+                                      FF181H    00000H
+                  @@INIS   60_operation
+                                      FF181H    00000H
+                  @@INIS   70_watercontrol
+                                      FF181H    00000H
+                  @@INIS   80_seatcontrol
+                                      FF181H    00000H
+                  @@INIS   90_drycontrol
+                                      FF181H    00000H
+                  @@INIS   A0_rfmodule
+                                      FF181H    00000H
+                  @@INIS   C0_error   FF181H    00000H
+                  @@INIS   FF_eeprom
+                                      FF181H    00000H
+                  @@INIS   EEL_DESCRIPTOR
+                                      FF181H    00000H
+                  @@INIS   FDL_DESCR
+                                      FF181H    00000H
+                  @@INIS   r_eel_sample_c
+                                      FF181H    00000H
+                  @@INIS   @rom       FF181H    00000H
+         @@DATS                       FF181H    00000H  DSEG UNITP
+                  @@DATS   @cstart    FF181H    00000H
+                  @@DATS   00_lib     FF181H    00000H
+                  @@DATS   01_Initial
+                                      FF181H    00000H
+                  @@DATS   03_buzzer
+                                      FF181H    00000H
+                  @@DATS   05_nozzle
+                                      FF181H    00000H
+                  @@DATS   06_flowvalve
+                                      FF181H    00000H
+                  @@DATS   07_deodorant
+                                      FF181H    00000H
+                  @@DATS   10_main    FF181H    00000H
+                  @@DATS   20_timer   FF181H    00000H
+                  @@DATS   30_adc     FF181H    00000H
+                  @@DATS   40_digital_IO
+                                      FF181H    00000H
+                  @@DATS   50_interrupt
+                                      FF181H    00000H
+                  @@DATS   60_operation
+                                      FF181H    00000H
+                  @@DATS   70_watercontrol
+                                      FF181H    00000H
+                  @@DATS   80_seatcontrol
+                                      FF181H    00000H
+                  @@DATS   90_drycontrol
+                                      FF181H    00000H
+                  @@DATS   A0_rfmodule
+                                      FF181H    00000H
+                  @@DATS   C0_error   FF181H    00000H
+                  @@DATS   FF_eeprom
+                                      FF181H    00000H
+                  @@DATS   EEL_DESCRIPTOR
+                                      FF181H    00000H
+                  @@DATS   FDL_DESCR
+                                      FF181H    00000H
+                  @@DATS   r_eel_sample_c
+                                      FF181H    00000H
+                  @@DATS   @rom       FF181H    00000H
+         @@INITL                      FF181H    00000H  DSEG UNIT64KP
+                  @@INITL  00_lib     FF181H    00000H
+                  @@INITL  01_Initial
+                                      FF181H    00000H
+                  @@INITL  03_buzzer
+                                      FF181H    00000H
+                  @@INITL  05_nozzle
+                                      FF181H    00000H
+                  @@INITL  06_flowvalve
+                                      FF181H    00000H
+                  @@INITL  07_deodorant
+                                      FF181H    00000H
+                  @@INITL  10_main    FF181H    00000H
+                  @@INITL  20_timer   FF181H    00000H
+                  @@INITL  30_adc     FF181H    00000H
+                  @@INITL  40_digital_IO
+                                      FF181H    00000H
+                  @@INITL  50_interrupt
+                                      FF181H    00000H
+                  @@INITL  60_operation
+                                      FF181H    00000H
+                  @@INITL  70_watercontrol
+                                      FF181H    00000H
+                  @@INITL  80_seatcontrol
+                                      FF181H    00000H
+                  @@INITL  90_drycontrol
+                                      FF181H    00000H
+                  @@INITL  A0_rfmodule
+                                      FF181H    00000H
+                  @@INITL  C0_error   FF181H    00000H
+                  @@INITL  FF_eeprom
+                                      FF181H    00000H
+                  @@INITL  EEL_DESCRIPTOR
+                                      FF181H    00000H
+                  @@INITL  FDL_DESCR
+                                      FF181H    00000H
+                  @@INITL  r_eel_sample_c
+                                      FF181H    00000H
+                  @@INITL  @rom       FF181H    00000H
+         @@DATAL                      FF181H    00000H  DSEG UNIT64KP
+                  @@DATAL  00_lib     FF181H    00000H
+                  @@DATAL  01_Initial
+                                      FF181H    00000H
+                  @@DATAL  03_buzzer
+                                      FF181H    00000H
+                  @@DATAL  05_nozzle
+                                      FF181H    00000H
+                  @@DATAL  06_flowvalve
+                                      FF181H    00000H
+                  @@DATAL  07_deodorant
+                                      FF181H    00000H
+                  @@DATAL  10_main    FF181H    00000H
+                  @@DATAL  20_timer   FF181H    00000H
+                  @@DATAL  30_adc     FF181H    00000H
+                  @@DATAL  40_digital_IO
+                                      FF181H    00000H
+                  @@DATAL  50_interrupt
+                                      FF181H    00000H
+                  @@DATAL  60_operation
+                                      FF181H    00000H
+                  @@DATAL  70_watercontrol
+                                      FF181H    00000H
+                  @@DATAL  80_seatcontrol
+                                      FF181H    00000H
+                  @@DATAL  90_drycontrol
+                                      FF181H    00000H
+                  @@DATAL  A0_rfmodule
+                                      FF181H    00000H
+                  @@DATAL  C0_error   FF181H    00000H
+                  @@DATAL  FF_eeprom
+                                      FF181H    00000H
+                  @@DATAL  EEL_DESCRIPTOR
+                                      FF181H    00000H
+                  @@DATAL  FDL_DESCR
+                                      FF181H    00000H
+                  @@DATAL  r_eel_sample_c
+                                      FF181H    00000H
+                  @@DATAL  @rom       FF181H    00000H
+         @@BITS                       FF181H    00000H  BSEG
+                  @@BITS   @cstart    FF181H.0  00000H.0
+                  @@BITS   00_lib     FF181H.0  00000H.0
+                  @@BITS   01_Initial
+                                      FF181H.0  00000H.0
+                  @@BITS   03_buzzer
+                                      FF181H.0  00000H.0
+                  @@BITS   05_nozzle
+                                      FF181H.0  00000H.0
+                  @@BITS   06_flowvalve
+                                      FF181H.0  00000H.0
+                  @@BITS   07_deodorant
+                                      FF181H.0  00000H.0
+                  @@BITS   10_main    FF181H.0  00000H.0
+                  @@BITS   20_timer   FF181H.0  00000H.0
+                  @@BITS   30_adc     FF181H.0  00000H.0
+                  @@BITS   40_digital_IO
+                                      FF181H.0  00000H.0
+                  @@BITS   50_interrupt
+                                      FF181H.0  00000H.0
+                  @@BITS   60_operation
+                                      FF181H.0  00000H.0
+                  @@BITS   70_watercontrol
+                                      FF181H.0  00000H.0
+                  @@BITS   80_seatcontrol
+                                      FF181H.0  00000H.0
+                  @@BITS   90_drycontrol
+                                      FF181H.0  00000H.0
+                  @@BITS   A0_rfmodule
+                                      FF181H.0  00000H.0
+                  @@BITS   C0_error   FF181H.0  00000H.0
+                  @@BITS   FF_eeprom
+                                      FF181H.0  00000H.0
+                  @@BITS   EEL_DESCRIPTOR
+                                      FF181H.0  00000H.0
+                  @@BITS   FDL_DESCR
+                                      FF181H.0  00000H.0
+                  @@BITS   r_eel_sample_c
+                                      FF181H.0  00000H.0
+* gap *                               FF181H    00001H
+         @@DATA                       FF182H    0029CH  DSEG BASEP
+                  @@DATA   @cstart    FF182H    000B8H
+                  @@DATA   00_lib     FF23AH    00002H
+                  @@DATA   01_Initial
+                                      FF23CH    00004H
+                  @@DATA   03_buzzer
+                                      FF240H    00006H
+                  @@DATA   05_nozzle
+                                      FF246H    00010H
+                  @@DATA   06_flowvalve
+                                      FF256H    00014H
+                  @@DATA   07_deodorant
+                                      FF26AH    00006H
+                  @@DATA   10_main    FF270H    00002H
+                  @@DATA   20_timer   FF272H    0000CH
+                  @@DATA   30_adc     FF27EH    0001EH
+                  @@DATA   40_digital_IO
+                                      FF29CH    00018H
+                  @@DATA   50_interrupt
+                                      FF2B4H    0001CH
+                  @@DATA   60_operation
+                                      FF2D0H    0002EH
+                  @@DATA   70_watercontrol
+                                      FF2FEH    0005EH
+                  @@DATA   80_seatcontrol
+                                      FF35CH    0002AH
+                  @@DATA   90_drycontrol
+                                      FF386H    00014H
+                  @@DATA   A0_rfmodule
+                                      FF39AH    0004CH
+                  @@DATA   C0_error   FF3E6H    00008H
+                  @@DATA   FF_eeprom
+                                      FF3EEH    00016H
+                  @@DATA   EEL_DESCRIPTOR
+                                      FF404H    00000H
+                  @@DATA   FDL_DESCR
+                                      FF404H    00000H
+                  @@DATA   r_eel_sample_c
+                                      FF404H    0001AH
+                  @@DATA   @rom       FF41EH    00000H
+* gap *                               FF41EH    00A01H
+
+  MEMORY=RAM_SADDR
+  BASE ADDRESS=FFE20H   SIZE=001E0H
+         OUTPUT   INPUT    INPUT      BASE      SIZE
+         SEGMENT  SEGMENT  MODULE     ADDRESS
+         EEL_SDAT                     FFE20H    00001H  DSEG SADDRP
+                  EEL_SDAT eel_data   FFE20H    00001H
+* gap *                               FFE21H    00001H
+         FDL_SDAT                     FFE22H    00002H  DSEG SADDRP
+                  FDL_SDAT fdl_data   FFE22H    00002H
+* gap *                               FFE24H    000B0H
+         @@SEGREG                     FFED4H    00004H  DSEG AT
+                  @@SEGREG @SEGREG    FFED4H    00004H
+         @@RTARG0                     FFED8H    00008H  DSEG AT
+                  @@RTARG0 @RTARG0    FFED8H    00008H
+* gap *                               FFEE0H    00020H
+* gap (Not Free Area) *               FFF00H    00100H
+
+
+
+*** Local symbol list ***
+
+MODULE    ATTR       VALUE    NAME
+
+@cstart
+          MOD                 @cstart
+          NUM        00000H   _STATIC
+          NUM        00000H   _PASCAL
+          NUM        00000H   _SAVERSVD
+          NUM        00000H   _OLDFUNC
+          NUM        00000H   _RL78_2
+          NUM        00000H   _XMAC
+          NUM        00000H   _XMULDIV
+          NUM        00000H   _XMUL
+          NUM        00000H   _FLASH
+          NUM        00000H   _RAMFUNC
+          NUM        00000H   _MIRROR
+          NUM        00001H   _ESCOPY
+          NUM        00001H   _LIBCNSTFAR
+          NUM        00001H   _ORGFUNC
+          NUM        00001H   _CODEFAR
+          NUM        00000H   _DATAFAR
+          NUM        00000H   _DHRYSTONE
+          NUM        00001H   _PATCH01
+          NUM        00001H   BRKSW
+          NUM        00001H   EXITSW
+          NUM        00001H   RANDSW
+          NUM        00001H   DIVSW
+          NUM        00001H   LDIVSW
+          NUM        00001H   FLOATSW
+          NUM        00001H   STRTOKSW
+          DSEG                @@DATA
+          CSEG                @@VECT00
+          CSEG                @@LCODE
+          ADDR       000F8H   LSADR1
+          ADDR       00108H   LSADR2
+          ADDR       00116H   LSADR3
+          ADDR       00124H   LSADR4
+          ADDR       00004H   _@R_INIT
+          ADDR       FF080H   _@INIT
+          ADDR       0013CH   LINIT2
+          ADDR       00137H   LINIT1
+          ADDR       FF23AH   _@DATA
+          ADDR       0014EH   LDATA2
+          ADDR       0014AH   LDATA1
+          ADDR       00002H   _@R_INIS
+          ADDR       FF181H   _@INIS
+          ADDR       00160H   LINIS2
+          ADDR       0015BH   LINIS1
+          ADDR       FF181H   _@DATS
+          ADDR       00172H   LDATS2
+          ADDR       0016EH   LDATS1
+          CSEG                @@R_INIT
+          CSEG                @@R_INIS
+          DSEG                @@INIT
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CALT
+          CSEG                @@CNST
+          CSEG                @@CNSTL
+          BSEG                @@BITS
+option
+          MOD                 option
+          CSEG                OPT
+          ADDR       000C0H   OPTION1
+00_lib
+          MOD                 00_lib
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+                     00000H   .7fake
+                     00000H   _A
+                     00001H   _B
+                     00002H   _C
+                     00003H   _Lo
+                     00004H   _Ln
+                     00005H   _En
+                     00006H   _OnEn
+          ADDR       FEF00H   _D_Stack
+          ADDR       02000H   _NZPhaseDB
+          ADDR       02004H   _RearLocation
+          ADDR       02012H   _FrontLocation
+          ADDR       02020H   _WidRearLocation
+          ADDR       0202EH   _RearMLocation
+          ADDR       02042H   _FrontMLocation
+          ADDR       02056H   _WidRearMLocation
+          ADDR       0206AH   _FVPhaseDB
+          ADDR       0206EH   _DT_FVRLocation
+          ADDR       0207AH   _DT_FVFLocation
+          ADDR       02086H   _DT_FVWLocation
+          ADDR       02092H   _DT_AdcChannel
+          ADDR       02096H   _DT_WtParametor
+          ADDR       02172H   _DT_WtSetTemp
+          ADDR       0217CH   _DT_SsSetTemp
+          ADDR       02186H   _DT_DYFan
+          ADDR       02188H   _DT_DYHeat_Turbo
+          ADDR       0218EH   _DT_DYHeat_Soft
+          ADDR       02194H   _DRYPhaseDB
+          ADDR       02198H   _DryLocation
+          ADDR       021A2H   _DT_EepBlockInit
+                     00000H   _p
+                     00008H   _dt
+01_Initial
+          MOD                 01_Initial
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+          ADDR       FEF00H   _D_Stack
+          ADDR       021B4H   _NZPhaseDB
+          ADDR       021B8H   _RearLocation
+          ADDR       021C6H   _FrontLocation
+          ADDR       021D4H   _WidRearLocation
+          ADDR       021E2H   _RearMLocation
+          ADDR       021F6H   _FrontMLocation
+          ADDR       0220AH   _WidRearMLocation
+          ADDR       0221EH   _FVPhaseDB
+          ADDR       02222H   _DT_FVRLocation
+          ADDR       0222EH   _DT_FVFLocation
+          ADDR       0223AH   _DT_FVWLocation
+          ADDR       02246H   _DT_AdcChannel
+          ADDR       0224AH   _DT_WtParametor
+          ADDR       02326H   _DT_WtSetTemp
+          ADDR       02330H   _DT_SsSetTemp
+          ADDR       0233AH   _DT_DYFan
+          ADDR       0233CH   _DT_DYHeat_Turbo
+          ADDR       02342H   _DT_DYHeat_Soft
+          ADDR       02348H   _DRYPhaseDB
+          ADDR       0234CH   _DryLocation
+          ADDR       02356H   _DT_EepBlockInit
+                     00103H   _i
+03_buzzer
+          MOD                 03_buzzer
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                subCODEL
+          CSEG                @@BASE
+          ADDR       FEF00H   _D_Stack
+          ADDR       02368H   _NZPhaseDB
+          ADDR       0236CH   _RearLocation
+          ADDR       0237AH   _FrontLocation
+          ADDR       02388H   _WidRearLocation
+          ADDR       02396H   _RearMLocation
+          ADDR       023AAH   _FrontMLocation
+          ADDR       023BEH   _WidRearMLocation
+          ADDR       023D2H   _FVPhaseDB
+          ADDR       023D6H   _DT_FVRLocation
+          ADDR       023E2H   _DT_FVFLocation
+          ADDR       023EEH   _DT_FVWLocation
+          ADDR       023FAH   _DT_AdcChannel
+          ADDR       023FEH   _DT_WtParametor
+          ADDR       024DAH   _DT_WtSetTemp
+          ADDR       024E4H   _DT_SsSetTemp
+          ADDR       024EEH   _DT_DYFan
+          ADDR       024F0H   _DT_DYHeat_Turbo
+          ADDR       024F6H   _DT_DYHeat_Soft
+          ADDR       024FCH   _DRYPhaseDB
+          ADDR       02500H   _DryLocation
+          ADDR       0250AH   _DT_EepBlockInit
+05_nozzle
+          MOD                 05_nozzle
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                subCODEL
+          CSEG                @@BASE
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+          ADDR       FEF00H   _D_Stack
+          ADDR       0251CH   _NZPhaseDB
+          ADDR       02520H   _RearLocation
+          ADDR       0252EH   _FrontLocation
+          ADDR       0253CH   _WidRearLocation
+          ADDR       0254AH   _RearMLocation
+          ADDR       0255EH   _FrontMLocation
+          ADDR       02572H   _WidRearMLocation
+          ADDR       02586H   _FVPhaseDB
+          ADDR       0258AH   _DT_FVRLocation
+          ADDR       02596H   _DT_FVFLocation
+          ADDR       025A2H   _DT_FVWLocation
+          ADDR       025AEH   _DT_AdcChannel
+          ADDR       025B2H   _DT_WtParametor
+          ADDR       0268EH   _DT_WtSetTemp
+          ADDR       02698H   _DT_SsSetTemp
+          ADDR       026A2H   _DT_DYFan
+          ADDR       026A4H   _DT_DYHeat_Turbo
+          ADDR       026AAH   _DT_DYHeat_Soft
+          ADDR       026B0H   _DRYPhaseDB
+          ADDR       026B4H   _DryLocation
+          ADDR       026BEH   _DT_EepBlockInit
+                     00006H   _ret
+                     00002H   _cnt
+                     0000AH   _speed
+                     00001H   _ret
+                     00006H   _speed
+                     00007H   _ret
+                     00006H   _type
+06_flowvalve
+          MOD                 06_flowvalve
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+          ADDR       FEF00H   _D_Stack
+          ADDR       026D0H   _NZPhaseDB
+          ADDR       026D4H   _RearLocation
+          ADDR       026E2H   _FrontLocation
+          ADDR       026F0H   _WidRearLocation
+          ADDR       026FEH   _RearMLocation
+          ADDR       02712H   _FrontMLocation
+          ADDR       02726H   _WidRearMLocation
+          ADDR       0273AH   _FVPhaseDB
+          ADDR       0273EH   _DT_FVRLocation
+          ADDR       0274AH   _DT_FVFLocation
+          ADDR       02756H   _DT_FVWLocation
+          ADDR       02762H   _DT_AdcChannel
+          ADDR       02766H   _DT_WtParametor
+          ADDR       02842H   _DT_WtSetTemp
+          ADDR       0284CH   _DT_SsSetTemp
+          ADDR       02856H   _DT_DYFan
+          ADDR       02858H   _DT_DYHeat_Turbo
+          ADDR       0285EH   _DT_DYHeat_Soft
+          ADDR       02864H   _DRYPhaseDB
+          ADDR       02868H   _DryLocation
+          ADDR       02872H   _DT_EepBlockInit
+                     00007H   _ret
+                     00006H   _data
+                     00002H   _cnt
+                     0000AH   _speed
+                     00001H   _ret
+                     00006H   _speed
+                     00007H   _ret
+                     00006H   _type
+                     00006H   _ret
+07_deodorant
+          MOD                 07_deodorant
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+          ADDR       FEF00H   _D_Stack
+          ADDR       02884H   _NZPhaseDB
+          ADDR       02888H   _RearLocation
+          ADDR       02896H   _FrontLocation
+          ADDR       028A4H   _WidRearLocation
+          ADDR       028B2H   _RearMLocation
+          ADDR       028C6H   _FrontMLocation
+          ADDR       028DAH   _WidRearMLocation
+          ADDR       028EEH   _FVPhaseDB
+          ADDR       028F2H   _DT_FVRLocation
+          ADDR       028FEH   _DT_FVFLocation
+          ADDR       0290AH   _DT_FVWLocation
+          ADDR       02916H   _DT_AdcChannel
+          ADDR       0291AH   _DT_WtParametor
+          ADDR       029F6H   _DT_WtSetTemp
+          ADDR       02A00H   _DT_SsSetTemp
+          ADDR       02A0AH   _DT_DYFan
+          ADDR       02A0CH   _DT_DYHeat_Turbo
+          ADDR       02A12H   _DT_DYHeat_Soft
+          ADDR       02A18H   _DRYPhaseDB
+          ADDR       02A1CH   _DryLocation
+          ADDR       02A26H   _DT_EepBlockInit
+                     00006H   _speed
+10_main
+          MOD                 10_main
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+          ADDR       FEF00H   _D_Stack
+          ADDR       02A38H   _NZPhaseDB
+          ADDR       02A3CH   _RearLocation
+          ADDR       02A4AH   _FrontLocation
+          ADDR       02A58H   _WidRearLocation
+          ADDR       02A66H   _RearMLocation
+          ADDR       02A7AH   _FrontMLocation
+          ADDR       02A8EH   _WidRearMLocation
+          ADDR       02AA2H   _FVPhaseDB
+          ADDR       02AA6H   _DT_FVRLocation
+          ADDR       02AB2H   _DT_FVFLocation
+          ADDR       02ABEH   _DT_FVWLocation
+          ADDR       02ACAH   _DT_AdcChannel
+          ADDR       02ACEH   _DT_WtParametor
+          ADDR       02BAAH   _DT_WtSetTemp
+          ADDR       02BB4H   _DT_SsSetTemp
+          ADDR       02BBEH   _DT_DYFan
+          ADDR       02BC0H   _DT_DYHeat_Turbo
+          ADDR       02BC6H   _DT_DYHeat_Soft
+          ADDR       02BCCH   _DRYPhaseDB
+          ADDR       02BD0H   _DryLocation
+          ADDR       02BDAH   _DT_EepBlockInit
+20_timer
+          MOD                 20_timer
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+          CSEG                @@VECT30
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+          ADDR       FEF00H   _D_Stack
+          ADDR       02BECH   _NZPhaseDB
+          ADDR       02BF0H   _RearLocation
+          ADDR       02BFEH   _FrontLocation
+          ADDR       02C0CH   _WidRearLocation
+          ADDR       02C1AH   _RearMLocation
+          ADDR       02C2EH   _FrontMLocation
+          ADDR       02C42H   _WidRearMLocation
+          ADDR       02C56H   _FVPhaseDB
+          ADDR       02C5AH   _DT_FVRLocation
+          ADDR       02C66H   _DT_FVFLocation
+          ADDR       02C72H   _DT_FVWLocation
+          ADDR       02C7EH   _DT_AdcChannel
+          ADDR       02C82H   _DT_WtParametor
+          ADDR       02D5EH   _DT_WtSetTemp
+          ADDR       02D68H   _DT_SsSetTemp
+          ADDR       02D72H   _DT_DYFan
+          ADDR       02D74H   _DT_DYHeat_Turbo
+          ADDR       02D7AH   _DT_DYHeat_Soft
+          ADDR       02D80H   _DRYPhaseDB
+          ADDR       02D84H   _DryLocation
+          ADDR       02D8EH   _DT_EepBlockInit
+          ADDR       FF274H   _C_Timer1ms
+          ADDR       FF275H   _C_Timer100us
+          ADDR       FF276H   _C_Timer10ms
+          ADDR       FF277H   _C_Timer100ms
+          ADDR       FF278H   _C_Time1s
+          ADDR       FF279H   _C_Time10s
+          ADDR       FF27AH   _C_Time1min
+          ADDR       FF27BH   _C_Time10min
+          ADDR       FF27CH   _C_Time1h
+          ADDR       059A1H   _Timer100us
+          ADDR       05A76H   _Timer1ms
+          ADDR       05AA5H   _Timer10ms
+          ADDR       05B51H   _Timer100ms
+          ADDR       05BD4H   _Timer1s
+          ADDR       05BF8H   _Timer10s
+          ADDR       05BF9H   _Timer1min
+          ADDR       05C02H   _Timer10min
+          ADDR       05C03H   _Timer1h
+30_adc
+          MOD                 30_adc
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+          ADDR       FEF00H   _D_Stack
+          ADDR       02DA0H   _NZPhaseDB
+          ADDR       02DA4H   _RearLocation
+          ADDR       02DB2H   _FrontLocation
+          ADDR       02DC0H   _WidRearLocation
+          ADDR       02DCEH   _RearMLocation
+          ADDR       02DE2H   _FrontMLocation
+          ADDR       02DF6H   _WidRearMLocation
+          ADDR       02E0AH   _FVPhaseDB
+          ADDR       02E0EH   _DT_FVRLocation
+          ADDR       02E1AH   _DT_FVFLocation
+          ADDR       02E26H   _DT_FVWLocation
+          ADDR       02E32H   _DT_AdcChannel
+          ADDR       02E36H   _DT_WtParametor
+          ADDR       02F12H   _DT_WtSetTemp
+          ADDR       02F1CH   _DT_SsSetTemp
+          ADDR       02F26H   _DT_DYFan
+          ADDR       02F28H   _DT_DYHeat_Turbo
+          ADDR       02F2EH   _DT_DYHeat_Soft
+          ADDR       02F34H   _DRYPhaseDB
+          ADDR       02F38H   _DryLocation
+          ADDR       02F42H   _DT_EepBlockInit
+                     00006H   _i
+                     00006H   _i
+                     00002H   _thdata
+                     0000AH   _ptr
+                     00000H   _work
+                     00002H   _thdata
+                     0000AH   _ptr
+                     00000H   _work
+                     00002H   _thdata
+                     0000AH   _ptr
+                     00000H   _work
+40_digital_IO
+          MOD                 40_digital_IO
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+                     00000H   .4fake
+                     00000H   _b0
+                     00001H   _b1
+                     00000H   .5fake
+                     00000H   _n1
+                     00004H   _n2
+                     00008H   _n3
+                     0000CH   _n4
+                     00000H   .6fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00008H   _b8
+                     00009H   _b9
+                     0000AH   _b10
+                     0000BH   _b11
+                     0000CH   _b12
+                     0000DH   _b13
+                     0000EH   _b14
+                     0000FH   _b15
+                     00000H   .3fake
+                     00000H   _word
+                     00000H   _byte
+                     00000H   _nibble
+                     00000H   _Bit
+          ADDR       FEF00H   _D_Stack
+          ADDR       03BE2H   _NZPhaseDB
+          ADDR       03BE6H   _RearLocation
+          ADDR       03BF4H   _FrontLocation
+          ADDR       03C02H   _WidRearLocation
+          ADDR       03C10H   _RearMLocation
+          ADDR       03C24H   _FrontMLocation
+          ADDR       03C38H   _WidRearMLocation
+          ADDR       03C4CH   _FVPhaseDB
+          ADDR       03C50H   _DT_FVRLocation
+          ADDR       03C5CH   _DT_FVFLocation
+          ADDR       03C68H   _DT_FVWLocation
+          ADDR       03C74H   _DT_AdcChannel
+          ADDR       03C78H   _DT_WtParametor
+          ADDR       03D54H   _DT_WtSetTemp
+          ADDR       03D5EH   _DT_SsSetTemp
+          ADDR       03D68H   _DT_DYFan
+          ADDR       03D6AH   _DT_DYHeat_Turbo
+          ADDR       03D70H   _DT_DYHeat_Soft
+          ADDR       03D76H   _DRYPhaseDB
+          ADDR       03D7AH   _DryLocation
+          ADDR       03D84H   _DT_EepBlockInit
+                     00006H   _Key
+                     00002H   _C_ErrBlkCnt
+                     0000AH   _LEDPORT1
+                     00001H   _ret
+50_interrupt
+          MOD                 50_interrupt
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+          CSEG                @@VECT08
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+          ADDR       FEF00H   _D_Stack
+          ADDR       03D96H   _NZPhaseDB
+          ADDR       03D9AH   _RearLocation
+          ADDR       03DA8H   _FrontLocation
+          ADDR       03DB6H   _WidRearLocation
+          ADDR       03DC4H   _RearMLocation
+          ADDR       03DD8H   _FrontMLocation
+          ADDR       03DECH   _WidRearMLocation
+          ADDR       03E00H   _FVPhaseDB
+          ADDR       03E04H   _DT_FVRLocation
+          ADDR       03E10H   _DT_FVFLocation
+          ADDR       03E1CH   _DT_FVWLocation
+          ADDR       03E28H   _DT_AdcChannel
+          ADDR       03E2CH   _DT_WtParametor
+          ADDR       03F08H   _DT_WtSetTemp
+          ADDR       03F12H   _DT_SsSetTemp
+          ADDR       03F1CH   _DT_DYFan
+          ADDR       03F1EH   _DT_DYHeat_Turbo
+          ADDR       03F24H   _DT_DYHeat_Soft
+          ADDR       03F2AH   _DRYPhaseDB
+          ADDR       03F2EH   _DryLocation
+          ADDR       03F38H   _DT_EepBlockInit
+                     00006H   _ret
+60_operation
+          MOD                 60_operation
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                subCODEL
+          CSEG                @@BASE
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+                     00000H   .4fake
+                     00000H   _b0
+                     00001H   _b1
+                     00000H   .5fake
+                     00000H   _n1
+                     00004H   _n2
+                     00008H   _n3
+                     0000CH   _n4
+                     00000H   .6fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00008H   _b8
+                     00009H   _b9
+                     0000AH   _b10
+                     0000BH   _b11
+                     0000CH   _b12
+                     0000DH   _b13
+                     0000EH   _b14
+                     0000FH   _b15
+                     00000H   .3fake
+                     00000H   _word
+                     00000H   _byte
+                     00000H   _nibble
+                     00000H   _Bit
+          ADDR       FEF00H   _D_Stack
+          ADDR       03F4AH   _NZPhaseDB
+          ADDR       03F4EH   _RearLocation
+          ADDR       03F5CH   _FrontLocation
+          ADDR       03F6AH   _WidRearLocation
+          ADDR       03F78H   _RearMLocation
+          ADDR       03F8CH   _FrontMLocation
+          ADDR       03FA0H   _WidRearMLocation
+          ADDR       03FB4H   _FVPhaseDB
+          ADDR       03FB8H   _DT_FVRLocation
+          ADDR       03FC4H   _DT_FVFLocation
+          ADDR       03FD0H   _DT_FVWLocation
+          ADDR       03FDCH   _DT_AdcChannel
+          ADDR       03FE0H   _DT_WtParametor
+          ADDR       040BCH   _DT_WtSetTemp
+          ADDR       040C6H   _DT_SsSetTemp
+          ADDR       040D0H   _DT_DYFan
+          ADDR       040D2H   _DT_DYHeat_Turbo
+          ADDR       040D8H   _DT_DYHeat_Soft
+          ADDR       040DEH   _DRYPhaseDB
+          ADDR       040E2H   _DryLocation
+          ADDR       040ECH   _DT_EepBlockInit
+                     00000H   .32fake
+                     00000H   _exe
+          ADDR       040FEH   _DT_MainOper
+                     00006H   _ret
+                     00007H   _ret
+                     00004H   _l_wtsettemp
+                     00002H   _buff
+                     00000H   _WtValue
+                     00006H   _ret
+                     00006H   _data
+                     00006H   _data
+                     00002H   _Mode
+                     0000AH   _Nozzle
+                     0000CH   _Timer
+                     00001H   _ret
+70_watercontrol
+          MOD                 70_watercontrol
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+                     00000H   .4fake
+                     00000H   _b0
+                     00001H   _b1
+                     00000H   .5fake
+                     00000H   _n1
+                     00004H   _n2
+                     00008H   _n3
+                     0000CH   _n4
+                     00000H   .6fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00008H   _b8
+                     00009H   _b9
+                     0000AH   _b10
+                     0000BH   _b11
+                     0000CH   _b12
+                     0000DH   _b13
+                     0000EH   _b14
+                     0000FH   _b15
+                     00000H   .3fake
+                     00000H   _word
+                     00000H   _byte
+                     00000H   _nibble
+                     00000H   _Bit
+                     00000H   .7fake
+                     00000H   _A
+                     00001H   _B
+                     00002H   _C
+                     00003H   _Lo
+                     00004H   _Ln
+                     00005H   _En
+                     00006H   _OnEn
+          ADDR       FEF00H   _D_Stack
+          ADDR       04122H   _NZPhaseDB
+          ADDR       04126H   _RearLocation
+          ADDR       04134H   _FrontLocation
+          ADDR       04142H   _WidRearLocation
+          ADDR       04150H   _RearMLocation
+          ADDR       04164H   _FrontMLocation
+          ADDR       04178H   _WidRearMLocation
+          ADDR       0418CH   _FVPhaseDB
+          ADDR       04190H   _DT_FVRLocation
+          ADDR       0419CH   _DT_FVFLocation
+          ADDR       041A8H   _DT_FVWLocation
+          ADDR       041B4H   _DT_AdcChannel
+          ADDR       041B8H   _DT_WtParametor
+          ADDR       04294H   _DT_WtSetTemp
+          ADDR       0429EH   _DT_SsSetTemp
+          ADDR       042A8H   _DT_DYFan
+          ADDR       042AAH   _DT_DYHeat_Turbo
+          ADDR       042B0H   _DT_DYHeat_Soft
+          ADDR       042B6H   _DRYPhaseDB
+          ADDR       042BAH   _DryLocation
+          ADDR       042C4H   _DT_EepBlockInit
+                     00006H   _data
+                     00103H   _WtValue
+80_seatcontrol
+          MOD                 80_seatcontrol
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+                     00000H   .14fake
+                     00000H   _Backup
+                     00002H   _cnt
+                     00000H   .7fake
+                     00000H   _A
+                     00001H   _B
+                     00002H   _C
+                     00003H   _Lo
+                     00004H   _Ln
+                     00005H   _En
+                     00006H   _OnEn
+          ADDR       FEF00H   _D_Stack
+          ADDR       042D6H   _NZPhaseDB
+          ADDR       042DAH   _RearLocation
+          ADDR       042E8H   _FrontLocation
+          ADDR       042F6H   _WidRearLocation
+          ADDR       04304H   _RearMLocation
+          ADDR       04318H   _FrontMLocation
+          ADDR       0432CH   _WidRearMLocation
+          ADDR       04340H   _FVPhaseDB
+          ADDR       04344H   _DT_FVRLocation
+          ADDR       04350H   _DT_FVFLocation
+          ADDR       0435CH   _DT_FVWLocation
+          ADDR       04368H   _DT_AdcChannel
+          ADDR       0436CH   _DT_WtParametor
+          ADDR       04448H   _DT_WtSetTemp
+          ADDR       04452H   _DT_SsSetTemp
+          ADDR       0445CH   _DT_DYFan
+          ADDR       0445EH   _DT_DYHeat_Turbo
+          ADDR       04464H   _DT_DYHeat_Soft
+          ADDR       0446AH   _DRYPhaseDB
+          ADDR       0446EH   _DryLocation
+          ADDR       04478H   _DT_EepBlockInit
+                     00103H   _data
+                     00001H   _work
+90_drycontrol
+          MOD                 90_drycontrol
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+          ADDR       FEF00H   _D_Stack
+          ADDR       0448AH   _NZPhaseDB
+          ADDR       0448EH   _RearLocation
+          ADDR       0449CH   _FrontLocation
+          ADDR       044AAH   _WidRearLocation
+          ADDR       044B8H   _RearMLocation
+          ADDR       044CCH   _FrontMLocation
+          ADDR       044E0H   _WidRearMLocation
+          ADDR       044F4H   _FVPhaseDB
+          ADDR       044F8H   _DT_FVRLocation
+          ADDR       04504H   _DT_FVFLocation
+          ADDR       04510H   _DT_FVWLocation
+          ADDR       0451CH   _DT_AdcChannel
+          ADDR       04520H   _DT_WtParametor
+          ADDR       045FCH   _DT_WtSetTemp
+          ADDR       04606H   _DT_SsSetTemp
+          ADDR       04610H   _DT_DYFan
+          ADDR       04612H   _DT_DYHeat_Turbo
+          ADDR       04618H   _DT_DYHeat_Soft
+          ADDR       0461EH   _DRYPhaseDB
+          ADDR       04622H   _DryLocation
+          ADDR       0462CH   _DT_EepBlockInit
+                     00006H   _ret
+                     00002H   _cnt
+                     00001H   _ret
+                     00006H   _speed
+                     00007H   _ret
+                     00006H   _speed
+A0_rfmodule
+          MOD                 A0_rfmodule
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+          CSEG                @@VECT14
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+                     00000H   .4fake
+                     00000H   _b0
+                     00001H   _b1
+                     00000H   .5fake
+                     00000H   _n1
+                     00004H   _n2
+                     00008H   _n3
+                     0000CH   _n4
+                     00000H   .6fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00008H   _b8
+                     00009H   _b9
+                     0000AH   _b10
+                     0000BH   _b11
+                     0000CH   _b12
+                     0000DH   _b13
+                     0000EH   _b14
+                     0000FH   _b15
+                     00000H   .3fake
+                     00000H   _word
+                     00000H   _byte
+                     00000H   _nibble
+                     00000H   _Bit
+          ADDR       FEF00H   _D_Stack
+          ADDR       0463EH   _NZPhaseDB
+          ADDR       04642H   _RearLocation
+          ADDR       04650H   _FrontLocation
+          ADDR       0465EH   _WidRearLocation
+          ADDR       0466CH   _RearMLocation
+          ADDR       04680H   _FrontMLocation
+          ADDR       04694H   _WidRearMLocation
+          ADDR       046A8H   _FVPhaseDB
+          ADDR       046ACH   _DT_FVRLocation
+          ADDR       046B8H   _DT_FVFLocation
+          ADDR       046C4H   _DT_FVWLocation
+          ADDR       046D0H   _DT_AdcChannel
+          ADDR       046D4H   _DT_WtParametor
+          ADDR       047B0H   _DT_WtSetTemp
+          ADDR       047BAH   _DT_SsSetTemp
+          ADDR       047C4H   _DT_DYFan
+          ADDR       047C6H   _DT_DYHeat_Turbo
+          ADDR       047CCH   _DT_DYHeat_Soft
+          ADDR       047D2H   _DRYPhaseDB
+          ADDR       047D6H   _DryLocation
+          ADDR       047E0H   _DT_EepBlockInit
+                     00006H   _data
+                     00000H   .32fake
+                     00000H   _exe
+          ADDR       047F2H   _DT_M_RF_SEQUENCE
+                     00006H   _step
+                     00007H   _i
+                     00006H   _i
+                     00007H   _data
+                     00006H   _flag
+                     00006H   _data
+C0_error
+          MOD                 C0_error
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+          ADDR       FEF00H   _D_Stack
+          ADDR       04802H   _NZPhaseDB
+          ADDR       04806H   _RearLocation
+          ADDR       04814H   _FrontLocation
+          ADDR       04822H   _WidRearLocation
+          ADDR       04830H   _RearMLocation
+          ADDR       04844H   _FrontMLocation
+          ADDR       04858H   _WidRearMLocation
+          ADDR       0486CH   _FVPhaseDB
+          ADDR       04870H   _DT_FVRLocation
+          ADDR       0487CH   _DT_FVFLocation
+          ADDR       04888H   _DT_FVWLocation
+          ADDR       04894H   _DT_AdcChannel
+          ADDR       04898H   _DT_WtParametor
+          ADDR       04974H   _DT_WtSetTemp
+          ADDR       0497EH   _DT_SsSetTemp
+          ADDR       04988H   _DT_DYFan
+          ADDR       0498AH   _DT_DYHeat_Turbo
+          ADDR       04990H   _DT_DYHeat_Soft
+          ADDR       04996H   _DRYPhaseDB
+          ADDR       0499AH   _DryLocation
+          ADDR       049A4H   _DT_EepBlockInit
+                     00006H   _i
+                     00007H   _data
+                     00000H   .32fake
+                     00000H   _exe
+          ADDR       049B6H   _DT_ErrorOper
+                     00006H   _ret
+                     00006H   _ret
+                     00006H   _ret
+                     00006H   _ret
+                     00006H   _ret
+                     00006H   _ret
+                     00006H   _ret
+                     00006H   _ret
+                     00006H   _ret
+                     00006H   _ret
+                     00006H   _ret
+FF_eeprom
+          MOD                 FF_eeprom
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+                     00000H   .0fake
+                     00000H   _b0
+                     00001H   _b1
+                     00002H   _b2
+                     00003H   _b3
+                     00004H   _b4
+                     00005H   _b5
+                     00006H   _b6
+                     00007H   _b7
+                     00000H   .1fake
+                     00000H   _lo
+                     00004H   _hi
+                     00000H   .2fake
+                     00000H   _byte
+                     00000H   _Bit
+                     00000H   _nibble
+          ADDR       FEF00H   _D_Stack
+          ADDR       049E2H   _NZPhaseDB
+          ADDR       049E6H   _RearLocation
+          ADDR       049F4H   _FrontLocation
+          ADDR       04A02H   _WidRearLocation
+          ADDR       04A10H   _RearMLocation
+          ADDR       04A24H   _FrontMLocation
+          ADDR       04A38H   _WidRearMLocation
+          ADDR       04A4CH   _FVPhaseDB
+          ADDR       04A50H   _DT_FVRLocation
+          ADDR       04A5CH   _DT_FVFLocation
+          ADDR       04A68H   _DT_FVWLocation
+          ADDR       04A74H   _DT_AdcChannel
+          ADDR       04A78H   _DT_WtParametor
+          ADDR       04B54H   _DT_WtSetTemp
+          ADDR       04B5EH   _DT_SsSetTemp
+          ADDR       04B68H   _DT_DYFan
+          ADDR       04B6AH   _DT_DYHeat_Turbo
+          ADDR       04B70H   _DT_DYHeat_Soft
+          ADDR       04B76H   _DRYPhaseDB
+          ADDR       04B7AH   _DryLocation
+          ADDR       04B84H   _DT_EepBlockInit
+                     00006H   _i
+                     00007H   _p
+                     00005H   _data
+                     00004H   _data1
+                     00003H   _data2
+                     00002H   _data3
+                     00001H   _data4
+                     00006H   _data
+                     00006H   _data
+                     00006H   _data
+EEL_DESCRIPTOR
+          MOD                 EEL_DESCRIPTOR
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                EEL_CNST
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+          ADDR       FEF00H   _D_Stack
+          ADDR       04B96H   _NZPhaseDB
+          ADDR       04B9AH   _RearLocation
+          ADDR       04BA8H   _FrontLocation
+          ADDR       04BB6H   _WidRearLocation
+          ADDR       04BC4H   _RearMLocation
+          ADDR       04BD8H   _FrontMLocation
+          ADDR       04BECH   _WidRearMLocation
+          ADDR       04C00H   _FVPhaseDB
+          ADDR       04C04H   _DT_FVRLocation
+          ADDR       04C10H   _DT_FVFLocation
+          ADDR       04C1CH   _DT_FVWLocation
+          ADDR       04C28H   _DT_AdcChannel
+          ADDR       04C2CH   _DT_WtParametor
+          ADDR       04D08H   _DT_WtSetTemp
+          ADDR       04D12H   _DT_SsSetTemp
+          ADDR       04D1CH   _DT_DYFan
+          ADDR       04D1EH   _DT_DYHeat_Turbo
+          ADDR       04D24H   _DT_DYHeat_Soft
+          ADDR       04D2AH   _DRYPhaseDB
+          ADDR       04D2EH   _DryLocation
+          ADDR       04D38H   _DT_EepBlockInit
+FDL_DESCR
+          MOD                 FDL_DESCR
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                FDL_CNST
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+                     00000H   .23fake
+                     00000H   _eel_pool_bytes_u16
+                     00002H   _fdl_pool_bytes_u16
+                     00004H   _fdl_delay_u16
+                     00006H   _eel_pool_blocks_u08
+                     00007H   _fdl_pool_blocks_u08
+                     00008H   _fx_MHz_u08
+                     00009H   _wide_voltage_mode_u08
+          ADDR       FEF00H   _D_Stack
+          ADDR       04D4AH   _NZPhaseDB
+          ADDR       04D4EH   _RearLocation
+          ADDR       04D5CH   _FrontLocation
+          ADDR       04D6AH   _WidRearLocation
+          ADDR       04D78H   _RearMLocation
+          ADDR       04D8CH   _FrontMLocation
+          ADDR       04DA0H   _WidRearMLocation
+          ADDR       04DB4H   _FVPhaseDB
+          ADDR       04DB8H   _DT_FVRLocation
+          ADDR       04DC4H   _DT_FVFLocation
+          ADDR       04DD0H   _DT_FVWLocation
+          ADDR       04DDCH   _DT_AdcChannel
+          ADDR       04DE0H   _DT_WtParametor
+          ADDR       04EBCH   _DT_WtSetTemp
+          ADDR       04EC6H   _DT_SsSetTemp
+          ADDR       04ED0H   _DT_DYFan
+          ADDR       04ED2H   _DT_DYHeat_Turbo
+          ADDR       04ED8H   _DT_DYHeat_Soft
+          ADDR       04EDEH   _DRYPhaseDB
+          ADDR       04EE2H   _DryLocation
+          ADDR       04EECH   _DT_EepBlockInit
+r_eel_sample_c
+          MOD                 r_eel_sample_c
+          BSEG                @@BITS
+          CSEG                @@CNST
+          CSEG                @@R_INIT
+          DSEG                @@INIT
+          DSEG                @@DATA
+          CSEG                @@R_INIS
+          DSEG                @@INIS
+          DSEG                @@DATS
+          CSEG                @@CNSTL
+          CSEG                @@RLINIT
+          DSEG                @@INITL
+          DSEG                @@DATAL
+          CSEG                @@CALT
+          CSEG                @@CODE
+          CSEG                @@CODEL
+          CSEG                @@BASE
+                     00000H   .18fake
+                     00000H   _EEL_OK
+                     00001H   _EEL_BUSY
+                     00082H   _EEL_ERR_CONFIGURATION
+                     00083H   _EEL_ERR_INITIALIZATION
+                     00084H   _EEL_ERR_ACCESS_LOCKED
+                     00085H   _EEL_ERR_PARAMETER
+                     00086H   _EEL_ERR_VERIFY
+                     00087H   _EEL_ERR_REJECTED
+                     00088H   _EEL_ERR_NO_INSTANCE
+                     00089H   _EEL_ERR_POOL_FULL
+                     0008AH   _EEL_ERR_POOL_INCONSISTENT
+                     0008BH   _EEL_ERR_POOL_EXHAUSTED
+                     0008CH   _EEL_ERR_INTERNAL
+                     00000H   .21fake
+                     00000H   _FDL_OK
+                     000FFH   _FDL_BUSY
+                     00002H   _FDL_ERR_INITIALIZATION
+                     00003H   _FDL_ERR_REJECTED
+                     00004H   _FDL_ERR_ABORTED
+                     00005H   _FDL_ERR_PARAMETER
+                     00006H   _FDL_ERR_STANDBY
+                     0001AH   _FDL_ERR_ERASE
+                     0001BH   _FDL_ERR_BLANK_VERIFY
+                     0001CH   _FDL_ERR_WRITE
+                     00001H   _FDL_ERR_CONFIGURATION
+                     00000H   .23fake
+                     00000H   _eel_pool_bytes_u16
+                     00002H   _fdl_pool_bytes_u16
+                     00004H   _fdl_delay_u16
+                     00006H   _eel_pool_blocks_u08
+                     00007H   _fdl_pool_blocks_u08
+                     00008H   _fx_MHz_u08
+                     00009H   _wide_voltage_mode_u08
+                     00000H   .16fake
+                     00000H   _EEL_CMD_UNDEFINED
+                     00001H   _EEL_CMD_STARTUP
+                     00002H   _EEL_CMD_WRITE
+                     00003H   _EEL_CMD_READ
+                     00004H   _EEL_CMD_REFRESH
+                     00005H   _EEL_CMD_VERIFY
+                     00006H   _EEL_CMD_FORMAT
+                     00007H   _EEL_CMD_SHUTDOWN
+                     00000H   .19fake
+                     00000H   _address_pu08
+                     00002H   _identifier_u08
+                     00003H   _command_enu
+                     00004H   _status_enu
+          ADDR       FEF00H   _D_Stack
+          ADDR       04EFEH   _NZPhaseDB
+          ADDR       04F02H   _RearLocation
+          ADDR       04F10H   _FrontLocation
+          ADDR       04F1EH   _WidRearLocation
+          ADDR       04F2CH   _RearMLocation
+          ADDR       04F40H   _FrontMLocation
+          ADDR       04F54H   _WidRearMLocation
+          ADDR       04F68H   _FVPhaseDB
+          ADDR       04F6CH   _DT_FVRLocation
+          ADDR       04F78H   _DT_FVFLocation
+          ADDR       04F84H   _DT_FVWLocation
+          ADDR       04F90H   _DT_AdcChannel
+          ADDR       04F94H   _DT_WtParametor
+          ADDR       05070H   _DT_WtSetTemp
+          ADDR       0507AH   _DT_SsSetTemp
+          ADDR       05084H   _DT_DYFan
+          ADDR       05086H   _DT_DYHeat_Turbo
+          ADDR       0508CH   _DT_DYHeat_Soft
+          ADDR       05092H   _DRYPhaseDB
+          ADDR       05096H   _DryLocation
+          ADDR       050A0H   _DT_EepBlockInit
+                     00006H   _ID
+                     00007H   _Data
+                     00006H   _ID
+eel
+          MOD                 eel
+          CSEG                EEL_CODE
+eel_common
+          MOD                 eel_common
+          CSEG                EEL_CODE
+eel_data
+          MOD                 eel_data
+          DSEG                EEL_SDAT
+          CSEG                EEL_CODE
+eel_format
+          MOD                 eel_format
+          CSEG                EEL_CODE
+eel_read
+          MOD                 eel_read
+          CSEG                EEL_CODE
+eel_shutdown
+          MOD                 eel_shutdown
+          CSEG                EEL_CODE
+eel_verify
+          MOD                 eel_verify
+          CSEG                EEL_CODE
+eel_bios
+          MOD                 eel_bios
+          CSEG                EEL_CODE
+eel_functions
+          MOD                 eel_functions
+          CSEG                EEL_CODE
+eel_refresh
+          MOD                 eel_refresh
+          CSEG                EEL_CODE
+eel_startup
+          MOD                 eel_startup
+          CSEG                EEL_CODE
+eel_write
+          MOD                 eel_write
+          CSEG                EEL_CODE
+eel_gdrv_sts
+          MOD                 eel_gdrv_sts
+          CSEG                EEL_CODE
+eel_gspace
+          MOD                 eel_gspace
+          CSEG                EEL_CODE
+fdl
+          MOD                 fdl
+          CSEG                FDL_CODE
+fdl_data
+          MOD                 fdl_data
+          DSEG                FDL_SDAT
+          CSEG                FDL_CODE
+fdl_functions
+          MOD                 fdl_functions
+          CSEG                FDL_CODE
+@divuw
+          MOD                 @divuw
+          CSEG                @@LCODE
+m_fmul
+          MOD                 m_fmul
+          CSEG                @@LCODE
+@lscmp
+          MOD                 @lscmp
+          CSEG                @@LCODE
+@SEGREG
+          MOD                 @SEGREG
+          DSEG                @@SEGREG
+@RTARG0
+          MOD                 @RTARG0
+          DSEG                @@RTARG0
+exit
+          MOD                 exit
+          CSEG                @@LCODEL
+m_fcom1
+          MOD                 m_fcom1
+          CSEG                @@LCODE
+m_fcom5
+          MOD                 m_fcom5
+          CSEG                @@LCODE
+          CSEG                @@CNSTL
+m_fcom6
+          MOD                 m_fcom6
+          CSEG                @@LCODE
+m_fadd
+          MOD                 m_fadd
+          CSEG                @@LCODE
+m_fsub
+          MOD                 m_fsub
+          CSEG                @@LCODE
+m_fdec
+          MOD                 m_fdec
+          CSEG                @@LCODE
+m_fcmp
+          MOD                 m_fcmp
+          CSEG                @@LCODE
+m_ftols
+          MOD                 m_ftols
+          CSEG                @@LCODE
+m_ftolu
+          MOD                 m_ftolu
+          CSEG                @@LCODE
+m_lstof
+          MOD                 m_lstof
+          CSEG                @@LCODE
+m_lutof
+          MOD                 m_lutof
+          CSEG                @@LCODE
+@rom
+          MOD                 @rom
+          CSEG                @@R_INIT
+          CSEG                @@RLINIT
+          CSEG                @@R_INIS
+          DSEG                @@INIT
+          DSEG                @@INITL
+          DSEG                @@DATA
+          DSEG                @@DATAL
+          DSEG                @@INIS
+          DSEG                @@DATS
+
+
+
+*** Public symbol list ***
+
+MODULE    ATTR       VALUE    NAME
+
+@cstart
+          ADDR       000D8H   _@cstart
+          ADDR       00180H   _@cend
+          ADDR       FF218H   _@BRKADR
+          ADDR       FF21AH   _@MEMTOP
+          ADDR       FF23AH   _@MEMBTM
+          ADDR       FF182H   _@FNCTBL
+          ADDR       FF202H   _@FNCENT
+          ADDR       FF204H   _@SEED
+          ADDR       FF208H   _@DIVR
+          ADDR       FF20CH   _@LDIVR
+          ADDR       FF214H   _@TOKPTR
+          ADDR       FF216H   _errno
+10_main
+                     0589BH   _main
+          NUM        FF180H   _@STBEG
+exit
+          ADDR       01780H   _exit
+@rom
+          ADDR       00006H   _?R_INIT
+          ADDR       00002H   _?RLINIT
+          ADDR       00002H   _?R_INIS
+          ADDR       FF41EH   _?DATA
+          ADDR       FF181H   _?DATAL
+          ADDR       FF181H   _?DATS
+00_lib
+                     050B2H   _lib_itti3
+                     0511FH   _WtOutputoper
+                     FF23AH   _F_FactoryFlag
+40_digital_IO
+                     FF2ACH   _M_WtOutputMode
+50_interrupt
+                     FF2BAH   _F_HeaterOper
+60_operation
+                     FF2EAH   _T_OperTime
+06_flowvalve
+                     0555AH   _FlowValve_Set
+60_operation
+                     FF2E8H   _F_NozzleCheck
+05_nozzle
+                     09185H   _Nozzle_Set
+01_Initial
+                     0520BH   _Reset_Init
+                     052B7H   _Set_PortMode
+                     052ECH   _Initial_Port
+                     05306H   _Hardwait_Set
+                     05311H   _Function_Init
+                     05341H   _HardWaitLoop
+                     FF23CH   _T_HardWait
+                     FF23DH   _T_InitBuzzerTimer
+                     FF23EH   _F_InitFlag
+10_main
+                     FF270H   _M_Program
+20_timer
+                     05919H   _Timer_Init
+03_buzzer
+                     08F32H   _ToneGen_Init
+30_adc
+                     05C04H   _AD_Init
+40_digital_IO
+                     05DA4H   _DigitalIOInit
+50_interrupt
+                     061C2H   _InterruptInit
+60_operation
+                     09450H   _OperationInit
+70_watercontrol
+                     0622AH   _WaterInit
+06_flowvalve
+                     0542AH   _FlowValve_Init
+05_nozzle
+                     09090H   _Nozzle_Init
+90_drycontrol
+                     07DCCH   _DryInit
+A0_rfmodule
+                     07FB9H   _RfInit
+FF_eeprom
+                     08B68H   _Eeprom_Init
+80_seatcontrol
+                     FF37EH   _SeatLowTempBPTimer
+40_digital_IO
+                     FF2ABH   _T_Manual_PairingEnable
+20_timer
+                     05942H   _Timer
+30_adc
+                     05CC0H   _Load_Temperature
+03_buzzer
+                     08F52H   _ToneGen
+80_seatcontrol
+                     07C94H   _SeatControl
+A0_rfmodule
+                     0800CH   _RFControl
+03_buzzer
+                     FF241H   _ToneStep
+90_drycontrol
+                     07DEAH   _Dry_Reset
+05_nozzle
+                     090AFH   _Nozzle_Reset
+06_flowvalve
+                     05448H   _FlowValve_Reset
+C0_error
+                     FF3ECH   _F_WtNotChecking
+03_buzzer
+                     FF240H   _T_BuzzerOnTime
+                     FF242H   _ToneStep_Sub1
+                     FF243H   _ToneStep_Sub2
+                     FF244H   _ToneStep_Sub3
+                     FF245H   _M_BuzzerOnOff
+05_nozzle
+                     091C0H   _Nozzle_Move
+                     092F2H   _NZMoveFun
+                     0940DH   _Auto_NozzleControl
+                     FF246H   _M_NZInitStep
+                     FF247H   _T_NZSpeed
+                     FF248H   _C_NZMove
+                     FF24AH   _C_NZPosition
+                     FF24CH   _T_NZBrake
+                     FF24DH   _M_NZBrakeStep
+                     FF24EH   _M_NzRpmStep
+                     FF24FH   _C_NzRpmCounter
+                     FF250H   _C_NzBackLash
+                     FF251H   _f_NzBackLashOper
+                     FF252H   _B_NozzleBuff
+                     FF253H   _T_NozzleResetWait
+                     FF254H   _M_NozzleBusy
+60_operation
+                     FF2DFH   _OperFlag
+06_flowvalve
+                     FF258H   _M_FVBrakeStep
+A0_rfmodule
+                     FF3CDH   _D_RxRearNzVal
+                     FF3DBH   _D_RxKidsNzVal
+                     FF3D0H   _D_RxFrontNzVal
+                     FF3D8H   _D_RxWideRearNzVal
+60_operation
+                     FF2DDH   _M_AutoOperMode
+06_flowvalve
+                     0557FH   _FlowValve_Move
+                     056C2H   _MassageFun
+                     05761H   _Auto_FlowValveControl
+                     057A4H   _FV_Reset
+                     FF256H   _T_FlowValveSelf
+                     FF257H   _T_FVBrake
+                     FF259H   _M_FVInitStep
+                     FF25AH   _C_FVMove
+                     FF25CH   _C_FVPosition
+                     FF25EH   _T_FVSpeed
+                     FF25FH   _M_FvRpmStep
+                     FF260H   _C_FvRpmCounter
+                     FF261H   _C_FvBackLash
+                     FF262H   _f_FvBackLashOper
+                     FF263H   _B_FlowValveBuff
+                     FF264H   _C_FlowValveResetCount
+                     FF265H   _M_FVResetStep
+                     FF266H   _T_FmCheck
+                     FF267H   _F_CompulsionStop
+                     FF268H   _M_FVBusy
+                     FF269H   _F_FV_Directionflag
+60_operation
+                     FF2EEH   _T_SolOffWait
+70_watercontrol
+                     FF342H   _DC_FmPulse
+A0_rfmodule
+                     FF3CEH   _D_RxRearFvVal
+                     FF3D1H   _D_RxFrontFvVal
+07_deodorant
+                     05801H   _Deodorant_Fan_Oper
+                     0582AH   _Deodorant_Fan_Control
+                     FF26AH   _C_DeodorantPwm10ms
+                     FF26CH   _Deodorant_SSON_Step
+                     FF26DH   _Deodorant_SSOFF_Step
+                     FF26EH   _T_Deodorant_OperTime
+                     FF26FH   _F_DeodorantFlag
+80_seatcontrol
+                     FF384H   _F_SSON_Oper_Flag
+10_main
+                     058B6H   _MainLoop_Set
+                     058C3H   _PowerReset
+                     058CDH   _MainLoop
+                     0590BH   _LoopLoop
+                     FF271H   _MainTimerCount
+50_interrupt
+                     FF2BCH   _T_PowerReset
+60_operation
+                     09461H   _Operation_Control
+FF_eeprom
+                     08C73H   _Eeprom_Control
+50_interrupt
+                     06200H   _ZeroCrossChk
+70_watercontrol
+                     06283H   _WaterHeaterControl
+90_drycontrol
+                     07F96H   _DryHeaterControl
+40_digital_IO
+                     05FF1H   _LED_Display
+C0_error
+                     08A53H   _Error_Control
+20_timer
+                     006E5H   _R_TAU0_CH2_Int
+          ADDR       00030H   _@vect30
+                     FF272H   _C_MainPassCheck
+                     FF273H   _F_TimerFlag
+70_watercontrol
+                     06241H   _FlowMeter_Check
+50_interrupt
+                     FF2B4H   _T_ZC_Chk_Max
+                     FF2B6H   _T_ZC_Chk_Min
+                     FF2BBH   _F_LinearTransOper
+                     FF2C8H   _Power_Cnt
+                     FF2BDH   _Backup_Port
+                     FF2CBH   _Backup_Move
+                     FF2CCH   _Backup_Massage
+                     FF2CEH   _NoPowerCounter
+@RTARG0
+          ADDR       FFED8H   _@RTARG0
+          ADDR       FFEDAH   _@RTARG2
+          ADDR       FFEDCH   _@RTARG4
+@lscmp
+          ADDR       002DFH   @@lscmp
+90_drycontrol
+                     FF38CH   _T_DASpeed
+30_adc
+                     05C39H   _Input_AD
+70_watercontrol
+                     FF32CH   _T_WtDeltaT
+                     FF32EH   _T_WtDeltaT_Self
+40_digital_IO
+                     05DBCH   _SideKeyStatus
+                     FF2AFH   _F_KeyFlag
+                     05F83H   _LED_Status
+                     05FD2H   _Init_LED_Status
+A0_rfmodule
+                     FF3CCH   _RfFlag
+40_digital_IO
+                     05F9DH   _LED_Status_Pair
+A0_rfmodule
+                     FF3C7H   _T_RfRecWaitTime
+30_adc
+                     FF292H   _T_Adcheck
+80_seatcontrol
+                     FF36FH   _T_SeatCheck
+70_watercontrol
+                     FF346H   _T_FmCheckTimer
+90_drycontrol
+                     FF392H   _T_DABrake
+C0_error
+                     FF3EAH   _T_ErrLedDisplay
+60_operation
+                     FF2F6H   _T_WtOverTempChk
+                     FF2FAH   _T_FvMoveTimer
+40_digital_IO
+                     FF2A9H   _T_Error_LedOnTime
+                     FF2AAH   _T_Error_LedOnTerm
+70_watercontrol
+                     FF318H   _T_WPHTimer
+                     FF31AH   _No__WPHTimer
+FF_eeprom
+                     FF3FFH   _T_EepBlock2
+                     FF400H   _T_EepBlock3
+                     FF401H   _T_EepBlock4
+                     FF402H   _T_EepBlock7
+C0_error
+                     FF3E8H   _T_ErrBuzzer
+60_operation
+                     FF2EFH   _T_AfterSelfClean
+90_drycontrol
+                     FF398H   _T_DryStopDelay
+60_operation
+                     FF2F1H   _T_BuzzerOnOff
+70_watercontrol
+                     FF359H   _T_WtCheckTime
+60_operation
+                     FF2F0H   _T_WtHighCutThrow
+@SEGREG
+          ADDR       FFED4H   _@SEGAX
+          ADDR       FFED6H   _@SEGDE
+30_adc
+                     05D0BH   _Change_Temp0
+                     05D3EH   _Change_Temp1
+                     05D71H   _Change_Temp2
+                     FF27EH   _D_NowAdc
+                     FF284H   _D_SumAdc
+                     FF28AH   _D_AdcAve
+                     FF290H   _C_ChIndex
+                     FF291H   _C_AdcRepeat
+                     FF294H   _D_T_TempSensor
+                     FF29AH   _F_AdcFlag
+                     02F54H   _DT_TemInData
+                     0335CH   _DT_TemOutData
+                     037E2H   _DT_TemSeatData
+40_digital_IO
+                     05E42H   _SideKey_ActiveDown
+                     0604DH   _Error_Code_LED_BlinkCnt
+                     06122H   _Error_LED_Out
+                     FF29CH   _Switch
+                     FF29DH   _Led_Blk
+                     FF29EH   _BackupKey
+                     FF2A0H   _KeyDelayCount
+                     FF2A2H   _DrainKeyCount
+                     FF2A3H   _ledStatusCount
+                     FF2A4H   _ledStatusCount1
+                     FF2A5H   _ledStatusCount2
+                     FF2A6H   _C_PairLEDCnt
+                     FF2A7H   _Error_Led_Step
+                     FF2A8H   _Manual_Pairing_Step
+                     FF2ADH   _F_WtOutputLongflag
+                     FF2AEH   _Stop_Buzcnt
+                     FF2B0H   _F_LEDFlag
+                     FF2B1H   _C_ErrBlkCnt
+                     FF2B2H   _C_LEDCnt
+80_seatcontrol
+                     FF37AH   _DI_SeatLevel
+60_operation
+                     FF2D0H   _M_OPStep
+                     FF2E0H   _F_KeyData_1
+                     FF2DCH   _M_EcoMode
+C0_error
+                     FF3E6H   _D_ErrorCode
+                     FF3E7H   _Error_Led_Clear_Cnt
+50_interrupt
+                     00745H   _ZeroCrossInt
+          ADDR       00008H   _@vect08
+                     FF2B8H   _C_ZeroErrorCounter
+                     FF2B9H   _F_ZeroCrossErr
+                     FF2CAH   _InPower_Cnt
+70_watercontrol
+                     FF304H   _WaterHeaterCount
+m_lstof
+          ADDR       00682H   @@lstof
+70_watercontrol
+                     FF30AH   _D_WaterHeaterOnTime
+m_fadd
+          ADDR       0040BH   @@fadd
+@RTARG0
+          ADDR       FFEDBH   _@RTARG3
+m_ftolu
+          ADDR       00657H   @@ftolu
+m_ftols
+          ADDR       005DFH   @@ftols
+70_watercontrol
+                     FF300H   _WaterHeaterOut
+                     FF306H   _D_WaterHeaterOut
+                     FF312H   _WHPOut
+                     FF31CH   _Error
+                     FF324H   _Kp_Term
+                     FF320H   _I_Error
+                     FF328H   _Ki_Term
+                     FF330H   _PIDHeaterOut
+80_seatcontrol
+                     FF366H   _C_SeatTracTotal
+m_fcmp
+          ADDR       00594H   @@fcmp
+80_seatcontrol
+                     FF36EH   _F_SeatPwmSet
+m_fdec
+          ADDR       00559H   @@fdec
+80_seatcontrol
+                     FF36AH   _C_SHPwm
+90_drycontrol
+                     FF38DH   _C_DryTracTotal
+                     FF38EH   _C_DryTracOntime
+60_operation
+                     09472H   _KeyScanService
+                     094FDH   _SelfCleanning_Before
+                     0AF51H   _AfterSelfCln
+                     0B317H   _SC_MainOperStep00
+                     0B393H   _SC_MainOperStep10
+                     0B458H   _SC_MainOperStep20
+                     0B50AH   _SC_MainOperStep30
+                     0B5D5H   _SC_MainOperStep40
+                     0B782H   _SC_MainOperStep50
+                     0B8ECH   _SC_MainOperStep60
+                     0B9ACH   _SC_MainOperStep80
+                     0BB05H   _SC_MainOperStep90
+                     0BBF3H   _Massage_Move_Control
+                     FF2D1H   _M_SelClrStep_10
+                     FF2D2H   _M_SelClrStep_20
+                     FF2D3H   _M_SelClrStep_30
+                     FF2D4H   _M_SelClrStep_40
+                     FF2D5H   _M_SelClrStep_50
+                     FF2D6H   _M_SelClrStep_60
+                     FF2D7H   _M_SelClrStep_70
+                     FF2D8H   _M_SelClrStep_80
+                     FF2D9H   _M_SelClrStep_90
+                     FF2DAH   _M_BeforeSelfcln
+                     FF2DBH   _M_AfterSelfcln
+                     FF2DEH   _M_AFOnOFFMode
+                     FF2E2H   _F_KeyData_2
+                     FF2E4H   _B_KeyBackUp_1
+                     FF2E6H   _B_KeyBackUp_2
+                     FF2E9H   _F_CleanningKeyflag
+                     FF2ECH   _F_Stop
+                     FF2EDH   _F_Remote_OperStop
+                     FF2F2H   _F_FVResetBusy
+                     FF2F3H   _D_SelClrfRevision
+                     FF2F4H   _F_NozzleReset
+                     FF2F5H   _F_SelfCleaning_END
+                     FF2F8H   _B_WtTracOntime
+                     FF2F9H   _B_WtTempRevision
+                     FF2FBH   _f_SelfTime
+                     FF2FCH   _f_DryTurboOper
+70_watercontrol
+                     07C66H   _PIDControl_OFF
+                     FF336H   _WtValuebuf
+                     FF352H   _D_WtSetTemp
+                     FF354H   _D_WtSetTempBack
+                     FF347H   _F_WHFlag
+90_drycontrol
+                     07E42H   _DryArm_Set
+70_watercontrol
+                     FF2FEH   _D_RxWtTemSetVal
+                     FF35AH   _D_OperTime
+@divuw
+          ADDR       00180H   @@divuw
+70_watercontrol
+                     FF34EH   _D_WtFlow
+m_fmul
+          ADDR       001B4H   @@fmul
+70_watercontrol
+                     FF334H   _AC_VoltRate
+@RTARG0
+          ADDR       FFEDEH   _@RTARG6
+70_watercontrol
+                     FF316H   _T_NoHeatLimet
+A0_rfmodule
+                     FF3D6H   _D_RxWideRearFvVal
+                     FF3CFH   _BD_RxRearFvVal
+                     FF3DDH   _BD_RxKidsFvVal
+                     FF3D7H   _BD_RxWideRearFvVal
+                     FF3D2H   _BD_RxFrontFvVal
+                     FF3E4H   _Move_Cnt
+90_drycontrol
+                     FF399H   _F_Dry_Operflag
+                     07F6DH   _DryFan_Oper
+                     FF388H   _C_DAPosition
+                     FF38AH   _C_DAMove
+A0_rfmodule
+                     FF3E5H   _B_OperModeBefore
+                     FF3D4H   _D_RxDryTempVal
+                     FF3D5H   _D_RxDryFanVal
+                     FF3DCH   _D_RxKidsFvVal
+70_watercontrol
+                     06305H   _WaterTempControl
+                     FF30EH   _WHOOutTemp
+                     FF338H   _C_FMEdgeCnt
+                     FF340H   _BC_FmPulse
+                     FF344H   _Flow_Value
+                     FF348H   _C_WtHighLevel
+                     FF349H   _C_WtLowLevel
+                     FF34AH   _C_FmEdge
+                     FF34BH   _FmPulseHighLevel
+                     FF34CH   _FmPulseLowLevel
+                     FF356H   _D_WtSetTempOld
+                     FF358H   _B_WtTemSetVal
+A0_rfmodule
+                     FF3DEH   _D_RFRxBuff
+80_seatcontrol
+                     FF364H   _D_RxSeatTempSetVal
+m_fsub
+          ADDR       00545H   @@fsub
+80_seatcontrol
+                     07C9CH   _SeatTempControl
+                     07D4EH   _Seat_OnOff_Check
+                     FF35CH   _D_StOper
+                     FF35EH   _D_SeatTemp
+                     FF362H   _D_SeatSetTemp
+                     FF370H   _F_SeatTempControl
+                     FF372H   _BI_SeatInput
+                     FF37BH   _DI_SeatOnEdge
+                     FF37CH   _DI_SeatOffEdge
+                     FF380H   _T_SSON_Time
+                     FF381H   _T_SSOFF_Time
+                     FF382H   _SSON_Step
+                     FF383H   _SSOFF_Step
+90_drycontrol
+                     07E65H   _DryArm_Move
+                     FF386H   _M_DAResetStep
+                     FF38FH   _C_DryOn
+                     FF390H   _C_DryPwm10ms
+                     FF393H   _M_DABrakeStep
+                     FF394H   _M_DaRpmStep
+                     FF395H   _C_DaRpmCounter
+                     FF396H   _C_DaBackLash
+                     FF397H   _f_DaBackLashOper
+A0_rfmodule
+                     00921H   _Uart2_Tx
+                     00945H   _Uart2_Rx
+                     0801DH   _RfSet
+                     08064H   _M_RF_Uart2_00
+                     08069H   _M_RF_Uart2_10
+                     0810EH   _M_RF_Uart2_20
+                     08321H   _M_RF_Uart2_30
+                     0832DH   _KeyIP
+                     08818H   _SubKey
+          ADDR       00014H   _@vect14
+          ADDR       00016H   _@vect16
+                     FF39AH   _D_Rf_Step
+                     FF39BH   _BI_RfRecData
+                     FF3A8H   _DI_RfRecData
+                     FF3B5H   _BO_RfTraData
+                     FF3C2H   _D_RfModuleID
+                     FF3C8H   _C_RfDataCount
+                     FF3C9H   _C_RfTxCount
+                     FF3CAH   _D_RxCheckSum
+                     FF3CBH   _RfInitErrCount
+                     FF3D3H   _D_RxDryArmVal
+                     FF3D9H   _D_RxSoftRearFvVal
+                     FF3DAH   _D_RxSoftRearNzVal
+                     FF3E2H   _KeyCode
+FF_eeprom
+                     FF3EEH   _SetData
+C0_error
+                     08A8FH   _SC_error10
+                     08A9EH   _SC_error20
+                     08AB0H   _SC_error21
+                     08ACAH   _SC_error22
+                     08ADCH   _SC_error30
+                     08AEEH   _SC_error31
+                     08B08H   _SC_error32
+                     08B1AH   _SC_error40
+                     08B2CH   _SC_error41
+                     08B46H   _SC_error42
+                     08B58H   _SC_error60
+FF_eeprom
+                     08C8EH   _Eeprom_Block1
+                     08C8FH   _Eeprom_Block2
+                     08D01H   _Eeprom_Block3
+                     08D44H   _Eeprom_Block4
+                     08D87H   _Eeprom_Block5
+                     08D88H   _Eeprom_Block6
+                     08D89H   _Eeprom_Block7
+                     08DCCH   _Eeprom_Block10_14
+                     08E5EH   _Eeprom_Block15
+                     FF3FEH   _T_EepOper
+r_eel_sample_c
+                     08E73H   _EEL_init
+                     08EFEH   _EEL_Read
+                     08EC9H   _EEL_Write
+EEL_DESCRIPTOR
+                     00018H   _eel_descriptor
+                     0002AH   _eel_internal_cfg_cau08
+FDL_DESCR
+                     0000AH   _fdl_descriptor_str
+r_eel_sample_c
+                     08E5FH   _EEL_BusyCheck
+                     08F22H   _EEL_Stop
+                     FF404H   _dtyEelReq
+                     FF40AH   _dubWriteBuffer
+                     FF414H   _dubReadBuffer
+                     FF080H   _fdlStatus
+eel
+          ADDR       00AC3H   _EEL_Execute
+          ADDR       00ACCH   _EEL_Handler
+fdl
+          ADDR       01544H   _FDL_Init
+          ADDR       01593H   _FDL_Open
+eel
+          ADDR       00A8AH   _EEL_Init
+          ADDR       00AB6H   _EEL_Open
+          ADDR       00ABAH   _EEL_Close
+fdl
+          ADDR       015A6H   _FDL_Close
+eel_data
+          ADDR       FFE20H   _EEL_flags_u08
+          ADDR       00B18H   _EEL_VERSION_STRING
+          ADDR       00AEEH   _EEL_CmdRomTable
+          ADDR       00AFEH   _EEL_CmdAttrRomTable
+          ADDR       00B06H   _EEL_DrvStatesVsFlagsRomTable
+          ADDR       00B18H   _EEL_DrvStatesVsFlagsRomTable_end
+          NUM        00009H   _EEL_DrvStatesVsFlagsRomTable_size
+          SABIT      FFE20H.0 EEL_initialized_u01
+          SABIT      FFE20H.1 EEL_opened_u01
+          SABIT      FFE20H.2 EEL_started_up_u01
+          SABIT      FFE20H.3 EEL_busy_u01
+          SABIT      FFE20H.4 EEL_read_enabled_u01
+          SABIT      FFE20H.5 EEL_write_enabled_u01
+          SABIT      FFE20H.6 EEL_format_busy_u01
+eel_functions
+          ADDR       00E16H   _EEL_ClearBRAM_refs
+          ADDR       00E20H   _EEL_ClearBRAM_vars
+          ADDR       00E43H   _EEL_CheckConfiguration
+          ADDR       00EC1H   _EEL_CheckRequest
+          ADDR       00F5EH   _EEL_StateProlog
+          ADDR       00F6AH   _EEL_StateEpilog
+          ADDR       00F46H   _EEL_IdentifyLibrary
+          ADDR       00FE8H   _EEL_ConvertBlockIDtoIDX
+          ADDR       00F74H   _EEL_ReadBlockStatus
+          ADDR       00F9BH   _EEL_AnalyzeBlock
+          ADDR       00DA2H   _EEL_AnalyzePool
+          ADDR       00E04H   _EEL_SwapBlkInfoOfABlocks
+          ADDR       00DFDH   _EEL_CalcNextAFlag
+          ADDR       01020H   _EEL_IsSeparator
+          ADDR       00FECH   _EEL_AnalyzeID
+          ADDR       0102BH   _EEL_GetFreeSpace
+          ADDR       00E2FH   _EEL_WriteBRAM_ref
+          ADDR       00E39H   _EEL_ReadBRAM_ref
+          ADDR       00FFBH   _EEL_ReadIDInformation
+          ADDR       0104CH   _EEL_PrepareDataForFlagWrite_complete_sam\
+                              e_error_state
+          ADDR       01050H   _EEL_PrepareDataForFlagWrite_complete
+          ADDR       01067H   _EEL_PrepareDataForFlagWrite_BufferAndCou\
+                              nt
+          ADDR       01075H   _EEL_PrepareDataForRead
+          ADDR       01072H   _EEL_PrepareDataForRead_with_std_buffer
+          ADDR       01088H   _EEL_finish_command
+eel_common
+          ADDR       00AECH   _EEL_EXIT_STATE
+eel
+          ADDR       00AE5H   _EEL_GetVersionString
+          ADDR       00A8AH   EEL_Init
+          ADDR       00AB6H   EEL_Open
+          ADDR       00ABAH   EEL_Close
+          ADDR       00AC3H   EEL_Execute
+          ADDR       00ACCH   EEL_Handler
+          ADDR       00AE5H   EEL_GetVersionString
+eel_startup
+          ADDR       0128AH   _EEL_SUP_STATE_0
+          ADDR       012B2H   _EEL_SUP_STATE_1
+          ADDR       012C3H   _EEL_SUP_STATE_2
+          ADDR       012D8H   _EEL_SUP_STATE_3
+          ADDR       012F7H   _EEL_SUP_STATE_4
+          ADDR       01315H   _EEL_SUP_STATE_5a
+          ADDR       01317H   _EEL_SUP_STATE_5b
+          ADDR       01343H   _EEL_SUP_STATE_6
+          ADDR       0135CH   _EEL_SUP_STATE_7
+          ADDR       0136AH   _EEL_SUP_STATE_8
+          ADDR       013B6H   _EEL_SUP_STATE_9
+          ADDR       013D5H   _EEL_SUP_STATE_10
+          ADDR       01404H   _EEL_SUP_STATE_11
+          ADDR       013F9H   _EEL_SUP_STATE_11a
+eel_write
+          ADDR       0140EH   _EEL_WRR_STATE_0
+          ADDR       01457H   _EEL_WRR_STATE_1
+          ADDR       01485H   _EEL_WRR_STATE_2
+          ADDR       014AEH   _EEL_WRR_STATE_3
+          ADDR       014CEH   _EEL_WRR_STATE_4
+eel_read
+          ADDR       00C54H   _EEL_RDR_STATE_0
+          ADDR       00C83H   _EEL_RDR_STATE_1
+eel_refresh
+          ADDR       01098H   _EEL_REF_STATE_0
+          ADDR       010A6H   _EEL_REF_STATE_1
+          ADDR       010D7H   _EEL_REF_STATE_2
+          ADDR       010FFH   _EEL_REF_STATE_3
+          ADDR       0111BH   _EEL_REF_STATE_4
+          ADDR       01134H   _EEL_REF_STATE_5
+          ADDR       01193H   _EEL_REF_STATE_6
+          ADDR       011C2H   _EEL_REF_STATE_7
+          ADDR       011DFH   _EEL_REF_STATE_8
+          ADDR       011F7H   _EEL_REF_STATE_9
+          ADDR       0120DH   _EEL_REF_STATE_10
+          ADDR       0121BH   _EEL_REF_STATE_11
+          ADDR       01242H   _EEL_REF_STATE_12
+          ADDR       0125EH   _EEL_REF_STATE_13
+          ADDR       01270H   _EEL_REF_STATE_14
+eel_verify
+          ADDR       00C98H   _EEL_VRF_STATE_0
+          ADDR       00CB4H   _EEL_VRF_STATE_1
+eel_format
+          ADDR       00B2CH   _EEL_FMT_STATE_0
+          ADDR       00B43H   _EEL_FMT_STATE_1
+          ADDR       00B54H   _EEL_FMT_STATE_2
+          ADDR       00B6FH   _EEL_FMT_STATE_3
+          ADDR       00B86H   _EEL_FMT_STATE_4
+          ADDR       00B9EH   _EEL_FMT_STATE_5
+          ADDR       00BC4H   _EEL_FMT_STATE_6
+          ADDR       00BD7H   _EEL_FMT_STATE_7
+          ADDR       00BE8H   _EEL_FMT_STATE_8
+          ADDR       00C23H   _EEL_FMT_STATE_9
+          ADDR       00C39H   _EEL_FMT_STATE_10
+          ADDR       00C4CH   _EEL_FMT_STATE_11
+eel_shutdown
+          ADDR       00C8CH   _EEL_SDN_STATE_0
+eel_bios
+          ADDR       00CCAH   _EEL_FDL_RD_CMD_STATE_0
+          ADDR       00CCEH   _EEL_FDL_BC_CMD_STATE_0
+          ADDR       00CD2H   _EEL_FDL_WR_CMD_STATE_0
+          ADDR       00CD6H   _EEL_FDL_IV_CMD_STATE_0
+          ADDR       00CF5H   _EEL_FDL_CMD_STATE_0
+          ADDR       00CC4H   _EEL_FDL_WR_BWV_CMD_STATE_0
+          ADDR       00CF1H   _EEL_FDL_ER_CMD_STATE_0
+          ADDR       00D1FH   _EEL_FDL_CMD_STATE_1
+          ADDR       00D88H   _EEL_FDL_CMD_STATE_2
+fdl
+          ADDR       01579H   _FDL_ExecuteEEL
+          ADDR       01585H   _FDL_Handler
+eel_gdrv_sts
+          ADDR       014DEH   EEL_GetDriverStatus
+eel_gspace
+          ADDR       0150CH   EEL_GetSpace
+fdl_data
+          ADDR       0161EH   _FDL_VERSION_STRING
+eel_gdrv_sts
+          ADDR       014DEH   _EEL_GetDriverStatus
+eel_gspace
+          ADDR       0150CH   _EEL_GetSpace
+fdl
+          ADDR       0157EH   _FDL_Execute
+          ADDR       015E7H   _FDL_Abort
+          ADDR       015C3H   _FDL_StandBy
+          ADDR       015D7H   _FDL_WakeUp
+          ADDR       0160CH   _FDL_GetVersionString
+          ADDR       01544H   FDL_Init
+          ADDR       0157EH   FDL_Execute
+          ADDR       01579H   FDL_ExecuteEEL
+          ADDR       01585H   FDL_Handler
+          ADDR       01593H   FDL_Open
+          ADDR       015A6H   FDL_Close
+          ADDR       015E7H   FDL_Abort
+          ADDR       015C3H   FDL_StandBy
+          ADDR       015D7H   FDL_WakeUp
+          ADDR       0160CH   FDL_GetVersionString
+fdl_data
+          ADDR       FFE22H   _FDL_flags_u08
+          ADDR       FFE23H   _FDL_attributes_u08
+          SABIT      FFE22H.0 FDL_initialized_u01
+          SABIT      FFE22H.1 FDL_opened_u01
+          SABIT      FFE22H.2 FDL_busy_u01
+          SABIT      FFE22H.3 FDL_eel_command_u01
+          SABIT      FFE22H.4 FDL_stand_by_mode_u01
+          SABIT      FFE22H.7 FDL_eel_request_u01
+          SABIT      FFE23H.0 FDL_erase_command_u01
+          SABIT      FFE23H.1 FDL_write_command_u01
+          SABIT      FFE23H.2 FDL_read_command_u01
+          SABIT      FFE23H.3 FDL_iverify_command_u01
+          SABIT      FFE23H.4 FDL_blankcheck_command_u01
+          SABIT      FFE23H.5 FDL_byte_command_u01
+          SABIT      FFE23H.6 FDL_block_command_u01
+          SABIT      FFE23H.7 FDL_pool_command_u01
+fdl_functions
+          ADDR       0174FH   FDL_Copy_to_RAM
+          ADDR       01632H   FDL_CheckConfiguration
+          ADDR       0165EH   FDL_CheckRequest
+          ADDR       01740H   FDL_Delay_10us
+          ADDR       01711H   FDL_StateEpilog
+fdl_data
+          ADDR       01614H   FDL_attribute_table
+          ADDR       01619H   FDL_command_table
+fdl_functions
+          ADDR       01766H   FDL_ReadCommand
+@divuw
+          ADDR       00180H   @@divuwe
+@RTARG0
+          ADDR       FFED8H   @@FPRS
+          ADDR       FFEDCH   @@FPRXP
+          ADDR       FFEDCH   @@FPRXD
+          ADDR       FFEDDH   @@FPRXS
+          ADDR       FFEDEH   @@FPRFP
+          ADDR       FFEDEH   @@FPRF1
+          ADDR       FFEDFH   @@FPRF2
+          ADDR       FFED9H   _@RTARG1
+          ADDR       FFEDDH   _@RTARG5
+          ADDR       FFEDFH   _@RTARG7
+m_fcom1
+          ADDR       0032BH   @@fstore
+          ADDR       002F3H   @@fnor
+          ADDR       0031EH   @@funite
+          ADDR       003B7H   @@fxnan1
+          ADDR       003B2H   @@fxnan2
+          ADDR       00397H   @@fx0div
+          ADDR       0039BH   @@fxover
+          ADDR       00383H   @@fxinex
+          ADDR       0039FH   @@finfws
+          ADDR       00387H   @@fret0
+          ADDR       0038AH   @@fret0s
+          ADDR       00369H   @@fret
+@rom
+          ADDR       FF082H   _?INIT
+          ADDR       FF181H   _?INITL
+          ADDR       FF181H   _?INIS
+@SEGREG
+          ADDR       FFED5H   _@SEGBC
+          ADDR       FFED7H   _@SEGHL
+@RTARG0
+          ADDR       FFED8H   @@CPR1
+m_fcom5
+          ADDR       003C2H   @@fmthrr
+m_fcom1
+          ADDR       00393H   @@fret0x
+m_fcom6
+          ADDR       003ECH   _matherr
+m_fadd
+          ADDR       0041AH   @@fadde
+          ADDR       0041BH   @@faddx
+m_ftols
+          ADDR       005F1H   @@ftolse
+m_lutof
+          ADDR       006A1H   @@lutofe
+          ADDR       00698H   @@lutof
+          NUM        FF082H   _@STEND
+          NUM        00000H   _@MAA
+          ADDR       FFE20H   _@SADBEG
+          NUM        000C0H   _@SADSIZ
+
+
+ Target chip : R5F100LE
+ Device file : V1.14
+

@@ -1,0 +1,12344 @@
+; 78K0R C Compiler V2.71 Assembler Source        Date: 7 Apr 2022 Time:15:34:32
+
+; Command   : -cf100le -yC:\Program Files (x86)\Renesas Electronics\CS+\CACX\De
+;             vice\RL78\Devicefile Source\60_operation.c -oDefaultBuild -_msgof
+;             f -qx2 -iSource -iSource\smprl78\C -iSource\incrl78 -iSource -iSo
+;             urce\smprl78 -zpn -mm -mi0 -aDefaultBuild -no -xDefaultBuild -g2
+; In-file   : Source\60_operation.c
+; Asm-file  : DefaultBuild\60_operation.asm
+; Para-file : 
+
+$PROCESSOR(F100LE)
+$DEBUG
+$NODEBUGA
+$KANJICODE NONE
+$TOL_INF	03FH, 0271H, 02H, 04000H, 00H, 00H, 00H
+
+$DGS	FIL_NAM, .file,		092AH,	0FFFEH,	03FH,	067H,	01H,	00H
+$DGS	AUX_FIL, 60_operation.c
+$DGS	MOD_NAM, 60_operation,	00H,	0FFFEH,	00H,	077H,	00H,	00H
+$DGS	SEC_NAM, @@BITS,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@CNST,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@R_INIT,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@INIT,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@DATA,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@R_INIS,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@INIS,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@DATS,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@CNSTL,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@RLINIT,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@INITL,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@DATAL,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@CALT,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@CODE,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, subCODEL,	U,	U,	00H,	078H,	00H,	00H
+$DGS	SEC_NAM, @@BASE,	U,	U,	00H,	078H,	00H,	00H
+$DGS	STR_STR, .0fake,	00H,	0FFFEH,	08H,	0AH,	01H,	00H
+$DGS	AUX_TAG, 01H,		027H
+$DGS	BIT_FLD, _b0,		00H,	0FFFFH,	0CH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b1,		01H,	0FFFFH,	0CH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b2,		02H,	0FFFFH,	0CH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b3,		03H,	0FFFFH,	0CH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b4,		04H,	0FFFFH,	0CH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b5,		05H,	0FFFFH,	0CH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b6,		06H,	0FFFFH,	0CH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b7,		07H,	0FFFFH,	0CH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	END_STR, .eos,		01H,	0FFFFH,	00H,	066H,	01H,	00H
+$DGS	AUX_EOS, 013H,		01H
+$DGS	STR_STR, .1fake,	00H,	0FFFEH,	08H,	0AH,	01H,	00H
+$DGS	AUX_TAG, 01H,		02FH
+$DGS	BIT_FLD, _lo,		00H,	0FFFFH,	0CH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		04H
+$DGS	BIT_FLD, _hi,		04H,	0FFFFH,	0CH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		04H
+$DGS	END_STR, .eos,		01H,	0FFFFH,	00H,	066H,	01H,	00H
+$DGS	AUX_EOS, 027H,		01H
+$DGS	UNI_TAG, .2fake,	00H,	0FFFEH,	09H,	0CH,	01H,	00H
+$DGS	AUX_TAG, 01H,		038H
+$DGS	MEB_UNI, _byte,		00H,	0FFFFH,	0CH,	0BH,	00H,	00H
+$DGS	MEB_UNI, _Bit,		00H,	0FFFFH,	08H,	0BH,	01H,	00H
+$DGS	AUX_STR, 013H,		00H,	01H,	00H,	00H,	00H,	00H,	00H
+$DGS	MEB_UNI, _nibble,	00H,	0FFFFH,	08H,	0BH,	01H,	00H
+$DGS	AUX_STR, 027H,		00H,	01H,	00H,	00H,	00H,	00H,	00H
+$DGS	END_STR, .eos,		01H,	0FFFFH,	00H,	066H,	01H,	00H
+$DGS	AUX_EOS, 02FH,		01H
+$DGS	STR_STR, .4fake,	00H,	0FFFEH,	08H,	0AH,	01H,	00H
+$DGS	AUX_TAG, 02H,		03EH
+$DGS	MEB_STR, _b0,		00H,	0FFFFH,	0CH,	08H,	00H,	00H
+$DGS	MEB_STR, _b1,		01H,	0FFFFH,	0CH,	08H,	00H,	00H
+$DGS	END_STR, .eos,		02H,	0FFFFH,	00H,	066H,	01H,	00H
+$DGS	AUX_EOS, 038H,		02H
+$DGS	STR_STR, .5fake,	00H,	0FFFEH,	08H,	0AH,	01H,	00H
+$DGS	AUX_TAG, 02H,		04AH
+$DGS	BIT_FLD, _n1,		00H,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		04H
+$DGS	BIT_FLD, _n2,		04H,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		04H
+$DGS	BIT_FLD, _n3,		08H,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		04H
+$DGS	BIT_FLD, _n4,		0CH,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		04H
+$DGS	END_STR, .eos,		02H,	0FFFFH,	00H,	066H,	01H,	00H
+$DGS	AUX_EOS, 03EH,		02H
+$DGS	STR_STR, .6fake,	00H,	0FFFEH,	08H,	0AH,	01H,	00H
+$DGS	AUX_TAG, 02H,		06EH
+$DGS	BIT_FLD, _b0,		00H,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b1,		01H,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b2,		02H,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b3,		03H,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b4,		04H,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b5,		05H,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b6,		06H,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b7,		07H,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b8,		08H,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b9,		09H,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b10,		0AH,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b11,		0BH,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b12,		0CH,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b13,		0DH,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b14,		0EH,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	BIT_FLD, _b15,		0FH,	0FFFFH,	0EH,	012H,	01H,	00H
+$DGS	AUX_BIT, 00H,		01H
+$DGS	END_STR, .eos,		02H,	0FFFFH,	00H,	066H,	01H,	00H
+$DGS	AUX_EOS, 04AH,		02H
+$DGS	UNI_TAG, .3fake,	00H,	0FFFEH,	09H,	0CH,	01H,	00H
+$DGS	AUX_TAG, 02H,		0B2H
+$DGS	MEB_UNI, _word,		00H,	0FFFFH,	0EH,	0BH,	00H,	00H
+$DGS	MEB_UNI, _byte,		00H,	0FFFFH,	08H,	0BH,	01H,	00H
+$DGS	AUX_STR, 038H,		00H,	02H,	00H,	00H,	00H,	00H,	00H
+$DGS	MEB_UNI, _nibble,	00H,	0FFFFH,	08H,	0BH,	01H,	00H
+$DGS	AUX_STR, 03EH,		00H,	02H,	00H,	00H,	00H,	00H,	00H
+$DGS	MEB_UNI, _Bit,		00H,	0FFFFH,	08H,	0BH,	01H,	00H
+$DGS	AUX_STR, 04AH,		00H,	02H,	00H,	00H,	00H,	00H,	00H
+$DGS	END_STR, .eos,		02H,	0FFFFH,	00H,	066H,	01H,	00H
+$DGS	AUX_EOS, 06EH,		02H
+$DGS	STA_SYM, _D_Stack,	U,	U,	0CH,	03H,	00H,	00H
+$DGS	STA_SYM, _NZPhaseDB,	U,	U,	0500CH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	04H,	04H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _RearLocation,	U,	U,	0500EH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	0EH,	07H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _FrontLocation,	U,	U,	0500EH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	0EH,	07H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _WidRearLocation,	U,	U,	0500EH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	0EH,	07H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _RearMLocation,	U,	U,	0500EH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	014H,	0AH,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _FrontMLocation,	U,	U,	0500EH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	014H,	0AH,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _WidRearMLocation,	U,	U,	0500EH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	014H,	0AH,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _FVPhaseDB,	U,	U,	0500CH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	04H,	04H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _DT_FVRLocation,	U,	U,	0500EH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	0EH,	07H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _DT_FVFLocation,	U,	U,	0500EH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	0CH,	06H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _DT_FVWLocation,	U,	U,	0500EH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	0CH,	06H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _DT_AdcChannel,	U,	U,	0500CH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	03H,	03H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _DT_WtParametor,	U,	U,	0500EH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	0DCH,	06EH,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _DT_WtSetTemp,	U,	U,	0500EH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	0AH,	05H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _DT_SsSetTemp,	U,	U,	0500EH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	0AH,	05H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _DT_DYFan,	U,	U,	0500CH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	02H,	02H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _DT_DYHeat_Turbo,	U,	U,	0500CH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	06H,	06H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _DT_DYHeat_Soft,	U,	U,	0500CH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	06H,	06H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _DRYPhaseDB,	U,	U,	0500CH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	04H,	04H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _DryLocation,	U,	U,	0500EH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	0AH,	05H,	00H,	00H,	00H,	00H
+$DGS	STA_SYM, _DT_EepBlockInit,	U,	U,	0500CH,	03H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	011H,	011H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _OperationInit,	U,	U,	01H,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	0AEH,	01H,	00H
+$DGS	BEG_FUN, ??bf_OperationInit,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 01BH,		00H,	0A8H
+$DGS	BEG_BLK, ??bb00_OperationInit,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 03H,		00H,	00H
+$DGS	END_BLK, ??eb00_OperationInit,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0DH
+$DGS	END_FUN, ??ef_OperationInit,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 0EH
+$DGS	GLV_SYM, _Operation_Control,	U,	U,	01H,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	0BCH,	01H,	00H
+$DGS	BEG_FUN, ??bf_Operation_Control,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 031H,		00H,	0BCH
+$DGS	STR_STR, .32fake,	00H,	0FFFEH,	08H,	0AH,	01H,	00H
+$DGS	AUX_TAG, 04H,		0B8H
+$DGS	MEB_STR, _exe,		00H,	0FFFFH,	01H,	08H,	01H,	09H
+$DGS	AUX_STR, 00H,		00H,	04H,	00H,	00H,	00H,	00H,	02H
+$DGS	END_STR, .eos,		04H,	0FFFFH,	00H,	066H,	01H,	00H
+$DGS	AUX_EOS, 0B2H,		04H
+$DGS	STA_SYM, _DT_MainOper,	?L0012,	U,	05008H,	03H,	01H,	03H
+$DGS	AUX_STR, 0B2H,		00H,	024H,	09H,	00H,	00H,	00H,	00H
+$DGS	END_FUN, ??ef_Operation_Control,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 015H
+$DGS	GLV_SYM, _KeyScanService,	U,	U,	0CH,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	0EBH,	01H,	00H
+$DGS	BEG_FUN, ??bf_KeyScanService,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 04EH,		02H,	0C1H
+$DGS	REG_VAR, _ret,		06H,	0FFFFH,	010CH,	04H,	00H,	00H
+$DGS	BEG_BLK, ??bb00_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 04H,		00H,	0C5H
+$DGS	END_BLK, ??eb00_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 06H
+$DGS	BEG_BLK, ??bb01_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 06H,		00H,	0C9H
+$DGS	END_BLK, ??eb01_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 08H
+$DGS	BEG_BLK, ??bb02_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 08H,		00H,	0CDH
+$DGS	END_BLK, ??eb02_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0AH
+$DGS	BEG_BLK, ??bb03_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0AH,		00H,	0D1H
+$DGS	END_BLK, ??eb03_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0CH
+$DGS	BEG_BLK, ??bb04_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0CH,		00H,	0D5H
+$DGS	END_BLK, ??eb04_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0EH
+$DGS	BEG_BLK, ??bb05_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0EH,		00H,	0D9H
+$DGS	END_BLK, ??eb05_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 010H
+$DGS	BEG_BLK, ??bb06_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 010H,		00H,	0DDH
+$DGS	END_BLK, ??eb06_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 012H
+$DGS	BEG_BLK, ??bb07_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 012H,		00H,	0E1H
+$DGS	END_BLK, ??eb07_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 014H
+$DGS	BEG_BLK, ??bb08_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 014H,		00H,	0E5H
+$DGS	END_BLK, ??eb08_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 016H
+$DGS	BEG_BLK, ??bb09_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 016H,		00H,	00H
+$DGS	END_BLK, ??eb09_KeyScanService,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 016H
+$DGS	END_FUN, ??ef_KeyScanService,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 020H
+$DGS	GLV_SYM, _SelfCleanning_Before,	U,	U,	0CH,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	05D9H,	01H,	00H
+$DGS	BEG_FUN, ??bf_SelfCleanning_Before,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 076H,		08H,	0F3H
+$DGS	AUT_VAR, _ret,		07H,	0FFFFH,	0CH,	01H,	00H,	00H
+$DGS	AUT_VAR, _l_wtsettemp,	04H,	0FFFFH,	0EH,	01H,	00H,	00H
+$DGS	AUT_VAR, _buff,		02H,	0FFFFH,	0EH,	01H,	00H,	00H
+$DGS	AUT_VAR, _WtValue,	00H,	0FFFFH,	0EH,	01H,	00H,	00H
+$DGS	BEG_BLK, ??bb00_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 08H,		00H,	0F5H
+$DGS	BEG_BLK, ??bb01_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01CH,		00H,	0F7H
+$DGS	BEG_BLK, ??bb02_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01DH,		00H,	0FDH
+$DGS	END_BLK, ??eb02_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01FH
+$DGS	END_BLK, ??eb01_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 020H
+$DGS	BEG_BLK, ??bb03_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 021H,		00H,	0FFH
+$DGS	BEG_BLK, ??bb04_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 022H,		00H,	0105H
+$DGS	END_BLK, ??eb04_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 024H
+$DGS	END_BLK, ??eb03_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 025H
+$DGS	BEG_BLK, ??bb05_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 027H,		00H,	0109H
+$DGS	END_BLK, ??eb05_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 029H
+$DGS	BEG_BLK, ??bb06_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02BH,		00H,	010DH
+$DGS	END_BLK, ??eb06_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02FH
+$DGS	BEG_BLK, ??bb07_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 033H,		00H,	010FH
+$DGS	BEG_BLK, ??bb08_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 034H,		00H,	0111H
+$DGS	BEG_BLK, ??bb09_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 035H,		00H,	0113H
+$DGS	BEG_BLK, ??bb0A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 036H,		00H,	0115H
+$DGS	BEG_BLK, ??bb0B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 037H,		00H,	011BH
+$DGS	END_BLK, ??eb0B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 039H
+$DGS	END_BLK, ??eb0A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 03AH
+$DGS	BEG_BLK, ??bb0C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 03AH,		00H,	011DH
+$DGS	BEG_BLK, ??bb0D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 03BH,		00H,	0125H
+$DGS	END_BLK, ??eb0D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 03EH
+$DGS	END_BLK, ??eb0C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 03FH
+$DGS	END_BLK, ??eb09_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 040H
+$DGS	BEG_BLK, ??bb0E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 040H,		00H,	0127H
+$DGS	BEG_BLK, ??bb0F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 041H,		00H,	012DH
+$DGS	END_BLK, ??eb0F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 043H
+$DGS	END_BLK, ??eb0E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 044H
+$DGS	BEG_BLK, ??bb10_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 044H,		00H,	012FH
+$DGS	BEG_BLK, ??bb11_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 045H,		00H,	0131H
+$DGS	BEG_BLK, ??bb12_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 046H,		00H,	0137H
+$DGS	END_BLK, ??eb12_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 048H
+$DGS	END_BLK, ??eb11_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 049H
+$DGS	BEG_BLK, ??bb13_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 049H,		00H,	0139H
+$DGS	BEG_BLK, ??bb14_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 04AH,		00H,	0141H
+$DGS	END_BLK, ??eb14_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04DH
+$DGS	END_BLK, ??eb13_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04EH
+$DGS	END_BLK, ??eb10_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04FH
+$DGS	BEG_BLK, ??bb15_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 04FH,		00H,	0143H
+$DGS	BEG_BLK, ??bb16_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 050H,		00H,	014BH
+$DGS	END_BLK, ??eb16_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 052H
+$DGS	END_BLK, ??eb15_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 053H
+$DGS	END_BLK, ??eb08_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 054H
+$DGS	BEG_BLK, ??bb17_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 055H,		00H,	014DH
+$DGS	BEG_BLK, ??bb18_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 056H,		00H,	014FH
+$DGS	BEG_BLK, ??bb19_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 057H,		00H,	0151H
+$DGS	BEG_BLK, ??bb1A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 058H,		00H,	0157H
+$DGS	END_BLK, ??eb1A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 05AH
+$DGS	END_BLK, ??eb19_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 05BH
+$DGS	BEG_BLK, ??bb1B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 05BH,		00H,	0159H
+$DGS	BEG_BLK, ??bb1C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 05CH,		00H,	0161H
+$DGS	END_BLK, ??eb1C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 05FH
+$DGS	END_BLK, ??eb1B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 060H
+$DGS	END_BLK, ??eb18_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 061H
+$DGS	BEG_BLK, ??bb1D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 061H,		00H,	0163H
+$DGS	BEG_BLK, ??bb1E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 062H,		00H,	0169H
+$DGS	END_BLK, ??eb1E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 064H
+$DGS	END_BLK, ??eb1D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 065H
+$DGS	BEG_BLK, ??bb1F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 065H,		00H,	016BH
+$DGS	BEG_BLK, ??bb20_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 066H,		00H,	016DH
+$DGS	BEG_BLK, ??bb21_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 067H,		00H,	0173H
+$DGS	END_BLK, ??eb21_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 069H
+$DGS	END_BLK, ??eb20_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 06AH
+$DGS	BEG_BLK, ??bb22_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 06AH,		00H,	0175H
+$DGS	BEG_BLK, ??bb23_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 06BH,		00H,	017DH
+$DGS	END_BLK, ??eb23_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 06EH
+$DGS	END_BLK, ??eb22_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 06FH
+$DGS	END_BLK, ??eb1F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 070H
+$DGS	BEG_BLK, ??bb24_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 070H,		00H,	017FH
+$DGS	BEG_BLK, ??bb25_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 071H,		00H,	0187H
+$DGS	END_BLK, ??eb25_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 073H
+$DGS	END_BLK, ??eb24_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 074H
+$DGS	END_BLK, ??eb17_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 075H
+$DGS	BEG_BLK, ??bb26_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 076H,		00H,	0189H
+$DGS	BEG_BLK, ??bb27_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 077H,		00H,	018BH
+$DGS	BEG_BLK, ??bb28_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 078H,		00H,	0191H
+$DGS	END_BLK, ??eb28_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 07AH
+$DGS	END_BLK, ??eb27_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 07BH
+$DGS	BEG_BLK, ??bb29_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 07BH,		00H,	0193H
+$DGS	BEG_BLK, ??bb2A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 07CH,		00H,	0199H
+$DGS	END_BLK, ??eb2A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 07EH
+$DGS	END_BLK, ??eb29_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 07FH
+$DGS	BEG_BLK, ??bb2B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 07FH,		00H,	019BH
+$DGS	BEG_BLK, ??bb2C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 080H,		00H,	01A1H
+$DGS	END_BLK, ??eb2C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 082H
+$DGS	END_BLK, ??eb2B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 083H
+$DGS	BEG_BLK, ??bb2D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 083H,		00H,	01A3H
+$DGS	BEG_BLK, ??bb2E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 084H,		00H,	01ADH
+$DGS	END_BLK, ??eb2E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 086H
+$DGS	END_BLK, ??eb2D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 087H
+$DGS	END_BLK, ??eb26_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 088H
+$DGS	END_BLK, ??eb07_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 089H
+$DGS	BEG_BLK, ??bb2F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 089H,		00H,	01AFH
+$DGS	BEG_BLK, ??bb30_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 08BH,		00H,	01B1H
+$DGS	BEG_BLK, ??bb31_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 08CH,		00H,	01B7H
+$DGS	END_BLK, ??eb31_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 08EH
+$DGS	END_BLK, ??eb30_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 08FH
+$DGS	BEG_BLK, ??bb32_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 08FH,		00H,	01B9H
+$DGS	BEG_BLK, ??bb33_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 090H,		00H,	01BFH
+$DGS	END_BLK, ??eb33_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 092H
+$DGS	END_BLK, ??eb32_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 093H
+$DGS	BEG_BLK, ??bb34_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 093H,		00H,	01C1H
+$DGS	BEG_BLK, ??bb35_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 094H,		00H,	01C7H
+$DGS	END_BLK, ??eb35_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 096H
+$DGS	END_BLK, ??eb34_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 097H
+$DGS	BEG_BLK, ??bb36_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 097H,		00H,	01C9H
+$DGS	BEG_BLK, ??bb37_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 098H,		00H,	01D1H
+$DGS	END_BLK, ??eb37_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 09AH
+$DGS	END_BLK, ??eb36_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 09BH
+$DGS	END_BLK, ??eb2F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 09DH
+$DGS	BEG_BLK, ??bb38_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 09FH,		00H,	01D5H
+$DGS	END_BLK, ??eb38_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0A2H
+$DGS	BEG_BLK, ??bb39_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0A7H,		00H,	01D7H
+$DGS	BEG_BLK, ??bb3A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0A9H,		00H,	01DBH
+$DGS	END_BLK, ??eb3A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0ABH
+$DGS	BEG_BLK, ??bb3B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0ABH,		00H,	01DFH
+$DGS	END_BLK, ??eb3B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0ADH
+$DGS	BEG_BLK, ??bb3C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0ADH,		00H,	01E1H
+$DGS	BEG_BLK, ??bb3D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0AEH,		00H,	01E5H
+$DGS	END_BLK, ??eb3D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0B1H
+$DGS	BEG_BLK, ??bb3E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0B1H,		00H,	01E9H
+$DGS	END_BLK, ??eb3E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0B4H
+$DGS	BEG_BLK, ??bb3F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0B4H,		00H,	01EFH
+$DGS	END_BLK, ??eb3F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0B7H
+$DGS	END_BLK, ??eb3C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0B8H
+$DGS	BEG_BLK, ??bb40_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0B8H,		00H,	01F1H
+$DGS	BEG_BLK, ??bb41_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0B9H,		00H,	01F5H
+$DGS	END_BLK, ??eb41_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0BCH
+$DGS	BEG_BLK, ??bb42_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0BCH,		00H,	01F9H
+$DGS	END_BLK, ??eb42_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0BFH
+$DGS	BEG_BLK, ??bb43_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0BFH,		00H,	01FFH
+$DGS	END_BLK, ??eb43_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0C2H
+$DGS	END_BLK, ??eb40_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0C3H
+$DGS	BEG_BLK, ??bb44_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0C3H,		00H,	0203H
+$DGS	END_BLK, ??eb44_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0C5H
+$DGS	BEG_BLK, ??bb45_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0C5H,		00H,	0207H
+$DGS	END_BLK, ??eb45_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0C7H
+$DGS	BEG_BLK, ??bb46_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0C7H,		00H,	020BH
+$DGS	END_BLK, ??eb46_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0C9H
+$DGS	BEG_BLK, ??bb47_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0C9H,		00H,	020FH
+$DGS	END_BLK, ??eb47_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0CBH
+$DGS	BEG_BLK, ??bb48_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0CBH,		00H,	0213H
+$DGS	END_BLK, ??eb48_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0CDH
+$DGS	BEG_BLK, ??bb49_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0CDH,		00H,	0217H
+$DGS	END_BLK, ??eb49_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0CFH
+$DGS	BEG_BLK, ??bb4A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0CFH,		00H,	021DH
+$DGS	END_BLK, ??eb4A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0CFH
+$DGS	END_BLK, ??eb39_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0D0H
+$DGS	BEG_BLK, ??bb4B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0D0H,		00H,	0221H
+$DGS	END_BLK, ??eb4B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0D2H
+$DGS	BEG_BLK, ??bb4C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0E1H,		00H,	0223H
+$DGS	BEG_BLK, ??bb4D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0E2H,		00H,	0225H
+$DGS	BEG_BLK, ??bb4E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0E3H,		00H,	0227H
+$DGS	BEG_BLK, ??bb4F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0E4H,		00H,	022DH
+$DGS	END_BLK, ??eb4F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0E9H
+$DGS	END_BLK, ??eb4E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0EAH
+$DGS	BEG_BLK, ??bb50_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0ECH,		00H,	022FH
+$DGS	BEG_BLK, ??bb51_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0EEH,		00H,	0231H
+$DGS	BEG_BLK, ??bb52_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0F0H,		00H,	0233H
+$DGS	BEG_BLK, ??bb53_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0F1H,		00H,	0235H
+$DGS	BEG_BLK, ??bb54_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0F2H,		00H,	0237H
+$DGS	BEG_BLK, ??bb55_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0F3H,		00H,	023BH
+$DGS	END_BLK, ??eb55_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0F5H
+$DGS	BEG_BLK, ??bb56_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0F5H,		00H,	023FH
+$DGS	END_BLK, ??eb56_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0F7H
+$DGS	BEG_BLK, ??bb57_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0F7H,		00H,	0243H
+$DGS	END_BLK, ??eb57_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0F9H
+$DGS	BEG_BLK, ??bb58_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0F9H,		00H,	0247H
+$DGS	END_BLK, ??eb58_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0FBH
+$DGS	BEG_BLK, ??bb59_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0FBH,		00H,	024BH
+$DGS	END_BLK, ??eb59_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0FDH
+$DGS	BEG_BLK, ??bb5A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0FDH,		00H,	0251H
+$DGS	END_BLK, ??eb5A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0FDH
+$DGS	END_BLK, ??eb54_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0FEH
+$DGS	BEG_BLK, ??bb5B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0FEH,		00H,	0253H
+$DGS	BEG_BLK, ??bb5C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0FFH,		00H,	0257H
+$DGS	END_BLK, ??eb5C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0101H
+$DGS	BEG_BLK, ??bb5D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0101H,		00H,	025BH
+$DGS	END_BLK, ??eb5D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0103H
+$DGS	BEG_BLK, ??bb5E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0103H,		00H,	025FH
+$DGS	END_BLK, ??eb5E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0105H
+$DGS	BEG_BLK, ??bb5F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0105H,		00H,	0263H
+$DGS	END_BLK, ??eb5F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0107H
+$DGS	BEG_BLK, ??bb60_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0107H,		00H,	0267H
+$DGS	END_BLK, ??eb60_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0109H
+$DGS	BEG_BLK, ??bb61_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0109H,		00H,	026DH
+$DGS	END_BLK, ??eb61_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0109H
+$DGS	END_BLK, ??eb5B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 010AH
+$DGS	BEG_BLK, ??bb62_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 010AH,		00H,	026FH
+$DGS	BEG_BLK, ??bb63_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 010BH,		00H,	0273H
+$DGS	END_BLK, ??eb63_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 010DH
+$DGS	BEG_BLK, ??bb64_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 010DH,		00H,	0277H
+$DGS	END_BLK, ??eb64_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 010FH
+$DGS	BEG_BLK, ??bb65_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 010FH,		00H,	027BH
+$DGS	END_BLK, ??eb65_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0111H
+$DGS	BEG_BLK, ??bb66_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0111H,		00H,	027FH
+$DGS	END_BLK, ??eb66_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0113H
+$DGS	BEG_BLK, ??bb67_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0113H,		00H,	0283H
+$DGS	END_BLK, ??eb67_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0115H
+$DGS	BEG_BLK, ??bb68_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0115H,		00H,	028BH
+$DGS	END_BLK, ??eb68_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0115H
+$DGS	END_BLK, ??eb62_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0116H
+$DGS	END_BLK, ??eb53_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0117H
+$DGS	BEG_BLK, ??bb69_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0118H,		00H,	0291H
+$DGS	END_BLK, ??eb69_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 011AH
+$DGS	END_BLK, ??eb52_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 011BH
+$DGS	BEG_BLK, ??bb6A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 011DH,		00H,	0293H
+$DGS	BEG_BLK, ??bb6B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 011EH,		00H,	0295H
+$DGS	BEG_BLK, ??bb6C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 011FH,		00H,	0297H
+$DGS	BEG_BLK, ??bb6D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0120H,		00H,	029BH
+$DGS	END_BLK, ??eb6D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0122H
+$DGS	BEG_BLK, ??bb6E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0122H,		00H,	029FH
+$DGS	END_BLK, ??eb6E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0124H
+$DGS	BEG_BLK, ??bb6F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0124H,		00H,	02A3H
+$DGS	END_BLK, ??eb6F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0126H
+$DGS	BEG_BLK, ??bb70_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0126H,		00H,	02A7H
+$DGS	END_BLK, ??eb70_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0128H
+$DGS	BEG_BLK, ??bb71_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0128H,		00H,	02ABH
+$DGS	END_BLK, ??eb71_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 012AH
+$DGS	BEG_BLK, ??bb72_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 012AH,		00H,	02B1H
+$DGS	END_BLK, ??eb72_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 012AH
+$DGS	END_BLK, ??eb6C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 012BH
+$DGS	BEG_BLK, ??bb73_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 012BH,		00H,	02B3H
+$DGS	BEG_BLK, ??bb74_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 012CH,		00H,	02B7H
+$DGS	END_BLK, ??eb74_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 012EH
+$DGS	BEG_BLK, ??bb75_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 012EH,		00H,	02BBH
+$DGS	END_BLK, ??eb75_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0130H
+$DGS	BEG_BLK, ??bb76_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0130H,		00H,	02BFH
+$DGS	END_BLK, ??eb76_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0132H
+$DGS	BEG_BLK, ??bb77_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0132H,		00H,	02C3H
+$DGS	END_BLK, ??eb77_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0134H
+$DGS	BEG_BLK, ??bb78_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0134H,		00H,	02C7H
+$DGS	END_BLK, ??eb78_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0136H
+$DGS	BEG_BLK, ??bb79_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0136H,		00H,	02CDH
+$DGS	END_BLK, ??eb79_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0136H
+$DGS	END_BLK, ??eb73_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0137H
+$DGS	BEG_BLK, ??bb7A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0137H,		00H,	02CFH
+$DGS	BEG_BLK, ??bb7B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0138H,		00H,	02D3H
+$DGS	END_BLK, ??eb7B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 013AH
+$DGS	BEG_BLK, ??bb7C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 013AH,		00H,	02D7H
+$DGS	END_BLK, ??eb7C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 013CH
+$DGS	BEG_BLK, ??bb7D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 013CH,		00H,	02DBH
+$DGS	END_BLK, ??eb7D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 013EH
+$DGS	BEG_BLK, ??bb7E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 013EH,		00H,	02DFH
+$DGS	END_BLK, ??eb7E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0140H
+$DGS	BEG_BLK, ??bb7F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0140H,		00H,	02E3H
+$DGS	END_BLK, ??eb7F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0142H
+$DGS	BEG_BLK, ??bb80_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0142H,		00H,	02EBH
+$DGS	END_BLK, ??eb80_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0142H
+$DGS	END_BLK, ??eb7A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0143H
+$DGS	END_BLK, ??eb6B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0144H
+$DGS	BEG_BLK, ??bb81_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0145H,		00H,	02F1H
+$DGS	END_BLK, ??eb81_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0147H
+$DGS	END_BLK, ??eb6A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0149H
+$DGS	BEG_BLK, ??bb82_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 014CH,		00H,	02F3H
+$DGS	BEG_BLK, ??bb83_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 014DH,		00H,	02F5H
+$DGS	BEG_BLK, ??bb84_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 014EH,		00H,	02F7H
+$DGS	BEG_BLK, ??bb85_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 014FH,		00H,	02FBH
+$DGS	END_BLK, ??eb85_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0151H
+$DGS	BEG_BLK, ??bb86_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0151H,		00H,	02FFH
+$DGS	END_BLK, ??eb86_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0153H
+$DGS	BEG_BLK, ??bb87_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0153H,		00H,	0303H
+$DGS	END_BLK, ??eb87_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0155H
+$DGS	BEG_BLK, ??bb88_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0155H,		00H,	0307H
+$DGS	END_BLK, ??eb88_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0157H
+$DGS	BEG_BLK, ??bb89_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0157H,		00H,	030BH
+$DGS	END_BLK, ??eb89_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0159H
+$DGS	BEG_BLK, ??bb8A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0159H,		00H,	0311H
+$DGS	END_BLK, ??eb8A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0159H
+$DGS	END_BLK, ??eb84_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 015AH
+$DGS	BEG_BLK, ??bb8B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 015AH,		00H,	0313H
+$DGS	BEG_BLK, ??bb8C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 015BH,		00H,	0317H
+$DGS	END_BLK, ??eb8C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 015DH
+$DGS	BEG_BLK, ??bb8D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 015DH,		00H,	031BH
+$DGS	END_BLK, ??eb8D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 015FH
+$DGS	BEG_BLK, ??bb8E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 015FH,		00H,	031FH
+$DGS	END_BLK, ??eb8E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0161H
+$DGS	BEG_BLK, ??bb8F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0161H,		00H,	0323H
+$DGS	END_BLK, ??eb8F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0163H
+$DGS	BEG_BLK, ??bb90_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0163H,		00H,	0327H
+$DGS	END_BLK, ??eb90_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0165H
+$DGS	BEG_BLK, ??bb91_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0165H,		00H,	032DH
+$DGS	END_BLK, ??eb91_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0165H
+$DGS	END_BLK, ??eb8B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0166H
+$DGS	BEG_BLK, ??bb92_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0166H,		00H,	032FH
+$DGS	BEG_BLK, ??bb93_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0167H,		00H,	0333H
+$DGS	END_BLK, ??eb93_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0169H
+$DGS	BEG_BLK, ??bb94_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0169H,		00H,	0337H
+$DGS	END_BLK, ??eb94_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 016BH
+$DGS	BEG_BLK, ??bb95_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 016BH,		00H,	033BH
+$DGS	END_BLK, ??eb95_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 016DH
+$DGS	BEG_BLK, ??bb96_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 016DH,		00H,	033FH
+$DGS	END_BLK, ??eb96_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 016FH
+$DGS	BEG_BLK, ??bb97_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 016FH,		00H,	0343H
+$DGS	END_BLK, ??eb97_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0171H
+$DGS	BEG_BLK, ??bb98_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0171H,		00H,	034BH
+$DGS	END_BLK, ??eb98_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0171H
+$DGS	END_BLK, ??eb92_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0172H
+$DGS	END_BLK, ??eb83_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0173H
+$DGS	BEG_BLK, ??bb99_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0174H,		00H,	0351H
+$DGS	END_BLK, ??eb99_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0176H
+$DGS	END_BLK, ??eb82_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0177H
+$DGS	BEG_BLK, ??bb9A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0177H,		00H,	0357H
+$DGS	END_BLK, ??eb9A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0177H
+$DGS	END_BLK, ??eb51_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 017AH
+$DGS	BEG_BLK, ??bb9B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 017AH,		00H,	0359H
+$DGS	BEG_BLK, ??bb9C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 017BH,		00H,	035BH
+$DGS	BEG_BLK, ??bb9D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 017CH,		00H,	035DH
+$DGS	BEG_BLK, ??bb9E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 017DH,		00H,	035FH
+$DGS	BEG_BLK, ??bb9F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 017EH,		00H,	0363H
+$DGS	END_BLK, ??eb9F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0180H
+$DGS	BEG_BLK, ??bbA0_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0180H,		00H,	0369H
+$DGS	END_BLK, ??ebA0_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0182H
+$DGS	END_BLK, ??eb9E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0183H
+$DGS	BEG_BLK, ??bbA1_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0183H,		00H,	036BH
+$DGS	BEG_BLK, ??bbA2_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0184H,		00H,	036FH
+$DGS	END_BLK, ??ebA2_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0186H
+$DGS	BEG_BLK, ??bbA3_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0186H,		00H,	0375H
+$DGS	END_BLK, ??ebA3_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0188H
+$DGS	END_BLK, ??ebA1_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0189H
+$DGS	BEG_BLK, ??bbA4_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0189H,		00H,	0377H
+$DGS	BEG_BLK, ??bbA5_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 018AH,		00H,	037BH
+$DGS	END_BLK, ??ebA5_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 018CH
+$DGS	BEG_BLK, ??bbA6_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 018CH,		00H,	0381H
+$DGS	END_BLK, ??ebA6_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 018EH
+$DGS	END_BLK, ??ebA4_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 018FH
+$DGS	BEG_BLK, ??bbA7_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 018FH,		00H,	0387H
+$DGS	END_BLK, ??ebA7_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 018FH
+$DGS	END_BLK, ??eb9D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0190H
+$DGS	BEG_BLK, ??bbA8_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0191H,		00H,	038DH
+$DGS	END_BLK, ??ebA8_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0193H
+$DGS	END_BLK, ??eb9C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0194H
+$DGS	BEG_BLK, ??bbA9_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0195H,		00H,	038FH
+$DGS	BEG_BLK, ??bbAA_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0196H,		00H,	0391H
+$DGS	BEG_BLK, ??bbAB_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0197H,		00H,	0393H
+$DGS	BEG_BLK, ??bbAC_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0198H,		00H,	0397H
+$DGS	END_BLK, ??ebAC_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 019AH
+$DGS	BEG_BLK, ??bbAD_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 019AH,		00H,	039DH
+$DGS	END_BLK, ??ebAD_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 019CH
+$DGS	END_BLK, ??ebAB_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 019DH
+$DGS	BEG_BLK, ??bbAE_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 019DH,		00H,	039FH
+$DGS	BEG_BLK, ??bbAF_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 019EH,		00H,	03A3H
+$DGS	END_BLK, ??ebAF_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01A0H
+$DGS	BEG_BLK, ??bbB0_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01A0H,		00H,	03A9H
+$DGS	END_BLK, ??ebB0_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01A2H
+$DGS	END_BLK, ??ebAE_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01A3H
+$DGS	BEG_BLK, ??bbB1_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01A3H,		00H,	03ABH
+$DGS	BEG_BLK, ??bbB2_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01A4H,		00H,	03AFH
+$DGS	END_BLK, ??ebB2_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01A6H
+$DGS	BEG_BLK, ??bbB3_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01A6H,		00H,	03B5H
+$DGS	END_BLK, ??ebB3_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01A8H
+$DGS	END_BLK, ??ebB1_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01A9H
+$DGS	BEG_BLK, ??bbB4_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01A9H,		00H,	03BBH
+$DGS	END_BLK, ??ebB4_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01A9H
+$DGS	END_BLK, ??ebAA_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01AAH
+$DGS	BEG_BLK, ??bbB5_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01ABH,		00H,	03C1H
+$DGS	END_BLK, ??ebB5_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01ADH
+$DGS	END_BLK, ??ebA9_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01AEH
+$DGS	BEG_BLK, ??bbB6_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01AFH,		00H,	03C3H
+$DGS	BEG_BLK, ??bbB7_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01B0H,		00H,	03C5H
+$DGS	BEG_BLK, ??bbB8_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01B1H,		00H,	03C7H
+$DGS	BEG_BLK, ??bbB9_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01B2H,		00H,	03CBH
+$DGS	END_BLK, ??ebB9_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01B4H
+$DGS	BEG_BLK, ??bbBA_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01B4H,		00H,	03D1H
+$DGS	END_BLK, ??ebBA_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01B6H
+$DGS	END_BLK, ??ebB8_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01B7H
+$DGS	BEG_BLK, ??bbBB_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01B7H,		00H,	03D3H
+$DGS	BEG_BLK, ??bbBC_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01B8H,		00H,	03D7H
+$DGS	END_BLK, ??ebBC_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01BAH
+$DGS	BEG_BLK, ??bbBD_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01BAH,		00H,	03DDH
+$DGS	END_BLK, ??ebBD_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01BCH
+$DGS	END_BLK, ??ebBB_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01BDH
+$DGS	BEG_BLK, ??bbBE_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01BDH,		00H,	03DFH
+$DGS	BEG_BLK, ??bbBF_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01BEH,		00H,	03E3H
+$DGS	END_BLK, ??ebBF_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01C0H
+$DGS	BEG_BLK, ??bbC0_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01C0H,		00H,	03E9H
+$DGS	END_BLK, ??ebC0_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01C2H
+$DGS	END_BLK, ??ebBE_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01C3H
+$DGS	BEG_BLK, ??bbC1_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01C3H,		00H,	03EFH
+$DGS	END_BLK, ??ebC1_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01C3H
+$DGS	END_BLK, ??ebB7_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01C4H
+$DGS	BEG_BLK, ??bbC2_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01C5H,		00H,	03F5H
+$DGS	END_BLK, ??ebC2_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01C7H
+$DGS	END_BLK, ??ebB6_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01C8H
+$DGS	BEG_BLK, ??bbC3_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01C9H,		00H,	03FBH
+$DGS	END_BLK, ??ebC3_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01C9H
+$DGS	END_BLK, ??eb9B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01CAH
+$DGS	BEG_BLK, ??bbC4_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01CDH,		00H,	03FFH
+$DGS	END_BLK, ??ebC4_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01CFH
+$DGS	BEG_BLK, ??bbC5_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01D0H,		00H,	0403H
+$DGS	END_BLK, ??ebC5_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01D2H
+$DGS	BEG_BLK, ??bbC6_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01D5H,		00H,	0407H
+$DGS	END_BLK, ??ebC6_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01D7H
+$DGS	BEG_BLK, ??bbC7_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01D9H,		00H,	040BH
+$DGS	END_BLK, ??ebC7_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01DBH
+$DGS	BEG_BLK, ??bbC8_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01DDH,		00H,	040DH
+$DGS	BEG_BLK, ??bbC9_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01E0H,		00H,	040FH
+$DGS	BEG_BLK, ??bbCA_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01E1H,		00H,	0411H
+$DGS	BEG_BLK, ??bbCB_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01E2H,		00H,	0413H
+$DGS	BEG_BLK, ??bbCC_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01E3H,		00H,	0417H
+$DGS	END_BLK, ??ebCC_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01E5H
+$DGS	BEG_BLK, ??bbCD_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01E5H,		00H,	041BH
+$DGS	END_BLK, ??ebCD_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01E7H
+$DGS	BEG_BLK, ??bbCE_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01E7H,		00H,	041FH
+$DGS	END_BLK, ??ebCE_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01E9H
+$DGS	BEG_BLK, ??bbCF_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01E9H,		00H,	0423H
+$DGS	END_BLK, ??ebCF_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01EBH
+$DGS	BEG_BLK, ??bbD0_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01EBH,		00H,	0427H
+$DGS	END_BLK, ??ebD0_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01EDH
+$DGS	BEG_BLK, ??bbD1_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01EDH,		00H,	042DH
+$DGS	END_BLK, ??ebD1_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01EDH
+$DGS	END_BLK, ??ebCB_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01EEH
+$DGS	BEG_BLK, ??bbD2_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01EEH,		00H,	042FH
+$DGS	BEG_BLK, ??bbD3_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01EFH,		00H,	0433H
+$DGS	END_BLK, ??ebD3_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01F1H
+$DGS	BEG_BLK, ??bbD4_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01F1H,		00H,	0437H
+$DGS	END_BLK, ??ebD4_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01F3H
+$DGS	BEG_BLK, ??bbD5_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01F3H,		00H,	043BH
+$DGS	END_BLK, ??ebD5_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01F5H
+$DGS	BEG_BLK, ??bbD6_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01F5H,		00H,	043FH
+$DGS	END_BLK, ??ebD6_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01F7H
+$DGS	BEG_BLK, ??bbD7_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01F7H,		00H,	0443H
+$DGS	END_BLK, ??ebD7_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01F9H
+$DGS	BEG_BLK, ??bbD8_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01F9H,		00H,	0449H
+$DGS	END_BLK, ??ebD8_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01F9H
+$DGS	END_BLK, ??ebD2_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01FAH
+$DGS	BEG_BLK, ??bbD9_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01FAH,		00H,	044BH
+$DGS	BEG_BLK, ??bbDA_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01FBH,		00H,	044FH
+$DGS	END_BLK, ??ebDA_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01FDH
+$DGS	BEG_BLK, ??bbDB_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01FDH,		00H,	0453H
+$DGS	END_BLK, ??ebDB_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01FFH
+$DGS	BEG_BLK, ??bbDC_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01FFH,		00H,	0457H
+$DGS	END_BLK, ??ebDC_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0201H
+$DGS	BEG_BLK, ??bbDD_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0201H,		00H,	045BH
+$DGS	END_BLK, ??ebDD_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0203H
+$DGS	BEG_BLK, ??bbDE_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0203H,		00H,	045FH
+$DGS	END_BLK, ??ebDE_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0205H
+$DGS	BEG_BLK, ??bbDF_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0205H,		00H,	0467H
+$DGS	END_BLK, ??ebDF_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0205H
+$DGS	END_BLK, ??ebD9_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0206H
+$DGS	END_BLK, ??ebCA_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0207H
+$DGS	BEG_BLK, ??bbE0_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0208H,		00H,	046DH
+$DGS	END_BLK, ??ebE0_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 020AH
+$DGS	END_BLK, ??ebC9_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 020BH
+$DGS	BEG_BLK, ??bbE1_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 020EH,		00H,	046FH
+$DGS	BEG_BLK, ??bbE2_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 020FH,		00H,	0471H
+$DGS	BEG_BLK, ??bbE3_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0210H,		00H,	0473H
+$DGS	BEG_BLK, ??bbE4_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0211H,		00H,	0477H
+$DGS	END_BLK, ??ebE4_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0213H
+$DGS	BEG_BLK, ??bbE5_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0213H,		00H,	047BH
+$DGS	END_BLK, ??ebE5_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0215H
+$DGS	BEG_BLK, ??bbE6_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0215H,		00H,	047FH
+$DGS	END_BLK, ??ebE6_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0217H
+$DGS	BEG_BLK, ??bbE7_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0217H,		00H,	0483H
+$DGS	END_BLK, ??ebE7_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0219H
+$DGS	BEG_BLK, ??bbE8_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0219H,		00H,	0487H
+$DGS	END_BLK, ??ebE8_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 021BH
+$DGS	BEG_BLK, ??bbE9_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 021BH,		00H,	048DH
+$DGS	END_BLK, ??ebE9_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 021BH
+$DGS	END_BLK, ??ebE3_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 021CH
+$DGS	BEG_BLK, ??bbEA_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 021CH,		00H,	048FH
+$DGS	BEG_BLK, ??bbEB_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 021DH,		00H,	0493H
+$DGS	END_BLK, ??ebEB_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 021FH
+$DGS	BEG_BLK, ??bbEC_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 021FH,		00H,	0497H
+$DGS	END_BLK, ??ebEC_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0221H
+$DGS	BEG_BLK, ??bbED_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0221H,		00H,	049BH
+$DGS	END_BLK, ??ebED_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0223H
+$DGS	BEG_BLK, ??bbEE_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0223H,		00H,	049FH
+$DGS	END_BLK, ??ebEE_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0225H
+$DGS	BEG_BLK, ??bbEF_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0225H,		00H,	04A3H
+$DGS	END_BLK, ??ebEF_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0227H
+$DGS	BEG_BLK, ??bbF0_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0227H,		00H,	04A9H
+$DGS	END_BLK, ??ebF0_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0227H
+$DGS	END_BLK, ??ebEA_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0228H
+$DGS	BEG_BLK, ??bbF1_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0228H,		00H,	04ABH
+$DGS	BEG_BLK, ??bbF2_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0229H,		00H,	04AFH
+$DGS	END_BLK, ??ebF2_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 022BH
+$DGS	BEG_BLK, ??bbF3_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 022BH,		00H,	04B3H
+$DGS	END_BLK, ??ebF3_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 022DH
+$DGS	BEG_BLK, ??bbF4_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 022DH,		00H,	04B7H
+$DGS	END_BLK, ??ebF4_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 022FH
+$DGS	BEG_BLK, ??bbF5_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 022FH,		00H,	04BBH
+$DGS	END_BLK, ??ebF5_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0231H
+$DGS	BEG_BLK, ??bbF6_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0231H,		00H,	04BFH
+$DGS	END_BLK, ??ebF6_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0233H
+$DGS	BEG_BLK, ??bbF7_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0233H,		00H,	04C7H
+$DGS	END_BLK, ??ebF7_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0233H
+$DGS	END_BLK, ??ebF1_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0234H
+$DGS	END_BLK, ??ebE2_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0235H
+$DGS	BEG_BLK, ??bbF8_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0236H,		00H,	04CDH
+$DGS	END_BLK, ??ebF8_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0238H
+$DGS	END_BLK, ??ebE1_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0239H
+$DGS	BEG_BLK, ??bbF9_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 023CH,		00H,	04CFH
+$DGS	BEG_BLK, ??bbFA_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 023DH,		00H,	04D1H
+$DGS	BEG_BLK, ??bbFB_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 023EH,		00H,	04D3H
+$DGS	BEG_BLK, ??bbFC_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 023FH,		00H,	04D7H
+$DGS	END_BLK, ??ebFC_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0241H
+$DGS	BEG_BLK, ??bbFD_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0241H,		00H,	04DBH
+$DGS	END_BLK, ??ebFD_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0243H
+$DGS	BEG_BLK, ??bbFE_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0243H,		00H,	04DFH
+$DGS	END_BLK, ??ebFE_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0245H
+$DGS	BEG_BLK, ??bbFF_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0245H,		00H,	04E3H
+$DGS	END_BLK, ??ebFF_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0247H
+$DGS	BEG_BLK, ??bb100_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0247H,		00H,	04E7H
+$DGS	END_BLK, ??eb100_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0249H
+$DGS	BEG_BLK, ??bb101_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0249H,		00H,	04EDH
+$DGS	END_BLK, ??eb101_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0249H
+$DGS	END_BLK, ??ebFB_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 024AH
+$DGS	BEG_BLK, ??bb102_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 024AH,		00H,	04EFH
+$DGS	BEG_BLK, ??bb103_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 024BH,		00H,	04F3H
+$DGS	END_BLK, ??eb103_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 024DH
+$DGS	BEG_BLK, ??bb104_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 024DH,		00H,	04F7H
+$DGS	END_BLK, ??eb104_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 024FH
+$DGS	BEG_BLK, ??bb105_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 024FH,		00H,	04FBH
+$DGS	END_BLK, ??eb105_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0251H
+$DGS	BEG_BLK, ??bb106_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0251H,		00H,	04FFH
+$DGS	END_BLK, ??eb106_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0253H
+$DGS	BEG_BLK, ??bb107_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0253H,		00H,	0503H
+$DGS	END_BLK, ??eb107_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0255H
+$DGS	BEG_BLK, ??bb108_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0255H,		00H,	0509H
+$DGS	END_BLK, ??eb108_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0255H
+$DGS	END_BLK, ??eb102_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0256H
+$DGS	BEG_BLK, ??bb109_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0256H,		00H,	050BH
+$DGS	BEG_BLK, ??bb10A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0257H,		00H,	050FH
+$DGS	END_BLK, ??eb10A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0259H
+$DGS	BEG_BLK, ??bb10B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0259H,		00H,	0513H
+$DGS	END_BLK, ??eb10B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 025BH
+$DGS	BEG_BLK, ??bb10C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 025BH,		00H,	0517H
+$DGS	END_BLK, ??eb10C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 025DH
+$DGS	BEG_BLK, ??bb10D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 025DH,		00H,	051BH
+$DGS	END_BLK, ??eb10D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 025FH
+$DGS	BEG_BLK, ??bb10E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 025FH,		00H,	051FH
+$DGS	END_BLK, ??eb10E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0261H
+$DGS	BEG_BLK, ??bb10F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0261H,		00H,	0527H
+$DGS	END_BLK, ??eb10F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0261H
+$DGS	END_BLK, ??eb109_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0262H
+$DGS	END_BLK, ??ebFA_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0263H
+$DGS	BEG_BLK, ??bb110_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0264H,		00H,	052DH
+$DGS	END_BLK, ??eb110_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0266H
+$DGS	END_BLK, ??ebF9_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0267H
+$DGS	BEG_BLK, ??bb111_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0267H,		00H,	0533H
+$DGS	END_BLK, ??eb111_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0267H
+$DGS	END_BLK, ??ebC8_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 026AH
+$DGS	BEG_BLK, ??bb112_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 026AH,		00H,	053DH
+$DGS	END_BLK, ??eb112_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 026CH
+$DGS	END_BLK, ??eb50_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0270H
+$DGS	END_BLK, ??eb4D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0272H
+$DGS	END_BLK, ??eb4C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0273H
+$DGS	BEG_BLK, ??bb113_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0273H,		00H,	0541H
+$DGS	END_BLK, ??eb113_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0275H
+$DGS	BEG_BLK, ??bb114_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0277H,		00H,	0543H
+$DGS	BEG_BLK, ??bb115_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0278H,		00H,	0549H
+$DGS	END_BLK, ??eb115_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 027CH
+$DGS	END_BLK, ??eb114_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 027DH
+$DGS	BEG_BLK, ??bb116_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 027DH,		00H,	054DH
+$DGS	END_BLK, ??eb116_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0284H
+$DGS	BEG_BLK, ??bb117_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0284H,		00H,	0551H
+$DGS	END_BLK, ??eb117_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0284H
+$DGS	BEG_BLK, ??bb118_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0288H,		00H,	0553H
+$DGS	BEG_BLK, ??bb119_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0289H,		00H,	0559H
+$DGS	END_BLK, ??eb119_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0290H
+$DGS	END_BLK, ??eb118_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0291H
+$DGS	BEG_BLK, ??bb11A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0295H,		00H,	055BH
+$DGS	BEG_BLK, ??bb11B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0296H,		00H,	055DH
+$DGS	BEG_BLK, ??bb11C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0299H,		00H,	0563H
+$DGS	END_BLK, ??eb11C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 029CH
+$DGS	END_BLK, ??eb11B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 029DH
+$DGS	BEG_BLK, ??bb11D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 029DH,		00H,	0567H
+$DGS	END_BLK, ??eb11D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 029FH
+$DGS	BEG_BLK, ??bb11E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02A1H,		00H,	056DH
+$DGS	END_BLK, ??eb11E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02A7H
+$DGS	END_BLK, ??eb11A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02A8H
+$DGS	BEG_BLK, ??bb11F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02A8H,		00H,	056FH
+$DGS	BEG_BLK, ??bb120_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02A9H,		00H,	0575H
+$DGS	END_BLK, ??eb120_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02ABH
+$DGS	END_BLK, ??eb11F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02ACH
+$DGS	BEG_BLK, ??bb121_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02B0H,		00H,	0579H
+$DGS	END_BLK, ??eb121_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02B2H
+$DGS	BEG_BLK, ??bb122_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02B2H,		00H,	057BH
+$DGS	BEG_BLK, ??bb123_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02B3H,		00H,	0581H
+$DGS	END_BLK, ??eb123_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02B7H
+$DGS	END_BLK, ??eb122_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02B8H
+$DGS	BEG_BLK, ??bb124_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02C2H,		00H,	0583H
+$DGS	BEG_BLK, ??bb125_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02C3H,		00H,	0589H
+$DGS	END_BLK, ??eb125_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02C6H
+$DGS	END_BLK, ??eb124_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02C7H
+$DGS	BEG_BLK, ??bb126_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02C7H,		00H,	058BH
+$DGS	BEG_BLK, ??bb127_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02C8H,		00H,	0591H
+$DGS	END_BLK, ??eb127_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02CBH
+$DGS	END_BLK, ??eb126_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02CCH
+$DGS	BEG_BLK, ??bb128_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02CCH,		00H,	0593H
+$DGS	BEG_BLK, ??bb129_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02CDH,		00H,	0599H
+$DGS	END_BLK, ??eb129_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02D0H
+$DGS	END_BLK, ??eb128_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02D1H
+$DGS	BEG_BLK, ??bb12A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02D1H,		00H,	059BH
+$DGS	BEG_BLK, ??bb12B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02D2H,		00H,	05A1H
+$DGS	END_BLK, ??eb12B_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02D5H
+$DGS	END_BLK, ??eb12A_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02D6H
+$DGS	BEG_BLK, ??bb12C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02D6H,		00H,	05A5H
+$DGS	END_BLK, ??eb12C_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02D6H
+$DGS	BEG_BLK, ??bb12D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02D8H,		00H,	05A7H
+$DGS	BEG_BLK, ??bb12E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02D9H,		00H,	05ABH
+$DGS	END_BLK, ??eb12E_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02DEH
+$DGS	BEG_BLK, ??bb12F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02DEH,		00H,	05B1H
+$DGS	END_BLK, ??eb12F_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02E4H
+$DGS	END_BLK, ??eb12D_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02ECH
+$DGS	BEG_BLK, ??bb130_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02F0H,		00H,	05B5H
+$DGS	END_BLK, ??eb130_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02F2H
+$DGS	BEG_BLK, ??bb131_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02F6H,		00H,	05B7H
+$DGS	BEG_BLK, ??bb132_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02F7H,		00H,	05BDH
+$DGS	END_BLK, ??eb132_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02FAH
+$DGS	END_BLK, ??eb131_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02FBH
+$DGS	BEG_BLK, ??bb133_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02FBH,		00H,	05BFH
+$DGS	BEG_BLK, ??bb134_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02FCH,		00H,	05C5H
+$DGS	END_BLK, ??eb134_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02FFH
+$DGS	END_BLK, ??eb133_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0300H
+$DGS	BEG_BLK, ??bb135_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0300H,		00H,	05C7H
+$DGS	BEG_BLK, ??bb136_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0301H,		00H,	05CDH
+$DGS	END_BLK, ??eb136_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0304H
+$DGS	END_BLK, ??eb135_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0305H
+$DGS	BEG_BLK, ??bb137_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0305H,		00H,	05D1H
+$DGS	END_BLK, ??eb137_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0305H
+$DGS	BEG_BLK, ??bb138_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0307H,		00H,	00H
+$DGS	END_BLK, ??eb138_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0310H
+$DGS	END_BLK, ??eb00_SelfCleanning_Before,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 031BH
+$DGS	END_FUN, ??ef_SelfCleanning_Before,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 031DH
+$DGS	GLV_SYM, _AfterSelfCln,	U,	U,	0CH,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	06C4H,	01H,	00H
+$DGS	BEG_FUN, ??bf_AfterSelfCln,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 039CH,		02H,	05DEH
+$DGS	REG_VAR, _ret,		06H,	0FFFFH,	010CH,	04H,	00H,	00H
+$DGS	BEG_BLK, ??bb00_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 04H,		00H,	05E0H
+$DGS	BEG_BLK, ??bb01_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01CH,		00H,	05E4H
+$DGS	END_BLK, ??eb01_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01FH
+$DGS	BEG_BLK, ??bb02_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 024H,		00H,	05E6H
+$DGS	BEG_BLK, ??bb03_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 026H,		00H,	05ECH
+$DGS	END_BLK, ??eb03_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02AH
+$DGS	END_BLK, ??eb02_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02BH
+$DGS	BEG_BLK, ??bb04_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02BH,		00H,	05F0H
+$DGS	END_BLK, ??eb04_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02EH
+$DGS	BEG_BLK, ??bb05_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 032H,		00H,	05F4H
+$DGS	END_BLK, ??eb05_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 034H
+$DGS	BEG_BLK, ??bb06_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 036H,		00H,	05F6H
+$DGS	BEG_BLK, ??bb07_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 038H,		00H,	05FAH
+$DGS	END_BLK, ??eb07_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 03AH
+$DGS	BEG_BLK, ??bb08_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 03AH,		00H,	0600H
+$DGS	END_BLK, ??eb08_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 03CH
+$DGS	END_BLK, ??eb06_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 03DH
+$DGS	BEG_BLK, ??bb09_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 041H,		00H,	0602H
+$DGS	BEG_BLK, ??bb0A_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 043H,		00H,	0606H
+$DGS	END_BLK, ??eb0A_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 046H
+$DGS	BEG_BLK, ??bb0B_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 046H,		00H,	0608H
+$DGS	BEG_BLK, ??bb0C_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 048H,		00H,	0610H
+$DGS	END_BLK, ??eb0C_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04CH
+$DGS	END_BLK, ??eb0B_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04DH
+$DGS	END_BLK, ??eb09_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04EH
+$DGS	BEG_BLK, ??bb0D_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 04EH,		00H,	0614H
+$DGS	END_BLK, ??eb0D_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 050H
+$DGS	BEG_BLK, ??bb0E_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 055H,		00H,	0618H
+$DGS	END_BLK, ??eb0E_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 059H
+$DGS	BEG_BLK, ??bb0F_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 05DH,		00H,	061CH
+$DGS	END_BLK, ??eb0F_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 05FH
+$DGS	BEG_BLK, ??bb10_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 062H,		00H,	061EH
+$DGS	BEG_BLK, ??bb11_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 065H,		00H,	0620H
+$DGS	BEG_BLK, ??bb12_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 067H,		00H,	0626H
+$DGS	END_BLK, ??eb12_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 06AH
+$DGS	END_BLK, ??eb11_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 06BH
+$DGS	BEG_BLK, ??bb13_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 06BH,		00H,	0628H
+$DGS	BEG_BLK, ??bb14_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 06DH,		00H,	062EH
+$DGS	END_BLK, ??eb14_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 070H
+$DGS	END_BLK, ??eb13_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 071H
+$DGS	BEG_BLK, ??bb15_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 071H,		00H,	0630H
+$DGS	BEG_BLK, ??bb16_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 073H,		00H,	0636H
+$DGS	END_BLK, ??eb16_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 076H
+$DGS	END_BLK, ??eb15_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 077H
+$DGS	BEG_BLK, ??bb17_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 077H,		00H,	0638H
+$DGS	BEG_BLK, ??bb18_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 079H,		00H,	063AH
+$DGS	BEG_BLK, ??bb19_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 07BH,		00H,	0640H
+$DGS	END_BLK, ??eb19_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 07FH
+$DGS	END_BLK, ??eb18_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 080H
+$DGS	BEG_BLK, ??bb1A_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 080H,		00H,	0642H
+$DGS	BEG_BLK, ??bb1B_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 082H,		00H,	0648H
+$DGS	END_BLK, ??eb1B_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 086H
+$DGS	END_BLK, ??eb1A_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 087H
+$DGS	BEG_BLK, ??bb1C_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 087H,		00H,	064EH
+$DGS	END_BLK, ??eb1C_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 089H
+$DGS	END_BLK, ??eb17_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 08AH
+$DGS	BEG_BLK, ??bb1D_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 08AH,		00H,	0650H
+$DGS	BEG_BLK, ??bb1E_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 08BH,		00H,	0656H
+$DGS	END_BLK, ??eb1E_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 08EH
+$DGS	END_BLK, ??eb1D_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 08FH
+$DGS	BEG_BLK, ??bb1F_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 090H,		00H,	0658H
+$DGS	BEG_BLK, ??bb20_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 091H,		00H,	065EH
+$DGS	END_BLK, ??eb20_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 093H
+$DGS	END_BLK, ??eb1F_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 094H
+$DGS	BEG_BLK, ??bb21_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 096H,		00H,	0660H
+$DGS	BEG_BLK, ??bb22_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 097H,		00H,	0666H
+$DGS	END_BLK, ??eb22_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 099H
+$DGS	END_BLK, ??eb21_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 09AH
+$DGS	BEG_BLK, ??bb23_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 09BH,		00H,	066CH
+$DGS	END_BLK, ??eb23_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0A1H
+$DGS	END_BLK, ??eb10_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0A2H
+$DGS	BEG_BLK, ??bb24_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0A2H,		00H,	0670H
+$DGS	END_BLK, ??eb24_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0A4H
+$DGS	BEG_BLK, ??bb25_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0A8H,		00H,	0674H
+$DGS	END_BLK, ??eb25_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0AAH
+$DGS	BEG_BLK, ??bb26_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0ABH,		00H,	0678H
+$DGS	END_BLK, ??eb26_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0B0H
+$DGS	BEG_BLK, ??bb27_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0B4H,		00H,	067AH
+$DGS	BEG_BLK, ??bb28_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0B5H,		00H,	0680H
+$DGS	END_BLK, ??eb28_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0B9H
+$DGS	END_BLK, ??eb27_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0BAH
+$DGS	BEG_BLK, ??bb29_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0BFH,		00H,	0682H
+$DGS	BEG_BLK, ??bb2A_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0C3H,		00H,	0688H
+$DGS	END_BLK, ??eb2A_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0C7H
+$DGS	END_BLK, ??eb29_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0C8H
+$DGS	BEG_BLK, ??bb2B_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0C8H,		00H,	068CH
+$DGS	END_BLK, ??eb2B_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0CBH
+$DGS	BEG_BLK, ??bb2C_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0CFH,		00H,	068EH
+$DGS	BEG_BLK, ??bb2D_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0D1H,		00H,	0690H
+$DGS	BEG_BLK, ??bb2E_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0D2H,		00H,	0698H
+$DGS	END_BLK, ??eb2E_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0D6H
+$DGS	END_BLK, ??eb2D_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0D7H
+$DGS	END_BLK, ??eb2C_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0D8H
+$DGS	BEG_BLK, ??bb2F_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0D8H,		00H,	069CH
+$DGS	END_BLK, ??eb2F_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0DAH
+$DGS	BEG_BLK, ??bb30_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0DCH,		00H,	06A0H
+$DGS	END_BLK, ??eb30_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0DEH
+$DGS	BEG_BLK, ??bb31_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0DEH,		00H,	06A2H
+$DGS	BEG_BLK, ??bb32_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0DFH,		00H,	06A8H
+$DGS	END_BLK, ??eb32_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0E1H
+$DGS	END_BLK, ??eb31_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0E2H
+$DGS	BEG_BLK, ??bb33_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0E4H,		00H,	06AAH
+$DGS	BEG_BLK, ??bb34_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0E8H,		00H,	06AEH
+$DGS	END_BLK, ??eb34_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0EBH
+$DGS	BEG_BLK, ??bb35_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0ECH,		00H,	06B2H
+$DGS	END_BLK, ??eb35_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0F3H
+$DGS	BEG_BLK, ??bb36_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0F4H,		00H,	06B6H
+$DGS	END_BLK, ??eb36_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0F6H
+$DGS	BEG_BLK, ??bb37_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0F6H,		00H,	06BAH
+$DGS	END_BLK, ??eb37_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0F8H
+$DGS	BEG_BLK, ??bb38_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0F8H,		00H,	00H
+$DGS	END_BLK, ??eb38_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0FBH
+$DGS	END_BLK, ??eb33_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0FDH
+$DGS	END_BLK, ??eb00_AfterSelfCln,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0104H
+$DGS	END_FUN, ??ef_AfterSelfCln,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 0106H
+$DGS	GLV_SYM, _SC_MainOperStep00,	U,	U,	01H,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	06F2H,	01H,	00H
+$DGS	BEG_FUN, ??bf_SC_MainOperStep00,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 04AAH,		00H,	06C8H
+$DGS	BEG_BLK, ??bb00_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 03H,		00H,	06CAH
+$DGS	BEG_BLK, ??bb01_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 06H,		00H,	06CCH
+$DGS	BEG_BLK, ??bb02_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 07H,		00H,	06D2H
+$DGS	END_BLK, ??eb02_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 09H
+$DGS	END_BLK, ??eb01_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0BH
+$DGS	BEG_BLK, ??bb03_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0BH,		00H,	06D6H
+$DGS	END_BLK, ??eb03_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0DH
+$DGS	BEG_BLK, ??bb04_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0DH,		00H,	06DAH
+$DGS	END_BLK, ??eb04_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0FH
+$DGS	BEG_BLK, ??bb05_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0FH,		00H,	06DEH
+$DGS	END_BLK, ??eb05_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 011H
+$DGS	BEG_BLK, ??bb06_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 011H,		00H,	06E2H
+$DGS	END_BLK, ??eb06_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 013H
+$DGS	BEG_BLK, ??bb07_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 013H,		00H,	06E6H
+$DGS	END_BLK, ??eb07_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 017H
+$DGS	BEG_BLK, ??bb08_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 017H,		00H,	06EAH
+$DGS	END_BLK, ??eb08_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01BH
+$DGS	BEG_BLK, ??bb09_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01BH,		00H,	00H
+$DGS	END_BLK, ??eb09_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01BH
+$DGS	END_BLK, ??eb00_SC_MainOperStep00,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01CH
+$DGS	END_FUN, ??ef_SC_MainOperStep00,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 01FH
+$DGS	GLV_SYM, _SC_MainOperStep10,	U,	U,	01H,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	0720H,	01H,	00H
+$DGS	BEG_FUN, ??bf_SC_MainOperStep10,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 04D1H,		00H,	06F6H
+$DGS	BEG_BLK, ??bb00_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 05H,		00H,	06F8H
+$DGS	BEG_BLK, ??bb01_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 07H,		00H,	06FCH
+$DGS	END_BLK, ??eb01_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0AH
+$DGS	BEG_BLK, ??bb02_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 010H,		00H,	0700H
+$DGS	END_BLK, ??eb02_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 010H
+$DGS	BEG_BLK, ??bb03_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 014H,		00H,	0704H
+$DGS	END_BLK, ??eb03_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01AH
+$DGS	BEG_BLK, ??bb04_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01EH,		00H,	070AH
+$DGS	END_BLK, ??eb04_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 025H
+$DGS	END_BLK, ??eb00_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02FH
+$DGS	BEG_BLK, ??bb05_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 031H,		00H,	070EH
+$DGS	END_BLK, ??eb05_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 035H
+$DGS	BEG_BLK, ??bb06_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 035H,		00H,	0712H
+$DGS	END_BLK, ??eb06_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 038H
+$DGS	BEG_BLK, ??bb07_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 038H,		00H,	0716H
+$DGS	END_BLK, ??eb07_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 03EH
+$DGS	BEG_BLK, ??bb08_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 03EH,		00H,	0718H
+$DGS	BEG_BLK, ??bb09_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 03FH,		00H,	00H
+$DGS	END_BLK, ??eb09_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 045H
+$DGS	END_BLK, ??eb08_SC_MainOperStep10,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 046H
+$DGS	END_FUN, ??ef_SC_MainOperStep10,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 047H
+$DGS	GLV_SYM, _SC_MainOperStep20,	U,	U,	01H,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	0746H,	01H,	00H
+$DGS	BEG_FUN, ??bf_SC_MainOperStep20,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 0520H,		00H,	0724H
+$DGS	BEG_BLK, ??bb00_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 05H,		00H,	0726H
+$DGS	BEG_BLK, ??bb01_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 07H,		00H,	072AH
+$DGS	END_BLK, ??eb01_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0AH
+$DGS	BEG_BLK, ??bb02_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 010H,		00H,	072EH
+$DGS	END_BLK, ??eb02_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 010H
+$DGS	BEG_BLK, ??bb03_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 013H,		00H,	0732H
+$DGS	END_BLK, ??eb03_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 018H
+$DGS	BEG_BLK, ??bb04_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01CH,		00H,	0738H
+$DGS	END_BLK, ??eb04_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 022H
+$DGS	END_BLK, ??eb00_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02DH
+$DGS	BEG_BLK, ??bb05_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 030H,		00H,	073CH
+$DGS	END_BLK, ??eb05_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 033H
+$DGS	BEG_BLK, ??bb06_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 033H,		00H,	0740H
+$DGS	END_BLK, ??eb06_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 036H
+$DGS	BEG_BLK, ??bb07_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 036H,		00H,	00H
+$DGS	END_BLK, ??eb07_SC_MainOperStep20,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 03CH
+$DGS	END_FUN, ??ef_SC_MainOperStep20,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 03DH
+$DGS	GLV_SYM, _SC_MainOperStep30,	U,	U,	01H,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	0774H,	01H,	00H
+$DGS	BEG_FUN, ??bf_SC_MainOperStep30,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 0565H,		00H,	074AH
+$DGS	BEG_BLK, ??bb00_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 05H,		00H,	074CH
+$DGS	BEG_BLK, ??bb01_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 07H,		00H,	0750H
+$DGS	END_BLK, ??eb01_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0AH
+$DGS	BEG_BLK, ??bb02_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 010H,		00H,	0754H
+$DGS	END_BLK, ??eb02_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 010H
+$DGS	BEG_BLK, ??bb03_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 013H,		00H,	0758H
+$DGS	END_BLK, ??eb03_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 018H
+$DGS	BEG_BLK, ??bb04_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01CH,		00H,	075EH
+$DGS	END_BLK, ??eb04_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 022H
+$DGS	END_BLK, ??eb00_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02CH
+$DGS	BEG_BLK, ??bb05_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02EH,		00H,	0762H
+$DGS	END_BLK, ??eb05_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 031H
+$DGS	BEG_BLK, ??bb06_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 031H,		00H,	0766H
+$DGS	END_BLK, ??eb06_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 034H
+$DGS	BEG_BLK, ??bb07_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 034H,		00H,	076AH
+$DGS	END_BLK, ??eb07_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 03AH
+$DGS	BEG_BLK, ??bb08_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 03AH,		00H,	076CH
+$DGS	BEG_BLK, ??bb09_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 03BH,		00H,	00H
+$DGS	END_BLK, ??eb09_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 041H
+$DGS	END_BLK, ??eb08_SC_MainOperStep30,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 042H
+$DGS	END_FUN, ??ef_SC_MainOperStep30,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 043H
+$DGS	GLV_SYM, _SC_MainOperStep40,	U,	U,	01H,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	07DAH,	01H,	00H
+$DGS	BEG_FUN, ??bf_SC_MainOperStep40,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 05B0H,		00H,	0778H
+$DGS	BEG_BLK, ??bb00_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 05H,		00H,	077AH
+$DGS	BEG_BLK, ??bb01_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 09H,		00H,	077EH
+$DGS	END_BLK, ??eb01_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0CH
+$DGS	BEG_BLK, ??bb02_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0CH,		00H,	0782H
+$DGS	END_BLK, ??eb02_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0FH
+$DGS	BEG_BLK, ??bb03_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 016H,		00H,	0786H
+$DGS	END_BLK, ??eb03_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 019H
+$DGS	BEG_BLK, ??bb04_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 020H,		00H,	078AH
+$DGS	END_BLK, ??eb04_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 026H
+$DGS	BEG_BLK, ??bb05_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02AH,		00H,	078EH
+$DGS	END_BLK, ??eb05_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02DH
+$DGS	BEG_BLK, ??bb06_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 031H,		00H,	0792H
+$DGS	END_BLK, ??eb06_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 037H
+$DGS	BEG_BLK, ??bb07_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 03DH,		00H,	0796H
+$DGS	END_BLK, ??eb07_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 048H
+$DGS	BEG_BLK, ??bb08_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 050H,		00H,	079AH
+$DGS	END_BLK, ??eb08_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 055H
+$DGS	BEG_BLK, ??bb09_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 059H,		00H,	07A0H
+$DGS	END_BLK, ??eb09_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 05EH
+$DGS	END_BLK, ??eb00_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 068H
+$DGS	BEG_BLK, ??bb0A_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 06AH,		00H,	07A2H
+$DGS	BEG_BLK, ??bb0B_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 06BH,		00H,	07A6H
+$DGS	END_BLK, ??eb0B_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 06DH
+$DGS	BEG_BLK, ??bb0C_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 06DH,		00H,	07ACH
+$DGS	END_BLK, ??eb0C_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 06FH
+$DGS	END_BLK, ??eb0A_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 070H
+$DGS	BEG_BLK, ??bb0D_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 070H,		00H,	07AEH
+$DGS	BEG_BLK, ??bb0E_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 071H,		00H,	07B2H
+$DGS	END_BLK, ??eb0E_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 073H
+$DGS	BEG_BLK, ??bb0F_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 073H,		00H,	07B8H
+$DGS	END_BLK, ??eb0F_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 075H
+$DGS	END_BLK, ??eb0D_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 076H
+$DGS	BEG_BLK, ??bb10_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 076H,		00H,	07BAH
+$DGS	BEG_BLK, ??bb11_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 077H,		00H,	07BEH
+$DGS	END_BLK, ??eb11_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 07AH
+$DGS	BEG_BLK, ??bb12_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 07AH,		00H,	07C4H
+$DGS	END_BLK, ??eb12_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 07CH
+$DGS	END_BLK, ??eb10_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 07DH
+$DGS	BEG_BLK, ??bb13_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 07DH,		00H,	07C8H
+$DGS	END_BLK, ??eb13_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 080H
+$DGS	BEG_BLK, ??bb14_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 080H,		00H,	07CAH
+$DGS	BEG_BLK, ??bb15_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 081H,		00H,	07D0H
+$DGS	END_BLK, ??eb15_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 085H
+$DGS	END_BLK, ??eb14_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 086H
+$DGS	BEG_BLK, ??bb16_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 086H,		00H,	07D4H
+$DGS	END_BLK, ??eb16_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 08AH
+$DGS	BEG_BLK, ??bb17_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 08AH,		00H,	00H
+$DGS	END_BLK, ??eb17_SC_MainOperStep40,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 08AH
+$DGS	END_FUN, ??ef_SC_MainOperStep40,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 08BH
+$DGS	GLV_SYM, _SC_MainOperStep50,	U,	U,	01H,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	0801H,	01H,	00H
+$DGS	BEG_FUN, ??bf_SC_MainOperStep50,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 0645H,		02H,	07DFH
+$DGS	REG_VAR, _data,		06H,	0FFFFH,	010CH,	04H,	00H,	00H
+$DGS	BEG_BLK, ??bb00_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 06H,		00H,	07E1H
+$DGS	BEG_BLK, ??bb01_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 08H,		00H,	07E5H
+$DGS	END_BLK, ??eb01_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0BH
+$DGS	BEG_BLK, ??bb02_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 013H,		00H,	07E9H
+$DGS	END_BLK, ??eb02_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01AH
+$DGS	BEG_BLK, ??bb03_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01EH,		00H,	07EFH
+$DGS	END_BLK, ??eb03_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 021H
+$DGS	END_BLK, ??eb00_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02BH
+$DGS	BEG_BLK, ??bb04_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02DH,		00H,	07F3H
+$DGS	END_BLK, ??eb04_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 031H
+$DGS	BEG_BLK, ??bb05_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 031H,		00H,	07F7H
+$DGS	END_BLK, ??eb05_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 034H
+$DGS	BEG_BLK, ??bb06_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 034H,		00H,	07FBH
+$DGS	END_BLK, ??eb06_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 039H
+$DGS	BEG_BLK, ??bb07_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 039H,		00H,	00H
+$DGS	END_BLK, ??eb07_SC_MainOperStep50,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 039H
+$DGS	END_FUN, ??ef_SC_MainOperStep50,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 03AH
+$DGS	GLV_SYM, _SC_MainOperStep60,	U,	U,	01H,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	0820H,	01H,	00H
+$DGS	BEG_FUN, ??bf_SC_MainOperStep60,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 0688H,		02H,	0806H
+$DGS	REG_VAR, _data,		06H,	0FFFFH,	010CH,	04H,	00H,	00H
+$DGS	BEG_BLK, ??bb00_SC_MainOperStep60,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 07H,		00H,	080AH
+$DGS	END_BLK, ??eb00_SC_MainOperStep60,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0AH
+$DGS	BEG_BLK, ??bb01_SC_MainOperStep60,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0CH,		00H,	080EH
+$DGS	END_BLK, ??eb01_SC_MainOperStep60,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 011H
+$DGS	BEG_BLK, ??bb02_SC_MainOperStep60,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 013H,		00H,	0810H
+$DGS	BEG_BLK, ??bb03_SC_MainOperStep60,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01BH,		00H,	0814H
+$DGS	END_BLK, ??eb03_SC_MainOperStep60,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 025H
+$DGS	BEG_BLK, ??bb04_SC_MainOperStep60,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02CH,		00H,	0818H
+$DGS	END_BLK, ??eb04_SC_MainOperStep60,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02FH
+$DGS	BEG_BLK, ??bb05_SC_MainOperStep60,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 033H,		00H,	00H
+$DGS	END_BLK, ??eb05_SC_MainOperStep60,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 039H
+$DGS	END_BLK, ??eb02_SC_MainOperStep60,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 043H
+$DGS	END_FUN, ??ef_SC_MainOperStep60,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 044H
+$DGS	GLV_SYM, _SC_MainOperStep80,	U,	U,	01H,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	087EH,	01H,	00H
+$DGS	BEG_FUN, ??bf_SC_MainOperStep80,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 06D5H,		00H,	0824H
+$DGS	BEG_BLK, ??bb00_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 06H,		00H,	0826H
+$DGS	BEG_BLK, ??bb01_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 08H,		00H,	082AH
+$DGS	END_BLK, ??eb01_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0CH
+$DGS	BEG_BLK, ??bb02_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0CH,		00H,	082CH
+$DGS	BEG_BLK, ??bb03_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0DH,		00H,	082EH
+$DGS	BEG_BLK, ??bb04_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0EH,		00H,	0832H
+$DGS	END_BLK, ??eb04_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 011H
+$DGS	BEG_BLK, ??bb05_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 011H,		00H,	0838H
+$DGS	END_BLK, ??eb05_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 014H
+$DGS	END_BLK, ??eb03_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 015H
+$DGS	BEG_BLK, ??bb06_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 015H,		00H,	083AH
+$DGS	BEG_BLK, ??bb07_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 016H,		00H,	083EH
+$DGS	END_BLK, ??eb07_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 019H
+$DGS	BEG_BLK, ??bb08_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 019H,		00H,	0844H
+$DGS	END_BLK, ??eb08_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01CH
+$DGS	END_BLK, ??eb06_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01DH
+$DGS	BEG_BLK, ??bb09_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01DH,		00H,	084CH
+$DGS	END_BLK, ??eb09_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01DH
+$DGS	END_BLK, ??eb02_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01EH
+$DGS	END_BLK, ??eb00_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 021H
+$DGS	BEG_BLK, ??bb0A_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 023H,		00H,	084EH
+$DGS	BEG_BLK, ??bb0B_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02DH,		00H,	0852H
+$DGS	END_BLK, ??eb0B_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 030H
+$DGS	BEG_BLK, ??bb0C_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 035H,		00H,	0856H
+$DGS	END_BLK, ??eb0C_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 037H
+$DGS	BEG_BLK, ??bb0D_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 03CH,		00H,	085AH
+$DGS	END_BLK, ??eb0D_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 03EH
+$DGS	BEG_BLK, ??bb0E_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 040H,		00H,	085EH
+$DGS	END_BLK, ??eb0E_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 042H
+$DGS	BEG_BLK, ??bb0F_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 045H,		00H,	0860H
+$DGS	BEG_BLK, ??bb10_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 048H,		00H,	0864H
+$DGS	END_BLK, ??eb10_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04AH
+$DGS	BEG_BLK, ??bb11_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 04AH,		00H,	0868H
+$DGS	END_BLK, ??eb11_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04CH
+$DGS	BEG_BLK, ??bb12_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 04CH,		00H,	086EH
+$DGS	END_BLK, ??eb12_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04EH
+$DGS	END_BLK, ??eb0F_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 052H
+$DGS	BEG_BLK, ??bb13_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 058H,		00H,	0872H
+$DGS	END_BLK, ??eb13_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 05AH
+$DGS	BEG_BLK, ??bb14_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 05BH,		00H,	0876H
+$DGS	END_BLK, ??eb14_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 05DH
+$DGS	BEG_BLK, ??bb15_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 05FH,		00H,	00H
+$DGS	END_BLK, ??eb15_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 064H
+$DGS	END_BLK, ??eb0A_SC_MainOperStep80,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 066H
+$DGS	END_FUN, ??ef_SC_MainOperStep80,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 067H
+$DGS	GLV_SYM, _SC_MainOperStep90,	U,	U,	01H,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	08B4H,	01H,	00H
+$DGS	BEG_FUN, ??bf_SC_MainOperStep90,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 0744H,		00H,	0882H
+$DGS	BEG_BLK, ??bb00_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 05H,		00H,	0884H
+$DGS	BEG_BLK, ??bb01_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 07H,		00H,	0888H
+$DGS	END_BLK, ??eb01_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0BH
+$DGS	BEG_BLK, ??bb02_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0BH,		00H,	088AH
+$DGS	BEG_BLK, ??bb03_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0DH,		00H,	088EH
+$DGS	END_BLK, ??eb03_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0FH
+$DGS	BEG_BLK, ??bb04_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0FH,		00H,	0896H
+$DGS	END_BLK, ??eb04_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0FH
+$DGS	END_BLK, ??eb02_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01DH
+$DGS	END_BLK, ??eb00_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 021H
+$DGS	BEG_BLK, ??bb05_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 024H,		00H,	0898H
+$DGS	BEG_BLK, ??bb06_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02FH,		00H,	089CH
+$DGS	END_BLK, ??eb06_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 031H
+$DGS	BEG_BLK, ??bb07_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 046H,		00H,	089EH
+$DGS	BEG_BLK, ??bb08_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 048H,		00H,	08A2H
+$DGS	END_BLK, ??eb08_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04AH
+$DGS	BEG_BLK, ??bb09_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 04AH,		00H,	08A6H
+$DGS	END_BLK, ??eb09_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04CH
+$DGS	BEG_BLK, ??bb0A_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 04CH,		00H,	08ACH
+$DGS	END_BLK, ??eb0A_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04EH
+$DGS	END_BLK, ??eb07_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 052H
+$DGS	BEG_BLK, ??bb0B_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 055H,		00H,	00H
+$DGS	END_BLK, ??eb0B_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 058H
+$DGS	END_BLK, ??eb05_SC_MainOperStep90,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 05AH
+$DGS	END_FUN, ??ef_SC_MainOperStep90,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 05BH
+$DGS	GLV_SYM, _Massage_Move_Control,	U,	U,	0CH,	026H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	092AH,	01H,	00H
+$DGS	BEG_FUN, ??bf_Massage_Move_Control,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_BEG, 07A7H,		04H,	08BCH
+$DGS	FUN_ARG, _Mode,		02H,	0FFFFH,	0CH,	09H,	00H,	00H
+$DGS	FUN_ARG, _Nozzle,	0AH,	0FFFFH,	0CH,	09H,	00H,	00H
+$DGS	FUN_ARG, _Timer,	0CH,	0FFFFH,	0EH,	09H,	00H,	00H
+$DGS	AUT_VAR, _ret,		01H,	0FFFFH,	0CH,	01H,	00H,	00H
+$DGS	BEG_BLK, ??bb00_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 04H,		00H,	08C0H
+$DGS	END_BLK, ??eb00_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 06H
+$DGS	BEG_BLK, ??bb01_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 06H,		00H,	08C2H
+$DGS	BEG_BLK, ??bb02_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 07H,		00H,	08C6H
+$DGS	END_BLK, ??eb02_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 09H
+$DGS	BEG_BLK, ??bb03_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 09H,		00H,	08CAH
+$DGS	END_BLK, ??eb03_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0BH
+$DGS	BEG_BLK, ??bb04_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0BH,		00H,	08CEH
+$DGS	END_BLK, ??eb04_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0DH
+$DGS	BEG_BLK, ??bb05_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0DH,		00H,	08D2H
+$DGS	END_BLK, ??eb05_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0FH
+$DGS	BEG_BLK, ??bb06_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 0FH,		00H,	08D8H
+$DGS	END_BLK, ??eb06_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 0FH
+$DGS	END_BLK, ??eb01_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 010H
+$DGS	BEG_BLK, ??bb07_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 012H,		00H,	08DCH
+$DGS	END_BLK, ??eb07_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 014H
+$DGS	BEG_BLK, ??bb08_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 014H,		00H,	08DEH
+$DGS	BEG_BLK, ??bb09_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 015H,		00H,	08E0H
+$DGS	BEG_BLK, ??bb0A_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 016H,		00H,	08E2H
+$DGS	BEG_BLK, ??bb0B_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 017H,		00H,	08E4H
+$DGS	BEG_BLK, ??bb0C_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 018H,		00H,	08E8H
+$DGS	END_BLK, ??eb0C_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 01DH
+$DGS	BEG_BLK, ??bb0D_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 01DH,		00H,	08F0H
+$DGS	END_BLK, ??eb0D_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 022H
+$DGS	END_BLK, ??eb0B_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 023H
+$DGS	END_BLK, ??eb0A_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 024H
+$DGS	BEG_BLK, ??bb0E_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 024H,		00H,	08F2H
+$DGS	BEG_BLK, ??bb0F_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 025H,		00H,	08F4H
+$DGS	BEG_BLK, ??bb10_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 026H,		00H,	08F8H
+$DGS	END_BLK, ??eb10_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 02BH
+$DGS	BEG_BLK, ??bb11_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 02BH,		00H,	0900H
+$DGS	END_BLK, ??eb11_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 030H
+$DGS	END_BLK, ??eb0F_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 031H
+$DGS	END_BLK, ??eb0E_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 032H
+$DGS	BEG_BLK, ??bb12_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 032H,		00H,	0902H
+$DGS	BEG_BLK, ??bb13_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 033H,		00H,	0904H
+$DGS	BEG_BLK, ??bb14_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 034H,		00H,	0908H
+$DGS	END_BLK, ??eb14_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 039H
+$DGS	BEG_BLK, ??bb15_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 039H,		00H,	0910H
+$DGS	END_BLK, ??eb15_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 03EH
+$DGS	END_BLK, ??eb13_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 03FH
+$DGS	END_BLK, ??eb12_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 040H
+$DGS	BEG_BLK, ??bb16_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 040H,		00H,	0912H
+$DGS	BEG_BLK, ??bb17_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 041H,		00H,	0914H
+$DGS	BEG_BLK, ??bb18_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 042H,		00H,	0918H
+$DGS	END_BLK, ??eb18_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 047H
+$DGS	BEG_BLK, ??bb19_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 047H,		00H,	0920H
+$DGS	END_BLK, ??eb19_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04CH
+$DGS	END_BLK, ??eb17_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04DH
+$DGS	END_BLK, ??eb16_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04EH
+$DGS	BEG_BLK, ??bb1A_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_BEG, 04EH,		00H,	00H
+$DGS	END_BLK, ??eb1A_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04EH
+$DGS	END_BLK, ??eb09_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 04FH
+$DGS	END_BLK, ??eb08_Massage_Move_Control,	U,	U,	00H,	064H,	01H,	00H
+$DGS	AUX_END, 050H
+$DGS	END_FUN, ??ef_Massage_Move_Control,	U,	U,	00H,	065H,	01H,	00H
+$DGS	AUX_END, 053H
+$DGS	GLV_SYM, _M_OPStep,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_SelClrStep_10,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_SelClrStep_20,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_SelClrStep_30,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_SelClrStep_40,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_SelClrStep_50,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_SelClrStep_60,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_SelClrStep_70,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_SelClrStep_80,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_SelClrStep_90,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_BeforeSelfcln,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_AfterSelfcln,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_EcoMode,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_AutoOperMode,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_AFOnOFFMode,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _OperFlag,	U,	U,	09H,	026H,	01H,	00H
+$DGS	AUX_STR, 02FH,		00H,	01H,	00H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _OperFlag1,	U,	U,	09H,	026H,	01H,	00H
+$DGS	AUX_STR, 02FH,		00H,	01H,	00H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _F_KeyData_1,	U,	U,	09H,	026H,	01H,	00H
+$DGS	AUX_STR, 06EH,		00H,	02H,	00H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _F_KeyData_2,	U,	U,	09H,	026H,	01H,	00H
+$DGS	AUX_STR, 06EH,		00H,	02H,	00H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _B_KeyBackUp_1,	U,	U,	09H,	026H,	01H,	00H
+$DGS	AUX_STR, 06EH,		00H,	02H,	00H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _B_KeyBackUp_2,	U,	U,	09H,	026H,	01H,	00H
+$DGS	AUX_STR, 06EH,		00H,	02H,	00H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _F_NozzleCheck,	U,	U,	09H,	026H,	01H,	00H
+$DGS	AUX_STR, 02FH,		00H,	01H,	00H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _F_CleanningKeyflag,	U,	U,	09H,	026H,	01H,	00H
+$DGS	AUX_STR, 02FH,		00H,	01H,	00H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _F_StatusFlag,	U,	U,	09H,	026H,	01H,	00H
+$DGS	AUX_STR, 02FH,		00H,	01H,	00H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _T_OperTime,	U,	U,	0EH,	026H,	00H,	00H
+$DGS	GLV_SYM, _F_Stop,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _F_Remote_OperStop,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _T_SolOffWait,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _T_AfterSelfClean,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _T_WtHighCutThrow,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _T_BuzzerOnOff,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _F_FVResetBusy,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _D_SelClrfRevision,	U,	U,	02H,	026H,	00H,	00H
+$DGS	GLV_SYM, _F_NozzleReset,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _F_SelfCleaning_END,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _T_WtOverTempChk,	U,	U,	0EH,	026H,	00H,	00H
+$DGS	GLV_SYM, _B_WtTracOntime,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _B_WtTempRevision,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _T_FvMoveTimer,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _f_SelfTime,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _f_DryTurboOper,	U,	U,	0CH,	026H,	00H,	00H
+$DGS	GLV_SYM, _T_Kids_Timer,	U,	U,	0EH,	026H,	00H,	00H
+$DGS	GLV_SYM, _M_Program,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _PIDControl_OFF,	U,	U,	01H,	02H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	00H,	01H,	00H
+$DGS	GLV_SYM, _WtValuebuf,	U,	U,	0EH,	02H,	00H,	00H
+$DGS	GLV_SYM, _F_HeaterOper,	U,	U,	09H,	02H,	01H,	00H
+$DGS	AUX_STR, 02FH,		00H,	01H,	00H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _D_WtSetTemp,	U,	U,	0EH,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_WtSetTempBack,	U,	U,	0EH,	02H,	00H,	00H
+$DGS	GLV_SYM, _F_WHFlag,	U,	U,	09H,	02H,	01H,	00H
+$DGS	AUX_STR, 02FH,		00H,	01H,	00H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _D_RxKidsFvVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_RxKidsFvVal_Backup,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_RxKidsNzVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _Nozzle_Set,	U,	U,	0CH,	02H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	00H,	01H,	00H
+$DGS	GLV_SYM, _DryArm_Set,	U,	U,	0CH,	02H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	00H,	01H,	00H
+$DGS	GLV_SYM, _D_T_TempSensor,	U,	U,	0EH,	02H,	01H,	03H
+$DGS	AUX_STR, 00H,		00H,	06H,	03H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _D_RxWtTemSetVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_RxRearFvVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _FlowValve_Set,	U,	U,	0CH,	02H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	00H,	01H,	00H
+$DGS	GLV_SYM, _D_RxFrontFvVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_OperTime,	U,	U,	0EH,	02H,	00H,	00H
+$DGS	GLV_SYM, _DC_FmPulse,	U,	U,	0EH,	02H,	00H,	00H
+$DGS	GLV_SYM, @@divuw,	U,	U,	00H,	02H,	00H,	00H
+$DGS	GLV_SYM, _@RTARG0,	U,	U,	00H,	02H,	00H,	00H
+$DGS	GLV_SYM, _@RTARG2,	U,	U,	00H,	02H,	00H,	00H
+$DGS	GLV_SYM, @@lstof,	U,	U,	00H,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_WtFlow,	U,	U,	06H,	02H,	00H,	00H
+$DGS	GLV_SYM, _@RTARG4,	U,	U,	00H,	02H,	00H,	00H
+$DGS	GLV_SYM, @@fmul,	U,	U,	00H,	02H,	00H,	00H
+$DGS	GLV_SYM, _AC_VoltRate,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _@RTARG6,	U,	U,	00H,	02H,	00H,	00H
+$DGS	GLV_SYM, _@RTARG3,	U,	U,	00H,	02H,	00H,	00H
+$DGS	GLV_SYM, @@ftolu,	U,	U,	00H,	02H,	00H,	00H
+$DGS	GLV_SYM, @@ftols,	U,	U,	00H,	02H,	00H,	00H
+$DGS	GLV_SYM, _T_WPHTimer,	U,	U,	0EH,	02H,	00H,	00H
+$DGS	GLV_SYM, _WHPOut,	U,	U,	06H,	02H,	00H,	00H
+$DGS	GLV_SYM, _T_NoHeatLimet,	U,	U,	0EH,	02H,	00H,	00H
+$DGS	GLV_SYM, _T_WtDeltaT_Self,	U,	U,	0EH,	02H,	00H,	00H
+$DGS	GLV_SYM, _Error,	U,	U,	06H,	02H,	00H,	00H
+$DGS	GLV_SYM, _Kp_Term,	U,	U,	06H,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_RxWideRearFvVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, @@fcmp,	U,	U,	00H,	02H,	00H,	00H
+$DGS	GLV_SYM, _I_Error,	U,	U,	06H,	02H,	00H,	00H
+$DGS	GLV_SYM, @@fadd,	U,	U,	00H,	02H,	00H,	00H
+$DGS	GLV_SYM, _Ki_Term,	U,	U,	06H,	02H,	00H,	00H
+$DGS	GLV_SYM, _PIDHeaterOut,	U,	U,	06H,	02H,	00H,	00H
+$DGS	GLV_SYM, _ToneStep,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_RxRearNzVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_RxWideRearNzVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_RxFrontNzVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _BD_RxRearFvVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _BD_RxKidsFvVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _BD_RxWideRearFvVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _BD_RxFrontFvVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _WaterHeaterCount,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_WaterHeaterOnTime,	U,	U,	06H,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_WaterHeaterOut,	U,	U,	06H,	02H,	00H,	00H
+$DGS	GLV_SYM, _T_DryStopDelay,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _B_OperModeBefore,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _Move_Cnt,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _F_Dry_Operflag,	U,	U,	09H,	02H,	01H,	00H
+$DGS	AUX_STR, 02FH,		00H,	01H,	00H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _DryFan_Oper,	U,	U,	01H,	02H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	00H,	01H,	00H
+$DGS	GLV_SYM, _C_NZMove,	U,	U,	0EH,	02H,	00H,	00H
+$DGS	GLV_SYM, _C_NZPosition,	U,	U,	0EH,	02H,	00H,	00H
+$DGS	GLV_SYM, _T_NozzleResetWait,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _C_FlowValveResetCount,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _FV_Reset,	U,	U,	0CH,	02H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	00H,	01H,	00H
+$DGS	GLV_SYM, _C_DAPosition,	U,	U,	0EH,	02H,	00H,	00H
+$DGS	GLV_SYM, _C_DAMove,	U,	U,	0EH,	02H,	00H,	00H
+$DGS	GLV_SYM, _Stop_Buzcnt,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _WtOutputoper,	U,	U,	01H,	02H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	00H,	01H,	00H
+$DGS	GLV_SYM, _DI_SeatLevel,	U,	U,	09H,	02H,	01H,	00H
+$DGS	AUX_STR, 02FH,		00H,	01H,	00H,	00H,	00H,	00H,	00H
+$DGS	GLV_SYM, _Auto_NozzleControl,	U,	U,	01H,	02H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	00H,	01H,	00H
+$DGS	GLV_SYM, _Auto_FlowValveControl,	U,	U,	01H,	02H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	00H,	01H,	00H
+$DGS	GLV_SYM, _F_CompulsionStop,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_RxDryTempVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _D_RxDryFanVal,	U,	U,	0CH,	02H,	00H,	00H
+$DGS	GLV_SYM, _NZMoveFun,	U,	U,	01H,	02H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	00H,	01H,	00H
+$DGS	GLV_SYM, _MassageFun,	U,	U,	01H,	02H,	01H,	02H
+$DGS	AUX_FUN, 00H,		U,	U,	00H,	01H,	00H
+$DGS	GLV_SYM, _F_FV_Directionflag,	U,	U,	09H,	02H,	01H,	00H
+$DGS	AUX_STR, 02FH,		00H,	01H,	00H,	00H,	00H,	00H,	00H
+
+	EXTRN	_M_Program
+	EXTRN	_PIDControl_OFF
+	EXTRN	_WtValuebuf
+	EXTRN	_F_HeaterOper
+	EXTRN	_D_WtSetTemp
+	EXTRN	_D_WtSetTempBack
+	EXTRN	_F_WHFlag
+	EXTRN	_D_RxKidsFvVal
+	EXTRN	_D_RxKidsFvVal_Backup
+	EXTRN	_D_RxKidsNzVal
+	EXTRN	_Nozzle_Set
+	EXTRN	_DryArm_Set
+	EXTRN	_D_T_TempSensor
+	EXTRN	_D_RxWtTemSetVal
+	EXTRN	_D_RxRearFvVal
+	EXTRN	_FlowValve_Set
+	EXTRN	_D_RxFrontFvVal
+	EXTRN	_D_OperTime
+	EXTRN	_DC_FmPulse
+	EXTRN	@@divuw
+	EXTRN	_@RTARG0
+	EXTRN	_@RTARG2
+	EXTRN	@@lstof
+	EXTRN	_D_WtFlow
+	EXTRN	_@RTARG4
+	EXTRN	@@fmul
+	EXTRN	_AC_VoltRate
+	EXTRN	_@RTARG6
+	EXTRN	_@RTARG3
+	EXTRN	@@ftolu
+	EXTRN	@@ftols
+	EXTRN	_T_WPHTimer
+	EXTRN	_WHPOut
+	EXTRN	_T_NoHeatLimet
+	EXTRN	_T_WtDeltaT_Self
+	EXTRN	_Error
+	EXTRN	_Kp_Term
+	EXTRN	_D_RxWideRearFvVal
+	EXTRN	@@fcmp
+	EXTRN	_I_Error
+	EXTRN	@@fadd
+	EXTRN	_Ki_Term
+	EXTRN	_PIDHeaterOut
+	EXTRN	_ToneStep
+	EXTRN	_D_RxRearNzVal
+	EXTRN	_D_RxWideRearNzVal
+	EXTRN	_D_RxFrontNzVal
+	EXTRN	_BD_RxRearFvVal
+	EXTRN	_BD_RxKidsFvVal
+	EXTRN	_BD_RxWideRearFvVal
+	EXTRN	_BD_RxFrontFvVal
+	EXTRN	_WaterHeaterCount
+	EXTRN	_D_WaterHeaterOnTime
+	EXTRN	_D_WaterHeaterOut
+	EXTRN	_T_DryStopDelay
+	EXTRN	_B_OperModeBefore
+	EXTRN	_Move_Cnt
+	EXTRN	_F_Dry_Operflag
+	EXTRN	_DryFan_Oper
+	EXTRN	_C_NZMove
+	EXTRN	_C_NZPosition
+	EXTRN	_T_NozzleResetWait
+	EXTRN	_C_FlowValveResetCount
+	EXTRN	_FV_Reset
+	EXTRN	_C_DAPosition
+	EXTRN	_C_DAMove
+	EXTRN	_Stop_Buzcnt
+	EXTRN	_WtOutputoper
+	EXTRN	_DI_SeatLevel
+	EXTRN	_Auto_NozzleControl
+	EXTRN	_Auto_FlowValveControl
+	EXTRN	_F_CompulsionStop
+	EXTRN	_D_RxDryTempVal
+	EXTRN	_D_RxDryFanVal
+	EXTRN	_NZMoveFun
+	EXTRN	_MassageFun
+	EXTRN	_F_FV_Directionflag
+	PUBLIC	_M_OPStep
+	PUBLIC	_M_SelClrStep_10
+	PUBLIC	_M_SelClrStep_20
+	PUBLIC	_M_SelClrStep_30
+	PUBLIC	_M_SelClrStep_40
+	PUBLIC	_M_SelClrStep_50
+	PUBLIC	_M_SelClrStep_60
+	PUBLIC	_M_SelClrStep_70
+	PUBLIC	_M_SelClrStep_80
+	PUBLIC	_M_SelClrStep_90
+	PUBLIC	_M_BeforeSelfcln
+	PUBLIC	_M_AfterSelfcln
+	PUBLIC	_M_EcoMode
+	PUBLIC	_M_AutoOperMode
+	PUBLIC	_M_AFOnOFFMode
+	PUBLIC	_OperFlag
+	PUBLIC	_OperFlag1
+	PUBLIC	_F_KeyData_1
+	PUBLIC	_F_KeyData_2
+	PUBLIC	_B_KeyBackUp_1
+	PUBLIC	_B_KeyBackUp_2
+	PUBLIC	_F_NozzleCheck
+	PUBLIC	_F_CleanningKeyflag
+	PUBLIC	_F_StatusFlag
+	PUBLIC	_T_OperTime
+	PUBLIC	_F_Stop
+	PUBLIC	_F_Remote_OperStop
+	PUBLIC	_T_SolOffWait
+	PUBLIC	_T_AfterSelfClean
+	PUBLIC	_T_WtHighCutThrow
+	PUBLIC	_T_BuzzerOnOff
+	PUBLIC	_F_FVResetBusy
+	PUBLIC	_D_SelClrfRevision
+	PUBLIC	_F_NozzleReset
+	PUBLIC	_F_SelfCleaning_END
+	PUBLIC	_T_WtOverTempChk
+	PUBLIC	_B_WtTracOntime
+	PUBLIC	_B_WtTempRevision
+	PUBLIC	_T_FvMoveTimer
+	PUBLIC	_f_SelfTime
+	PUBLIC	_f_DryTurboOper
+	PUBLIC	_T_Kids_Timer
+	PUBLIC	_OperationInit
+	PUBLIC	_Operation_Control
+	PUBLIC	_KeyScanService
+	PUBLIC	_SelfCleanning_Before
+	PUBLIC	_AfterSelfCln
+	PUBLIC	_SC_MainOperStep00
+	PUBLIC	_SC_MainOperStep10
+	PUBLIC	_SC_MainOperStep20
+	PUBLIC	_SC_MainOperStep30
+	PUBLIC	_SC_MainOperStep40
+	PUBLIC	_SC_MainOperStep50
+	PUBLIC	_SC_MainOperStep60
+	PUBLIC	_SC_MainOperStep80
+	PUBLIC	_SC_MainOperStep90
+	PUBLIC	_Massage_Move_Control
+_D_Stack	EQU	0FEF00H
+
+@@BITS	BSEG
+
+@@CNST	CSEG	MIRRORP
+_NZPhaseDB:	DB	0AH	; 10
+	DB	0CH	; 12
+	DB	05H	; 5
+	DB	03H	; 3
+_RearLocation:	DW	03E8H	; 1000
+	DW	05E6H	; 1510
+	DW	0636H	; 1590
+	DW	0686H	; 1670
+	DW	06D6H	; 1750
+	DW	0726H	; 1830
+	DW	0834H	; 2100
+_FrontLocation:	DW	03E8H	; 1000
+	DW	05E6H	; 1510
+	DW	0636H	; 1590
+	DW	0686H	; 1670
+	DW	06D6H	; 1750
+	DW	0726H	; 1830
+	DW	0834H	; 2100
+_WidRearLocation:	DW	03E8H	; 1000
+	DW	05E6H	; 1510
+	DW	0636H	; 1590
+	DW	0686H	; 1670
+	DW	06D6H	; 1750
+	DW	0726H	; 1830
+	DW	0834H	; 2100
+_RearMLocation:	DW	05DCH	; 1500
+	DW	065EH	; 1630
+	DW	05F0H	; 1520
+	DW	067CH	; 1660
+	DW	0640H	; 1600
+	DW	06CCH	; 1740
+	DW	0690H	; 1680
+	DW	071CH	; 1820
+	DW	06E0H	; 1760
+	DW	076CH	; 1900
+_FrontMLocation:	DW	05A0H	; 1440
+	DW	062CH	; 1580
+	DW	05F0H	; 1520
+	DW	067CH	; 1660
+	DW	0640H	; 1600
+	DW	06CCH	; 1740
+	DW	0690H	; 1680
+	DW	071CH	; 1820
+	DW	06E0H	; 1760
+	DW	076CH	; 1900
+_WidRearMLocation:	DW	05A0H	; 1440
+	DW	062CH	; 1580
+	DW	05F0H	; 1520
+	DW	067CH	; 1660
+	DW	0640H	; 1600
+	DW	06CCH	; 1740
+	DW	0690H	; 1680
+	DW	071CH	; 1820
+	DW	06E0H	; 1760
+	DW	076CH	; 1900
+_FVPhaseDB:	DB	090H	; 144
+	DB	0C0H	; 192
+	DB	060H	; 96
+	DB	030H	; 48
+_DT_FVRLocation:	DW	0654H	; 1620
+	DW	074EH	; 1870
+	DW	0780H	; 1920
+	DW	07BCH	; 1980
+	DW	07F8H	; 2040
+	DW	0848H	; 2120
+	DW	088EH	; 2190
+_DT_FVFLocation:	DW	0654H	; 1620
+	DW	0564H	; 1380
+	DW	0550H	; 1360
+	DW	0532H	; 1330
+	DW	04F6H	; 1270
+	DW	04CEH	; 1230
+_DT_FVWLocation:	DW	0654H	; 1620
+	DW	09BAH	; 2490
+	DW	09ECH	; 2540
+	DW	0A50H	; 2640
+	DW	0A82H	; 2690
+	DW	0B04H	; 2820
+_DT_AdcChannel:	DB	00H	; 0
+	DB	01H	; 1
+	DB	02H	; 2
+	DB	(1)
+_DT_WtParametor:	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	00H	; 0
+	DW	0C8H	; 200
+	DW	0CDH	; 205
+	DW	0DCH	; 220
+	DW	0E1H	; 225
+	DW	0EBH	; 235
+	DW	0F0H	; 240
+	DW	0FAH	; 250
+	DW	0FFH	; 255
+	DW	0109H	; 265
+	DW	010EH	; 270
+	DW	0118H	; 280
+	DW	011DH	; 285
+	DW	0122H	; 290
+	DW	0127H	; 295
+	DW	0131H	; 305
+	DW	0136H	; 310
+	DW	0140H	; 320
+	DW	0145H	; 325
+	DW	014AH	; 330
+	DW	0154H	; 340
+	DW	0159H	; 345
+	DW	015EH	; 350
+	DW	0163H	; 355
+	DW	0168H	; 360
+	DW	016DH	; 365
+	DW	0172H	; 370
+	DW	017CH	; 380
+	DW	0186H	; 390
+	DW	018BH	; 395
+	DW	0190H	; 400
+	DW	0195H	; 405
+	DW	019AH	; 410
+	DW	01A4H	; 420
+	DW	01A9H	; 425
+	DW	01AEH	; 430
+	DW	01B8H	; 440
+	DW	01BDH	; 445
+	DW	01C7H	; 455
+	DW	01CCH	; 460
+	DW	01D6H	; 470
+	DW	01DBH	; 475
+	DW	01E0H	; 480
+	DW	01E5H	; 485
+	DW	01EAH	; 490
+	DW	01EFH	; 495
+	DW	01F4H	; 500
+	DW	01F9H	; 505
+	DW	01FEH	; 510
+	DW	0208H	; 520
+	DW	020DH	; 525
+	DW	0217H	; 535
+	DW	021CH	; 540
+	DW	0226H	; 550
+	DW	0230H	; 560
+	DW	023AH	; 570
+	DW	023FH	; 575
+	DW	0249H	; 585
+	DW	024EH	; 590
+	DW	024EH	; 590
+	DW	0253H	; 595
+	DW	0258H	; 600
+	DW	025DH	; 605
+	DW	0262H	; 610
+	DW	0267H	; 615
+	DW	026CH	; 620
+	DW	0271H	; 625
+	DW	0276H	; 630
+	DW	027BH	; 635
+	DW	0285H	; 645
+	DW	0285H	; 645
+	DW	028AH	; 650
+	DW	028AH	; 650
+	DW	028AH	; 650
+	DW	0294H	; 660
+	DW	0294H	; 660
+	DW	0294H	; 660
+	DW	0294H	; 660
+	DW	0294H	; 660
+	DW	0294H	; 660
+	DW	0294H	; 660
+	DW	029EH	; 670
+	DW	029EH	; 670
+	DW	029EH	; 670
+	DW	029EH	; 670
+	DW	029EH	; 670
+	DW	029EH	; 670
+	DW	02A8H	; 680
+	DW	02A8H	; 680
+	DW	02A8H	; 680
+	DW	02A8H	; 680
+_DT_WtSetTemp:	DW	00H	; 0
+	DW	014AH	; 330
+	DW	0168H	; 360
+	DW	018BH	; 395
+	DW	032H	; 50
+_DT_SsSetTemp:	DW	00H	; 0
+	DW	0163H	; 355
+	DW	0181H	; 385
+	DW	01A7H	; 423
+	DW	0127H	; 295
+_DT_DYFan:	DB	032H	; 50
+	DB	064H	; 100
+_DT_DYHeat_Turbo:	DB	00H	; 0
+	DB	04H	; 4
+	DB	06H	; 6
+	DB	07H	; 7
+	DB	09H	; 9
+	DB	0BH	; 11
+_DT_DYHeat_Soft:	DB	00H	; 0
+	DB	03H	; 3
+	DB	05H	; 5
+	DB	06H	; 6
+	DB	07H	; 7
+	DB	08H	; 8
+_DRYPhaseDB:	DB	0CH	; 12
+	DB	06H	; 6
+	DB	03H	; 3
+	DB	09H	; 9
+_DryLocation:	DW	03E8H	; 1000
+	DW	04B0H	; 1200
+	DW	0578H	; 1400
+	DW	0640H	; 1600
+	DW	079EH	; 1950
+_DT_EepBlockInit:	DB	00H	; 0
+	DB	00H	; 0
+	DB	080H	; 128
+	DB	022H	; 34
+	DB	022H	; 34
+	DB	022H	; 34
+	DB	080H	; 128
+	DB	035H	; 53
+	DB	040H	; 64
+	DB	080H	; 128
+	DB	00H	; 0
+	DB	020H	; 32
+	DB	010H	; 16
+	DB	08H	; 8
+	DB	04H	; 4
+	DB	02H	; 2
+	DB	02H	; 2
+	DB	(1)
+?L0012:	DG	_SC_MainOperStep00
+	DG	_SC_MainOperStep10
+	DG	_SC_MainOperStep20
+	DG	_SC_MainOperStep30
+	DG	_SC_MainOperStep40
+	DG	_SC_MainOperStep50
+	DG	_SC_MainOperStep60
+	DG	_SC_MainOperStep80
+	DG	_SC_MainOperStep90
+
+@@R_INIT	CSEG	UNIT64KP
+
+@@INIT	DSEG	BASEP
+
+@@DATA	DSEG	BASEP
+_M_OPStep:	DS	(1)
+_M_SelClrStep_10:	DS	(1)
+_M_SelClrStep_20:	DS	(1)
+_M_SelClrStep_30:	DS	(1)
+_M_SelClrStep_40:	DS	(1)
+_M_SelClrStep_50:	DS	(1)
+_M_SelClrStep_60:	DS	(1)
+_M_SelClrStep_70:	DS	(1)
+_M_SelClrStep_80:	DS	(1)
+_M_SelClrStep_90:	DS	(1)
+_M_BeforeSelfcln:	DS	(1)
+_M_AfterSelfcln:	DS	(1)
+_M_EcoMode:	DS	(1)
+_M_AutoOperMode:	DS	(1)
+_M_AFOnOFFMode:	DS	(1)
+_OperFlag:	DS	(1)
+_OperFlag1:	DS	(1)
+	DS	(1)
+_F_KeyData_1:	DS	(2)
+_F_KeyData_2:	DS	(2)
+_B_KeyBackUp_1:	DS	(2)
+_B_KeyBackUp_2:	DS	(2)
+_F_NozzleCheck:	DS	(1)
+_F_CleanningKeyflag:	DS	(1)
+_F_StatusFlag:	DS	(1)
+	DS	(1)
+_T_OperTime:	DS	(2)
+_F_Stop:	DS	(1)
+_F_Remote_OperStop:	DS	(1)
+_T_SolOffWait:	DS	(1)
+_T_AfterSelfClean:	DS	(1)
+_T_WtHighCutThrow:	DS	(1)
+_T_BuzzerOnOff:	DS	(1)
+_F_FVResetBusy:	DS	(1)
+_D_SelClrfRevision:	DS	(1)
+_F_NozzleReset:	DS	(1)
+_F_SelfCleaning_END:	DS	(1)
+_T_WtOverTempChk:	DS	(2)
+_B_WtTracOntime:	DS	(1)
+_B_WtTempRevision:	DS	(1)
+_T_FvMoveTimer:	DS	(1)
+_f_SelfTime:	DS	(1)
+_f_DryTurboOper:	DS	(1)
+	DS	(1)
+_T_Kids_Timer:	DS	(2)
+
+@@R_INIS	CSEG	UNIT64KP
+
+@@INIS	DSEG	SADDRP
+
+@@DATS	DSEG	SADDRP
+
+@@CNSTL	CSEG	PAGE64KP
+
+@@RLINIT	CSEG	UNIT64KP
+
+@@INITL	DSEG	UNIT64KP
+
+@@DATAL	DSEG	UNIT64KP
+
+@@CALT	CSEG	CALLT0
+
+; line    22
+; line    23
+; line    24
+; line    25
+; line    26
+; line    27
+; line    28
+; line    39
+; line    52
+; line    59
+; line    67
+; line   101
+; line   113
+; line   122
+; line   130
+; line   135
+; line   142
+; line   143
+; line    17
+; line    27
+; line    28
+; line    29
+; line    30
+; line    31
+; line    32
+; line    37
+; line    38
+; line    39
+; line    38
+; line    39
+; line    44
+; line    45
+; line    46
+; line    47
+; line    48
+; line    49
+; line    35
+; line    36
+; line    37
+; line    38
+; line    39
+; line    40
+; line    44
+; line    51
+; line    52
+; line    53
+; line    58
+; line    59
+; line    60
+; line    64
+; line    65
+; line    66
+; line    67
+; line    68
+; line    69
+; line    70
+; line    71
+; line    72
+; line    73
+; line    74
+; line    75
+; line    76
+; line   102
+; line   103
+; line   104
+; line   105
+; line   106
+; line   107
+; line   108
+; line   112
+; line   114
+; line   115
+; line   116
+; line   118
+; line   119
+; line   120
+; line   121
+; line   122
+; line   123
+; line   124
+; line   125
+; line   126
+; line   127
+; line   128
+; line   129
+; line   130
+; line   131
+; line   132
+; line   133
+; line   134
+; line   136
+; line    32
+; line    33
+; line    38
+; line    39
+; line    40
+; line    41
+; line    44
+; line    29
+; line    30
+; line    31
+; line    32
+; line    37
+; line    38
+; line    32
+; line    33
+; line    38
+; line    39
+; line    32
+; line    33
+; line    34
+; line    35
+; line    36
+; line    37
+; line    43
+; line    44
+; line    45
+; line    46
+; line    47
+; line    48
+; line    51
+; line    56
+; line    59
+; line    84
+; line    85
+; line    86
+; line    87
+; line    88
+; line    89
+; line    90
+; line    91
+; line    92
+; line    93
+; line    98
+; line    99
+; line   100
+; line   101
+; line   102
+; line   103
+; line   104
+; line   105
+; line   106
+; line   107
+; line   108
+; line   109
+; line   110
+; line   111
+; line   112
+; line   114
+; line   115
+; line   116
+; line   117
+; line   118
+; line   119
+; line   121
+; line   127
+; line   137
+; line   138
+; line    34
+; line    35
+; line    40
+; line    41
+; line    42
+; line    43
+; line    44
+; line    51
+; line    57
+; line    58
+; line    59
+; line    60
+; line    61
+; line    62
+; line    63
+; line    96
+; line   118
+; line   119
+; line   120
+; line   121
+; line   122
+; line   123
+; line   124
+; line   125
+; line   126
+; line   127
+; line   129
+; line   130
+; line   131
+; line   132
+; line   133
+; line   136
+; line   143
+; line   148
+; line   165
+; line   176
+; line   193
+; line   210
+; line   222
+; line   227
+; line   245
+; line   246
+; line   247
+; line   248
+; line   249
+; line   250
+; line   251
+; line   252
+; line   253
+; line   254
+; line   255
+; line   256
+; line   257
+; line   258
+; line   259
+; line   260
+; line   261
+; line   262
+; line    75
+; line    76
+; line    77
+; line    78
+; line    79
+; line    80
+; line    81
+; line    82
+; line    83
+; line    84
+; line    88
+; line    89
+; line    90
+; line    91
+; line    92
+; line    93
+; line    94
+; line    95
+; line    96
+; line    97
+; line   100
+; line   101
+; line   102
+; line   103
+; line   104
+; line   105
+; line   106
+; line   114
+; line   116
+; line   117
+; line   118
+; line   119
+; line   120
+; line   121
+; line   123
+; line   128
+; line   129
+; line   130
+; line   131
+; line   132
+; line   133
+; line   134
+; line   135
+; line   136
+; line   137
+; line   138
+; line   141
+; line   143
+; line   144
+; line   145
+; line   147
+; line   148
+; line   150
+; line   151
+; line   152
+; line   153
+; line   155
+; line   156
+; line   157
+; line   158
+; line    43
+; line    44
+; line    45
+; line    46
+; line    47
+; line    55
+; line    57
+; line    58
+; line    59
+; line    60
+; line    61
+; line    62
+; line    63
+; line    64
+; line    65
+; line    68
+; line    69
+; line    71
+; line    73
+; line    76
+; line    78
+; line    81
+; line    82
+; line    83
+; line    84
+; line    86
+; line    37
+; line    44
+; line    46
+; line    51
+; line    54
+; line    63
+; line    64
+; line    65
+; line    66
+; line    67
+; line    68
+; line    73
+; line    74
+; line    75
+; line    76
+; line    79
+; line    80
+; line    81
+; line    82
+; line    84
+; line    85
+; line    87
+; line    88
+; line    89
+; line    90
+; line    92
+; line    94
+; line    45
+; line    46
+; line    47
+; line    48
+; line    49
+; line    50
+; line    51
+; line    52
+; line    53
+; line    56
+; line    57
+; line    58
+; line    59
+; line    60
+; line    61
+; line    62
+; line    63
+; line    64
+; line    65
+; line    66
+; line    75
+; line    79
+; line    80
+; line    81
+; line    82
+; line    83
+; line    84
+; line    85
+; line    86
+; line    87
+; line    88
+; line    89
+; line    90
+; line    91
+; line    92
+; line    93
+; line    94
+; line    95
+; line    96
+; line    97
+; line    99
+; line   100
+; line   101
+; line   102
+; line   103
+; line   104
+; line   144
+; line    34
+; line    35
+; line    36
+; line    37
+; line    38
+; line    39
+; line    40
+; line    41
+; line    42
+; line    43
+; line    44
+; line    45
+; line    47
+; line    48
+; line    49
+; line    50
+; line    51
+; line    52
+; line    53
+; line    54
+; line    21
+; line    22
+; line    23
+; line    39
+; line    46
+; line    63
+; line    71
+; line    76
+; line    77
+; line    78
+; line   100
+; line   121
+; line   132
+; line   147
+; line   177
+; line   178
+; line   189
+; line   198
+; line   208
+; line   219
+; line   229
+; line   240
+; line   252
+; line   263
+; line   283
+; line   295
+; line   309
+; line   328
+; line   339
+; line   352
+; line   366
+; line   380
+; line   391
+; line   443
+; line   444
+; line   445
+; line   446
+; line   447
+; line   448
+; line   449
+; line   450
+; line   451
+; line   452
+; line   453
+; line   454
+; line   455
+; line   456
+; line   457
+; line   458
+; line   473
+; line   476
+; line   477
+; line   478
+; line   479
+; line   480
+; line   482
+; line   483
+; line   484
+; line   485
+; line   486
+; line   487
+; line   488
+; line   489
+; line   490
+; line   496
+; line   498
+; line   499
+; line   500
+; line   501
+; line   504
+; line   505
+; line   506
+; line   507
+; line   508
+; line   509
+; line   510
+; line    27
+
+subCODEL	CSEG
+_OperationInit:
+$DGL	1,164
+??bf_OperationInit:
+; line    29
+$DGL	0,3
+	mov	a,!_M_Program					;[INF] 3, 1
+	cmp0	a						;[INF] 1, 1
+	bz	$?L0004						;[INF] 2, 4
+	sub	a,#011H	; 17 					;[INF] 2, 1
+	bz	$?L0003						;[INF] 2, 4
+	sub	a,#011H	; 17 					;[INF] 2, 1
+	ret							;[INF] 1, 6
+??bb00_OperationInit:
+; line    30
+?L0004:
+; line    31
+$DGL	0,5
+	clrb	!_M_OPStep					;[INF] 3, 1
+; line    32
+; line    33
+; line    34
+; line    35
+; line    36
+; line    37
+; line    38
+??eb00_OperationInit:
+; line    39
+?L0003:
+; line    40
+$DGL	0,14
+??ef_OperationInit:
+	ret							;[INF] 1, 6
+??ee_OperationInit:
+; line    49
+_Operation_Control:
+$DGL	1,174
+??bf_Operation_Control:
+; line    56
+; line    57
+; line    58
+; line    59
+; line    60
+; line    61
+; line    62
+; line    64
+; line    65
+; line    68
+$DGL	0,20
+	mov	a,!_M_OPStep					;[INF] 3, 1
+	clrb	x						;[INF] 1, 1
+	shrw	ax,6						;[INF] 2, 1
+	addw	ax,#mirlw (?L0012)	; DT_MainOper 		;[INF] 3, 1
+	movw	de,ax						;[INF] 1, 1
+	mov	a,[de+2]					;[INF] 2, 1
+	mov	CS,a						;[INF] 2, 1
+	movw	ax,[de]						;[INF] 1, 1
+	br	ax						;[INF] 2, 3
+??ef_Operation_Control:
+??ee_Operation_Control:
+; line    78
+_KeyScanService:
+$DGL	1,188
+	push	hl						;[INF] 1, 1
+??bf_KeyScanService:
+; line    79
+$DGL	0,2
+	mov	l,#00H	; 0 					;[INF] 2, 1
+; line    81
+$DGL	0,4
+	mov	a,!_F_KeyData_1					;[INF] 3, 1
+	bf	a.0,$?L0015					;[INF] 3, 5
+??bb00_KeyScanService:
+; line    82
+$DGL	0,5
+	movw	ax,!_F_KeyData_1				;[INF] 3, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+??eb00_KeyScanService:
+; line    83
+$DGL	0,6
+	br	$?L0031						;[INF] 2, 3
+?L0015:
+	mov	a,!_F_KeyData_1					;[INF] 3, 1
+	bf	a.2,$?L0017					;[INF] 3, 5
+??bb01_KeyScanService:
+; line    84
+$DGL	0,7
+	movw	ax,!_F_KeyData_1				;[INF] 3, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+??eb01_KeyScanService:
+; line    85
+$DGL	0,8
+	br	$?L0031						;[INF] 2, 3
+?L0017:
+	mov	a,!_F_KeyData_1					;[INF] 3, 1
+	bf	a.5,$?L0019					;[INF] 3, 5
+??bb02_KeyScanService:
+; line    86
+$DGL	0,9
+	movw	ax,!_F_KeyData_1				;[INF] 3, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+??eb02_KeyScanService:
+; line    87
+$DGL	0,10
+	br	$?L0031						;[INF] 2, 3
+?L0019:
+	mov	a,!_F_KeyData_1					;[INF] 3, 1
+	bf	a.4,$?L0021					;[INF] 3, 5
+??bb03_KeyScanService:
+; line    88
+$DGL	0,11
+	movw	ax,!_F_KeyData_1				;[INF] 3, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+??eb03_KeyScanService:
+; line    89
+$DGL	0,12
+	br	$?L0031						;[INF] 2, 3
+?L0021:
+	mov	a,!_F_KeyData_1					;[INF] 3, 1
+	bf	a.6,$?L0023					;[INF] 3, 5
+??bb04_KeyScanService:
+; line    90
+$DGL	0,13
+	movw	ax,!_F_KeyData_1				;[INF] 3, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+??eb04_KeyScanService:
+; line    91
+$DGL	0,14
+	br	$?L0031						;[INF] 2, 3
+?L0023:
+	mov	a,!_F_KeyData_1+1				;[INF] 3, 1
+	bf	a.7,$?L0025					;[INF] 3, 5
+??bb05_KeyScanService:
+; line    92
+$DGL	0,15
+	movw	ax,!_F_KeyData_1				;[INF] 3, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+??eb05_KeyScanService:
+; line    93
+$DGL	0,16
+	br	$?L0031						;[INF] 2, 3
+?L0025:
+	mov	a,!_F_KeyData_1					;[INF] 3, 1
+	bf	a.7,$?L0027					;[INF] 3, 5
+??bb06_KeyScanService:
+; line    94
+$DGL	0,17
+	movw	ax,!_F_KeyData_1				;[INF] 3, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+??eb06_KeyScanService:
+; line    95
+$DGL	0,18
+	br	$?L0031						;[INF] 2, 3
+?L0027:
+	mov	a,!_F_KeyData_2					;[INF] 3, 1
+	bf	a.2,$?L0029					;[INF] 3, 5
+??bb07_KeyScanService:
+; line    96
+$DGL	0,19
+	movw	ax,!_F_KeyData_2				;[INF] 3, 1
+	movw	!_B_KeyBackUp_2,ax				;[INF] 3, 1
+??eb07_KeyScanService:
+; line    97
+$DGL	0,20
+	br	$?L0031						;[INF] 2, 3
+?L0029:
+	mov	a,!_F_KeyData_2					;[INF] 3, 1
+	bf	a.3,$?L0031					;[INF] 3, 5
+??bb08_KeyScanService:
+; line    98
+$DGL	0,21
+	movw	ax,!_F_KeyData_2				;[INF] 3, 1
+	movw	!_B_KeyBackUp_2,ax				;[INF] 3, 1
+??eb08_KeyScanService:
+; line    99
+?L0031:
+??bb09_KeyScanService:
+??eb09_KeyScanService:
+; line   105
+$DGL	0,28
+	clrw	ax						;[INF] 1, 1
+	movw	!_F_KeyData_1,ax				;[INF] 3, 1
+; line   106
+$DGL	0,29
+	movw	!_F_KeyData_2,ax				;[INF] 3, 1
+; line   108
+$DGL	0,31
+	movw	ax,hl						;[INF] 1, 1
+	clrb	a						;[INF] 1, 1
+	movw	bc,ax						;[INF] 1, 1
+; line   109
+; line   109
+$DGL	0,32
+??ef_KeyScanService:
+	pop	hl						;[INF] 1, 1
+	ret							;[INF] 1, 6
+??ee_KeyScanService:
+; line   118
+_SelfCleanning_Before:
+$DGL	1,235
+	push	hl						;[INF] 1, 1
+	subw	sp,#08H						;[INF] 2, 1
+	movw	hl,sp						;[INF] 3, 1
+??bf_SelfCleanning_Before:
+; line   119
+$DGL	0,2
+	mov	[hl+7],#00H	; ret,0 			;[INF] 3, 1
+; line   120
+$DGL	0,3
+	clrw	ax						;[INF] 1, 1
+	movw	[hl+4],ax	; l_wtsettemp 			;[INF] 2, 1
+; line   121
+$DGL	0,4
+	movw	[hl+2],ax	; buff 				;[INF] 2, 1
+; line   122
+$DGL	0,5
+	movw	[hl],ax	; WtValue 				;[INF] 1, 1
+; line   125
+$DGL	0,8
+	mov	a,!_M_BeforeSelfcln				;[INF] 3, 1
+	cmp0	a						;[INF] 1, 1
+	bz	$?L0036						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0037						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0038					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0039					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0041					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0042					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0044					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0046					;[INF] 3, 3
+	sub	a,#0AH	; 10 					;[INF] 2, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0043					;[INF] 3, 3
+	sub	a,#055H	; 85 					;[INF] 2, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0045					;[INF] 3, 3
+	sub	a,#011H	; 17 					;[INF] 2, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0040					;[INF] 3, 3
+	br	$!?L0047					;[INF] 3, 3
+??bb00_SelfCleanning_Before:
+; line   126
+?L0036:
+; line   127
+$DGL	0,10
+	call	!!_PIDControl_OFF				;[INF] 4, 3
+; line   128
+$DGL	0,11
+	clrw	ax						;[INF] 1, 1
+	movw	!_WtValuebuf,ax					;[INF] 3, 1
+; line   129
+$DGL	0,12
+	clrb	!_M_AutoOperMode				;[INF] 3, 1
+; line   130
+$DGL	0,13
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line   131
+$DGL	0,14
+	clr1	P0.6						;[INF] 3, 2
+; line   132
+$DGL	0,15
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line   133
+$DGL	0,16
+	clr1	!_F_HeaterOper.2				;[INF] 4, 2
+; line   134
+$DGL	0,17
+	movw	ax,!_D_WtSetTemp				;[INF] 3, 1
+	movw	!_D_WtSetTempBack,ax				;[INF] 3, 1
+; line   135
+$DGL	0,18
+	clr1	!_F_WHFlag.0					;[INF] 4, 2
+; line   136
+$DGL	0,19
+	clrb	!_f_SelfTime					;[INF] 3, 1
+; line   137
+$DGL	0,20
+	clrb	!_M_AfterSelfcln				;[INF] 3, 1
+; line   138
+$DGL	0,21
+	oneb	!_M_BeforeSelfcln				;[INF] 3, 1
+; line   139
+$DGL	0,22
+	clrb	!_D_RxKidsFvVal					;[INF] 3, 1
+	clrb	!_D_RxKidsFvVal_Backup				;[INF] 3, 1
+; line   140
+$DGL	0,23
+	mov	!_D_RxKidsNzVal,#04H	; 4 			;[INF] 4, 1
+; line   141
+$DGL	0,24
+	br	$!?L0035					;[INF] 3, 3
+; line   144
+?L0037:
+; line   145
+$DGL	0,28
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bt	a.0,$?L0052					;[INF] 3, 5
+??bb01_SelfCleanning_Before:
+; line   146
+$DGL	0,29
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0320H	; 800 				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb02_SelfCleanning_Before:
+; line   147
+$DGL	0,30
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb02_SelfCleanning_Before:
+; line   148
+?L0052:
+??eb01_SelfCleanning_Before:
+; line   149
+; line   150
+$DGL	0,33
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bf	a.0,$?L0056					;[INF] 3, 5
+??bb03_SelfCleanning_Before:
+; line   151
+$DGL	0,34
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#04D8H	; 1240 				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb04_SelfCleanning_Before:
+; line   152
+$DGL	0,35
+	set1	!_F_NozzleCheck.1				;[INF] 4, 2
+??eb04_SelfCleanning_Before:
+; line   153
+?L0056:
+??eb03_SelfCleanning_Before:
+; line   154
+; line   156
+$DGL	0,39
+	movw	ax,#04B0H	; 1200 				;[INF] 3, 1
+	call	!!_DryArm_Set					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb05_SelfCleanning_Before:
+; line   157
+$DGL	0,40
+	set1	!_F_NozzleCheck.2				;[INF] 4, 2
+??eb05_SelfCleanning_Before:
+; line   158
+?L0058:
+; line   160
+$DGL	0,43
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bf	a.0,$?L0060					;[INF] 3, 5
+	bf	a.1,$?L0060					;[INF] 3, 5
+	bf	a.2,$?L0060					;[INF] 3, 5
+??bb06_SelfCleanning_Before:
+; line   161
+$DGL	0,44
+	clrb	!_F_NozzleCheck					;[INF] 3, 1
+; line   162
+$DGL	0,45
+	mov	!_M_BeforeSelfcln,#02H	; 2 			;[INF] 4, 1
+; line   163
+$DGL	0,46
+	clrb	!_D_SelClrfRevision				;[INF] 3, 1
+??eb06_SelfCleanning_Before:
+; line   164
+?L0060:
+; line   165
+$DGL	0,48
+	br	$!?L0035					;[INF] 3, 3
+; line   167
+?L0038:
+; line   168
+$DGL	0,51
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	clrw	bc						;[INF] 1, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	sknc							;[INF] 2, 1
+	br	$!?L0062					;[INF] 3, 3
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#096H	; 150 				;[INF] 3, 1
+	skc							;[INF] 2, 1
+	br	$!?L0062					;[INF] 3, 3
+??bb07_SelfCleanning_Before:
+; line   169
+$DGL	0,52
+	cmp	!_D_RxWtTemSetVal,#01H	; 1 			;[INF] 4, 1
+	skz							;[INF] 2, 1
+	br	$!?L0064					;[INF] 3, 3
+??bb08_SelfCleanning_Before:
+; line   170
+$DGL	0,53
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$?L0068					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1+1				;[INF] 3, 1
+	bt	a.7,$?L0068					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.6,$?L0066					;[INF] 3, 5
+?L0068:
+??bb09_SelfCleanning_Before:
+; line   171
+$DGL	0,54
+	cmp0	!_D_RxRearFvVal					;[INF] 3, 1
+	bnz	$?L0069						;[INF] 2, 4
+??bb0A_SelfCleanning_Before:
+; line   172
+$DGL	0,55
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0848H	; 2120 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0073						;[INF] 2, 4
+??bb0B_SelfCleanning_Before:
+; line   173
+$DGL	0,56
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb0B_SelfCleanning_Before:
+; line   174
+??eb0A_SelfCleanning_Before:
+; line   175
+$DGL	0,58
+	br	$?L0073						;[INF] 2, 3
+?L0069:
+??bb0C_SelfCleanning_Before:
+; line   176
+$DGL	0,59
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#07BCH	; 1980 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0073						;[INF] 2, 4
+??bb0D_SelfCleanning_Before:
+; line   177
+$DGL	0,60
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+; line   178
+$DGL	0,61
+	oneb	!_f_SelfTime					;[INF] 3, 1
+??eb0D_SelfCleanning_Before:
+; line   179
+?L0073:
+??eb0C_SelfCleanning_Before:
+; line   180
+??eb09_SelfCleanning_Before:
+; line   181
+$DGL	0,64
+	br	$?L0087						;[INF] 2, 3
+?L0066:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.5,$?L0075					;[INF] 3, 5
+??bb0E_SelfCleanning_Before:
+; line   182
+$DGL	0,65
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0A82H	; 2690 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0087						;[INF] 2, 4
+??bb0F_SelfCleanning_Before:
+; line   183
+$DGL	0,66
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb0F_SelfCleanning_Before:
+; line   184
+??eb0E_SelfCleanning_Before:
+; line   185
+$DGL	0,68
+	br	$?L0087						;[INF] 2, 3
+?L0075:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.4,$?L0079					;[INF] 3, 5
+??bb10_SelfCleanning_Before:
+; line   186
+$DGL	0,69
+	cmp0	!_D_RxFrontFvVal				;[INF] 3, 1
+	bnz	$?L0081						;[INF] 2, 4
+??bb11_SelfCleanning_Before:
+; line   187
+$DGL	0,70
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0532H	; 1330 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0087						;[INF] 2, 4
+??bb12_SelfCleanning_Before:
+; line   188
+$DGL	0,71
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb12_SelfCleanning_Before:
+; line   189
+??eb11_SelfCleanning_Before:
+; line   190
+$DGL	0,73
+	br	$?L0087						;[INF] 2, 3
+?L0081:
+??bb13_SelfCleanning_Before:
+; line   191
+$DGL	0,74
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0532H	; 1330 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0087						;[INF] 2, 4
+??bb14_SelfCleanning_Before:
+; line   192
+$DGL	0,75
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+; line   193
+$DGL	0,76
+	oneb	!_f_SelfTime					;[INF] 3, 1
+??eb14_SelfCleanning_Before:
+; line   194
+??eb13_SelfCleanning_Before:
+; line   195
+??eb10_SelfCleanning_Before:
+; line   196
+$DGL	0,79
+	br	$?L0087						;[INF] 2, 3
+?L0079:
+??bb15_SelfCleanning_Before:
+; line   197
+$DGL	0,80
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0654H	; 1620 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb16_SelfCleanning_Before:
+; line   198
+$DGL	0,81
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb16_SelfCleanning_Before:
+; line   199
+?L0087:
+??eb15_SelfCleanning_Before:
+; line   200
+??eb08_SelfCleanning_Before:
+; line   202
+$DGL	0,85
+	br	$!?L0127					;[INF] 3, 3
+?L0064:
+	cmp	!_D_RxWtTemSetVal,#03H	; 3 			;[INF] 4, 1
+	skz							;[INF] 2, 1
+	br	$!?L0089					;[INF] 3, 3
+??bb17_SelfCleanning_Before:
+; line   203
+$DGL	0,86
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$?L0093					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1+1				;[INF] 3, 1
+	bt	a.7,$?L0093					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.6,$?L0091					;[INF] 3, 5
+?L0093:
+??bb18_SelfCleanning_Before:
+; line   204
+$DGL	0,87
+	cmp0	!_D_RxRearFvVal					;[INF] 3, 1
+	bnz	$?L0094						;[INF] 2, 4
+??bb19_SelfCleanning_Before:
+; line   205
+$DGL	0,88
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#07F8H	; 2040 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0098						;[INF] 2, 4
+??bb1A_SelfCleanning_Before:
+; line   206
+$DGL	0,89
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb1A_SelfCleanning_Before:
+; line   207
+??eb19_SelfCleanning_Before:
+; line   208
+$DGL	0,91
+	br	$?L0098						;[INF] 2, 3
+?L0094:
+??bb1B_SelfCleanning_Before:
+; line   209
+$DGL	0,92
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#07F8H	; 2040 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0098						;[INF] 2, 4
+??bb1C_SelfCleanning_Before:
+; line   210
+$DGL	0,93
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+; line   211
+$DGL	0,94
+	mov	!_f_SelfTime,#02H	; 2 			;[INF] 4, 1
+??eb1C_SelfCleanning_Before:
+; line   212
+?L0098:
+??eb1B_SelfCleanning_Before:
+; line   213
+??eb18_SelfCleanning_Before:
+; line   214
+$DGL	0,97
+	br	$?L0112						;[INF] 2, 3
+?L0091:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.5,$?L0100					;[INF] 3, 5
+??bb1D_SelfCleanning_Before:
+; line   215
+$DGL	0,98
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0B04H	; 2820 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0112						;[INF] 2, 4
+??bb1E_SelfCleanning_Before:
+; line   216
+$DGL	0,99
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb1E_SelfCleanning_Before:
+; line   217
+??eb1D_SelfCleanning_Before:
+; line   218
+$DGL	0,101
+	br	$?L0112						;[INF] 2, 3
+?L0100:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.4,$?L0104					;[INF] 3, 5
+??bb1F_SelfCleanning_Before:
+; line   219
+$DGL	0,102
+	cmp0	!_D_RxFrontFvVal				;[INF] 3, 1
+	bnz	$?L0106						;[INF] 2, 4
+??bb20_SelfCleanning_Before:
+; line   220
+$DGL	0,103
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#04F6H	; 1270 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0112						;[INF] 2, 4
+??bb21_SelfCleanning_Before:
+; line   221
+$DGL	0,104
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb21_SelfCleanning_Before:
+; line   222
+??eb20_SelfCleanning_Before:
+; line   223
+$DGL	0,106
+	br	$?L0112						;[INF] 2, 3
+?L0106:
+??bb22_SelfCleanning_Before:
+; line   224
+$DGL	0,107
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#050AH	; 1290 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0112						;[INF] 2, 4
+??bb23_SelfCleanning_Before:
+; line   225
+$DGL	0,108
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+; line   226
+$DGL	0,109
+	mov	!_f_SelfTime,#02H	; 2 			;[INF] 4, 1
+??eb23_SelfCleanning_Before:
+; line   227
+??eb22_SelfCleanning_Before:
+; line   228
+??eb1F_SelfCleanning_Before:
+; line   229
+$DGL	0,112
+	br	$?L0112						;[INF] 2, 3
+?L0104:
+??bb24_SelfCleanning_Before:
+; line   230
+$DGL	0,113
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0654H	; 1620 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb25_SelfCleanning_Before:
+; line   231
+$DGL	0,114
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb25_SelfCleanning_Before:
+; line   232
+?L0112:
+??eb24_SelfCleanning_Before:
+; line   233
+??eb17_SelfCleanning_Before:
+; line   235
+$DGL	0,118
+	br	$?L0127						;[INF] 2, 3
+?L0089:
+??bb26_SelfCleanning_Before:
+; line   236
+$DGL	0,119
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$?L0116					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1+1				;[INF] 3, 1
+	bt	a.7,$?L0116					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.6,$?L0114					;[INF] 3, 5
+?L0116:
+??bb27_SelfCleanning_Before:
+; line   237
+$DGL	0,120
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#079EH	; 1950 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0127						;[INF] 2, 4
+??bb28_SelfCleanning_Before:
+; line   238
+$DGL	0,121
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb28_SelfCleanning_Before:
+; line   239
+??eb27_SelfCleanning_Before:
+; line   240
+$DGL	0,123
+	br	$?L0127						;[INF] 2, 3
+?L0114:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.5,$?L0119					;[INF] 3, 5
+??bb29_SelfCleanning_Before:
+; line   241
+$DGL	0,124
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0B04H	; 2820 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0127						;[INF] 2, 4
+??bb2A_SelfCleanning_Before:
+; line   242
+$DGL	0,125
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb2A_SelfCleanning_Before:
+; line   243
+??eb29_SelfCleanning_Before:
+; line   244
+$DGL	0,127
+	br	$?L0127						;[INF] 2, 3
+?L0119:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.4,$?L0123					;[INF] 3, 5
+??bb2B_SelfCleanning_Before:
+; line   245
+$DGL	0,128
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#050AH	; 1290 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0127						;[INF] 2, 4
+??bb2C_SelfCleanning_Before:
+; line   246
+$DGL	0,129
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb2C_SelfCleanning_Before:
+; line   247
+??eb2B_SelfCleanning_Before:
+; line   248
+$DGL	0,131
+	br	$?L0127						;[INF] 2, 3
+?L0123:
+??bb2D_SelfCleanning_Before:
+; line   249
+$DGL	0,132
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0654H	; 1620 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb2E_SelfCleanning_Before:
+; line   250
+$DGL	0,133
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb2E_SelfCleanning_Before:
+; line   251
+?L0127:
+??eb2D_SelfCleanning_Before:
+; line   252
+??eb26_SelfCleanning_Before:
+; line   253
+??eb07_SelfCleanning_Before:
+; line   254
+$DGL	0,137
+	br	$?L0142						;[INF] 2, 3
+?L0062:
+??bb2F_SelfCleanning_Before:
+; line   256
+$DGL	0,139
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$?L0131					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1+1				;[INF] 3, 1
+	bt	a.7,$?L0131					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.6,$?L0129					;[INF] 3, 5
+?L0131:
+??bb30_SelfCleanning_Before:
+; line   257
+$DGL	0,140
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#079EH	; 1950 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0142						;[INF] 2, 4
+??bb31_SelfCleanning_Before:
+; line   258
+$DGL	0,141
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb31_SelfCleanning_Before:
+; line   259
+??eb30_SelfCleanning_Before:
+; line   260
+$DGL	0,143
+	br	$?L0142						;[INF] 2, 3
+?L0129:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.5,$?L0134					;[INF] 3, 5
+??bb32_SelfCleanning_Before:
+; line   261
+$DGL	0,144
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0A82H	; 2690 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0142						;[INF] 2, 4
+??bb33_SelfCleanning_Before:
+; line   262
+$DGL	0,145
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb33_SelfCleanning_Before:
+; line   263
+??eb32_SelfCleanning_Before:
+; line   264
+$DGL	0,147
+	br	$?L0142						;[INF] 2, 3
+?L0134:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.4,$?L0138					;[INF] 3, 5
+??bb34_SelfCleanning_Before:
+; line   265
+$DGL	0,148
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#050AH	; 1290 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0142						;[INF] 2, 4
+??bb35_SelfCleanning_Before:
+; line   266
+$DGL	0,149
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb35_SelfCleanning_Before:
+; line   267
+??eb34_SelfCleanning_Before:
+; line   268
+$DGL	0,151
+	br	$?L0142						;[INF] 2, 3
+?L0138:
+??bb36_SelfCleanning_Before:
+; line   269
+$DGL	0,152
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0654H	; 1620 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb37_SelfCleanning_Before:
+; line   270
+$DGL	0,153
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb37_SelfCleanning_Before:
+; line   271
+?L0142:
+??eb36_SelfCleanning_Before:
+; line   272
+??eb2F_SelfCleanning_Before:
+; line   274
+; line   276
+$DGL	0,159
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bf	a.0,$?L0144					;[INF] 3, 5
+??bb38_SelfCleanning_Before:
+; line   277
+$DGL	0,160
+	clr1	!_F_NozzleCheck.0				;[INF] 4, 2
+; line   278
+$DGL	0,161
+	mov	!_M_BeforeSelfcln,#03H	; 3 			;[INF] 4, 1
+??eb38_SelfCleanning_Before:
+; line   279
+?L0144:
+; line   280
+$DGL	0,163
+	br	$!?L0035					;[INF] 3, 3
+; line   282
+?L0039:
+; line   283
+$DGL	0,166
+	set1	P0.6						;[INF] 3, 2
+; line   284
+$DGL	0,167
+	cmp0	!_D_RxWtTemSetVal				;[INF] 3, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0146					;[INF] 3, 3
+??bb39_SelfCleanning_Before:
+; line   285
+$DGL	0,168
+	set1	!_F_HeaterOper.0				;[INF] 4, 2
+; line   286
+$DGL	0,169
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	clrw	bc						;[INF] 1, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	bc	$?L0148						;[INF] 2, 4
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#032H	; 50 				;[INF] 3, 1
+	bnc	$?L0148						;[INF] 2, 4
+??bb3A_SelfCleanning_Before:
+; line   287
+$DGL	0,170
+	movw	ax,#05AH	; 90 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+??eb3A_SelfCleanning_Before:
+; line   288
+$DGL	0,171
+	br	$!?L0175					;[INF] 3, 3
+?L0148:
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#032H	; 50 				;[INF] 3, 1
+	bc	$?L0150						;[INF] 2, 4
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#050H	; 80 				;[INF] 3, 1
+	bnc	$?L0150						;[INF] 2, 4
+??bb3B_SelfCleanning_Before:
+; line   289
+$DGL	0,172
+	movw	ax,#055H	; 85 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+??eb3B_SelfCleanning_Before:
+; line   290
+$DGL	0,173
+	br	$!?L0175					;[INF] 3, 3
+?L0150:
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#050H	; 80 				;[INF] 3, 1
+	bc	$?L0152						;[INF] 2, 4
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#064H	; 100 				;[INF] 3, 1
+	bnc	$?L0152						;[INF] 2, 4
+??bb3C_SelfCleanning_Before:
+; line   291
+$DGL	0,174
+	cmp	!_f_SelfTime,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0154						;[INF] 2, 4
+??bb3D_SelfCleanning_Before:
+; line   292
+$DGL	0,175
+	movw	ax,#03FH	; 63 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+; line   293
+$DGL	0,176
+	clrb	!_f_SelfTime					;[INF] 3, 1
+??eb3D_SelfCleanning_Before:
+; line   294
+$DGL	0,177
+	br	$?L0157						;[INF] 2, 3
+?L0154:
+	cmp	!_f_SelfTime,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0156						;[INF] 2, 4
+??bb3E_SelfCleanning_Before:
+; line   295
+$DGL	0,178
+	movw	ax,#04BH	; 75 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+; line   296
+$DGL	0,179
+	clrb	!_f_SelfTime					;[INF] 3, 1
+??eb3E_SelfCleanning_Before:
+; line   297
+$DGL	0,180
+	br	$?L0157						;[INF] 2, 3
+?L0156:
+??bb3F_SelfCleanning_Before:
+; line   298
+$DGL	0,181
+	movw	ax,#050H	; 80 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+; line   299
+$DGL	0,182
+	clrb	!_f_SelfTime					;[INF] 3, 1
+??eb3F_SelfCleanning_Before:
+; line   300
+?L0157:
+??eb3C_SelfCleanning_Before:
+; line   301
+$DGL	0,184
+	br	$!?L0175					;[INF] 3, 3
+?L0152:
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#064H	; 100 				;[INF] 3, 1
+	bc	$?L0158						;[INF] 2, 4
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#082H	; 130 				;[INF] 3, 1
+	bnc	$?L0158						;[INF] 2, 4
+??bb40_SelfCleanning_Before:
+; line   302
+$DGL	0,185
+	cmp	!_f_SelfTime,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0160						;[INF] 2, 4
+??bb41_SelfCleanning_Before:
+; line   303
+$DGL	0,186
+	movw	ax,#041H	; 65 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+; line   304
+$DGL	0,187
+	clrb	!_f_SelfTime					;[INF] 3, 1
+??eb41_SelfCleanning_Before:
+; line   305
+$DGL	0,188
+	br	$?L0163						;[INF] 2, 3
+?L0160:
+	cmp	!_f_SelfTime,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0162						;[INF] 2, 4
+??bb42_SelfCleanning_Before:
+; line   306
+$DGL	0,189
+	movw	ax,#04DH	; 77 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+; line   307
+$DGL	0,190
+	clrb	!_f_SelfTime					;[INF] 3, 1
+??eb42_SelfCleanning_Before:
+; line   308
+$DGL	0,191
+	br	$?L0163						;[INF] 2, 3
+?L0162:
+??bb43_SelfCleanning_Before:
+; line   309
+$DGL	0,192
+	movw	ax,#04BH	; 75 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+; line   310
+$DGL	0,193
+	clrb	!_f_SelfTime					;[INF] 3, 1
+??eb43_SelfCleanning_Before:
+; line   311
+?L0163:
+??eb40_SelfCleanning_Before:
+; line   312
+$DGL	0,195
+	br	$!?L0175					;[INF] 3, 3
+?L0158:
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#082H	; 130 				;[INF] 3, 1
+	bc	$?L0164						;[INF] 2, 4
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#096H	; 150 				;[INF] 3, 1
+	bnc	$?L0164						;[INF] 2, 4
+??bb44_SelfCleanning_Before:
+; line   313
+$DGL	0,196
+	movw	ax,#046H	; 70 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+??eb44_SelfCleanning_Before:
+; line   314
+$DGL	0,197
+	br	$!?L0175					;[INF] 3, 3
+?L0164:
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#096H	; 150 				;[INF] 3, 1
+	bc	$?L0166						;[INF] 2, 4
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#0B4H	; 180 				;[INF] 3, 1
+	bnc	$?L0166						;[INF] 2, 4
+??bb45_SelfCleanning_Before:
+; line   315
+$DGL	0,198
+	movw	ax,#03FH	; 63 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+??eb45_SelfCleanning_Before:
+; line   316
+$DGL	0,199
+	br	$?L0175						;[INF] 2, 3
+?L0166:
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#0B4H	; 180 				;[INF] 3, 1
+	bc	$?L0168						;[INF] 2, 4
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#0C8H	; 200 				;[INF] 3, 1
+	bnc	$?L0168						;[INF] 2, 4
+??bb46_SelfCleanning_Before:
+; line   317
+$DGL	0,200
+	movw	ax,#03AH	; 58 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+??eb46_SelfCleanning_Before:
+; line   318
+$DGL	0,201
+	br	$?L0175						;[INF] 2, 3
+?L0168:
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#0C8H	; 200 				;[INF] 3, 1
+	bc	$?L0170						;[INF] 2, 4
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#0F0H	; 240 				;[INF] 3, 1
+	bnc	$?L0170						;[INF] 2, 4
+??bb47_SelfCleanning_Before:
+; line   319
+$DGL	0,202
+	movw	ax,#038H	; 56 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+??eb47_SelfCleanning_Before:
+; line   320
+$DGL	0,203
+	br	$?L0147						;[INF] 2, 3
+?L0170:
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#0F0H	; 240 				;[INF] 3, 1
+	bc	$?L0172						;[INF] 2, 4
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#010EH	; 270 				;[INF] 3, 1
+	bnc	$?L0172						;[INF] 2, 4
+??bb48_SelfCleanning_Before:
+; line   321
+$DGL	0,204
+	movw	ax,#036H	; 54 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+??eb48_SelfCleanning_Before:
+; line   322
+$DGL	0,205
+	br	$?L0147						;[INF] 2, 3
+?L0172:
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#010EH	; 270 				;[INF] 3, 1
+	bc	$?L0174						;[INF] 2, 4
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#012CH	; 300 				;[INF] 3, 1
+	bnc	$?L0174						;[INF] 2, 4
+??bb49_SelfCleanning_Before:
+; line   323
+$DGL	0,206
+	movw	ax,#028H	; 40 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+??eb49_SelfCleanning_Before:
+; line   324
+$DGL	0,207
+	br	$?L0147						;[INF] 2, 3
+?L0174:
+??bb4A_SelfCleanning_Before:
+	movw	ax,#01EH	; 30 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+??eb4A_SelfCleanning_Before:
+?L0175:
+??eb39_SelfCleanning_Before:
+; line   325
+$DGL	0,208
+	br	$?L0147						;[INF] 2, 3
+?L0146:
+??bb4B_SelfCleanning_Before:
+; line   326
+$DGL	0,209
+	movw	ax,#014H	; 20 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+??eb4B_SelfCleanning_Before:
+; line   327
+?L0147:
+; line   328
+$DGL	0,211
+	mov	!_M_BeforeSelfcln,#077H	; 119 			;[INF] 4, 1
+; line   329
+$DGL	0,212
+	clrb	!_f_SelfTime					;[INF] 3, 1
+; line   330
+$DGL	0,213
+	clr1	!_F_WHFlag.1					;[INF] 4, 2
+; line   331
+$DGL	0,214
+	br	$!?L0035					;[INF] 3, 3
+; line   333
+?L0040:
+; line   334
+$DGL	0,217
+	mov	c,!_D_RxWtTemSetVal				;[INF] 3, 1
+	clrb	b						;[INF] 1, 1
+	shlw	bc,1						;[INF] 2, 1
+	movw	ax,_DT_WtSetTemp[bc]				;[INF] 3, 1
+	movw	[hl+4],ax	; l_wtsettemp 			;[INF] 2, 1
+; line   337
+$DGL	0,220
+	movw	bc,!_DC_FmPulse					;[INF] 3, 1
+	shlw	bc,1						;[INF] 2, 1
+	movw	ax,_DT_WtParametor[bc]				;[INF] 3, 1
+	movw	[hl],ax	; WtValue 				;[INF] 1, 1
+; line   338
+$DGL	0,221
+	movw	!_WtValuebuf,ax					;[INF] 3, 1
+; line   339
+$DGL	0,222
+	movw	ax,[hl]	; WtValue 				;[INF] 1, 1
+	mov	c,#03CH	; 60 					;[INF] 2, 1
+	call	!@@divuw					;[INF] 3, 3
+	clrw	bc						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	ax,bc						;[INF] 1, 1
+	movw	_@RTARG2,ax					;[INF] 2, 1
+	call	!@@lstof					;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_D_WtFlow+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_D_WtFlow,ax					;[INF] 3, 1
+; line   342
+$DGL	0,225
+	cmp0	!_D_RxWtTemSetVal				;[INF] 3, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0176					;[INF] 3, 3
+??bb4C_SelfCleanning_Before:
+; line   343
+$DGL	0,226
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,[hl+4]	; l_wtsettemp 			;[INF] 3, 1
+	skc							;[INF] 2, 1
+	br	$!?L0186					;[INF] 3, 3
+??bb4D_SelfCleanning_Before:
+; line   344
+$DGL	0,227
+	movw	ax,!_D_T_TempSensor+2				;[INF] 3, 1
+	cmpw	ax,[hl+4]	; l_wtsettemp 			;[INF] 3, 1
+	bnc	$?L0182						;[INF] 2, 4
+??bb4E_SelfCleanning_Before:
+; line   345
+$DGL	0,228
+	mov	a,!_F_WHFlag					;[INF] 3, 1
+	bt	a.1,$?L0182					;[INF] 3, 5
+??bb4F_SelfCleanning_Before:
+; line   346
+$DGL	0,229
+	movw	ax,[hl+4]	; l_wtsettemp 			;[INF] 2, 1
+	subw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	clrw	bc						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	ax,bc						;[INF] 1, 1
+	movw	_@RTARG2,ax					;[INF] 2, 1
+	call	!@@lstof					;[INF] 3, 3
+	movw	ax,!_D_WtFlow					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_D_WtFlow+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	_@RTARG4,#0F18AH	; -3702 		;[INF] 4, 1
+	movw	ax,#03CF4H	; 15604 			;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	mov	x,!_AC_VoltRate					;[INF] 3, 1
+	clrb	a						;[INF] 1, 1
+	clrw	bc						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	_@RTARG6,ax					;[INF] 2, 1
+	pop	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	ax,bc						;[INF] 1, 1
+	movw	_@RTARG2,ax					;[INF] 2, 1
+	call	!@@lstof					;[INF] 3, 3
+	movw	ax,_@RTARG6					;[INF] 2, 1
+	call	!@@fmul						;[INF] 3, 3
+	bt	_@RTARG3.7,$?L0184				;[INF] 4, 5
+	call	!@@ftolu					;[INF] 3, 3
+	br	$?L0185						;[INF] 2, 3
+?L0184:
+	call	!@@ftols					;[INF] 3, 3
+?L0185:
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_T_WPHTimer,ax					;[INF] 3, 1
+; line   347
+$DGL	0,230
+	clrw	ax						;[INF] 1, 1
+	movw	bc,#042C8H	; 17096 			;[INF] 3, 1
+	movw	!_WHPOut,ax					;[INF] 3, 1
+	xchw	ax,bc						;[INF] 1, 1
+	movw	!_WHPOut+2,ax					;[INF] 3, 1
+; line   348
+$DGL	0,231
+	movw	ax,#064H	; 100 				;[INF] 3, 1
+	movw	!_T_NoHeatLimet,ax				;[INF] 3, 1
+; line   349
+$DGL	0,232
+	set1	!_F_WHFlag.1					;[INF] 4, 2
+??eb4F_SelfCleanning_Before:
+; line   350
+?L0182:
+??eb4E_SelfCleanning_Before:
+; line   351
+; line   353
+$DGL	0,236
+	clrw	ax						;[INF] 1, 1
+	cmpw	ax,!_T_WtDeltaT_Self				;[INF] 3, 1
+	skz							;[INF] 2, 1
+	br	$!?L0186					;[INF] 3, 3
+??bb50_SelfCleanning_Before:
+; line   354
+$DGL	0,237
+	movw	ax,[hl+4]	; l_wtsettemp 			;[INF] 2, 1
+	subw	ax,!_D_T_TempSensor+2				;[INF] 3, 1
+	clrw	bc						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	ax,bc						;[INF] 1, 1
+	movw	_@RTARG2,ax					;[INF] 2, 1
+	call	!@@lstof					;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Error+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Error,ax					;[INF] 3, 1
+; line   355
+$DGL	0,238
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	clrw	bc						;[INF] 1, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	sknc							;[INF] 2, 1
+	br	$!?L0188					;[INF] 3, 3
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#0C9H	; 201 				;[INF] 3, 1
+	skc							;[INF] 2, 1
+	br	$!?L0188					;[INF] 3, 3
+??bb51_SelfCleanning_Before:
+; line   357
+$DGL	0,240
+	cmp	!_D_RxWtTemSetVal,#03H	; 3 			;[INF] 4, 1
+	skz							;[INF] 2, 1
+	br	$!?L0190					;[INF] 3, 3
+??bb52_SelfCleanning_Before:
+; line   358
+$DGL	0,241
+	movw	ax,!_D_WtSetTemp				;[INF] 3, 1
+	subw	ax,#032H	; 50 				;[INF] 3, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,!_D_T_TempSensor+2				;[INF] 3, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	skc							;[INF] 2, 1
+	br	$!?L0192					;[INF] 3, 3
+??bb53_SelfCleanning_Before:
+; line   359
+$DGL	0,242
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$$+6					;[INF] 3, 5
+	br	$!?L0194					;[INF] 3, 3
+??bb54_SelfCleanning_Before:
+; line   360
+$DGL	0,243
+	cmp	!_D_RxRearFvVal,#04H	; 4 			;[INF] 4, 1
+	bnz	$?L0196						;[INF] 2, 4
+??bb55_SelfCleanning_Before:
+; line   361
+$DGL	0,244
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03ECCH	; 16076 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb55_SelfCleanning_Before:
+; line   362
+$DGL	0,245
+	br	$!?L0204					;[INF] 3, 3
+?L0196:
+	cmp	!_D_RxRearFvVal,#03H	; 3 			;[INF] 4, 1
+	bnz	$?L0198						;[INF] 2, 4
+??bb56_SelfCleanning_Before:
+; line   363
+$DGL	0,246
+	movw	_@RTARG0,#08F5CH	; -28836 		;[INF] 4, 1
+	movw	_@RTARG2,#03EC2H	; 16066 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb56_SelfCleanning_Before:
+; line   364
+$DGL	0,247
+	br	$?L0204						;[INF] 2, 3
+?L0198:
+	cmp	!_D_RxRearFvVal,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0200						;[INF] 2, 4
+??bb57_SelfCleanning_Before:
+; line   365
+$DGL	0,248
+	movw	_@RTARG0,#0F5C3H	; -2621 		;[INF] 4, 1
+	movw	_@RTARG2,#03EA8H	; 16040 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb57_SelfCleanning_Before:
+; line   366
+$DGL	0,249
+	br	$?L0204						;[INF] 2, 3
+?L0200:
+	cmp	!_D_RxRearFvVal,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0202						;[INF] 2, 4
+??bb58_SelfCleanning_Before:
+; line   367
+$DGL	0,250
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03EA3H	; 16035 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb58_SelfCleanning_Before:
+; line   368
+$DGL	0,251
+	br	$?L0204						;[INF] 2, 3
+?L0202:
+	cmp0	!_D_RxRearFvVal					;[INF] 3, 1
+	bnz	$?L0204						;[INF] 2, 4
+??bb59_SelfCleanning_Before:
+; line   369
+$DGL	0,252
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03DF5H	; 15861 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb59_SelfCleanning_Before:
+; line   370
+?L0204:
+??bb5A_SelfCleanning_Before:
+??eb5A_SelfCleanning_Before:
+??eb54_SelfCleanning_Before:
+; line   371
+$DGL	0,254
+	br	$!?L0228					;[INF] 3, 3
+?L0194:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.4,$$+6					;[INF] 3, 5
+	br	$!?L0206					;[INF] 3, 3
+??bb5B_SelfCleanning_Before:
+; line   372
+$DGL	0,255
+	cmp	!_D_RxFrontFvVal,#04H	; 4 			;[INF] 4, 1
+	bnz	$?L0208						;[INF] 2, 4
+??bb5C_SelfCleanning_Before:
+; line   373
+$DGL	0,256
+	movw	_@RTARG0,#028F6H	; 10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03EDCH	; 16092 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb5C_SelfCleanning_Before:
+; line   374
+$DGL	0,257
+	br	$!?L0216					;[INF] 3, 3
+?L0208:
+	cmp	!_D_RxFrontFvVal,#03H	; 3 			;[INF] 4, 1
+	bnz	$?L0210						;[INF] 2, 4
+??bb5D_SelfCleanning_Before:
+; line   375
+$DGL	0,258
+	movw	_@RTARG0,#0A3DH	; 2621 				;[INF] 4, 1
+	movw	_@RTARG2,#03ED7H	; 16087 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb5D_SelfCleanning_Before:
+; line   376
+$DGL	0,259
+	br	$?L0216						;[INF] 2, 3
+?L0210:
+	cmp	!_D_RxFrontFvVal,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0212						;[INF] 2, 4
+??bb5E_SelfCleanning_Before:
+; line   377
+$DGL	0,260
+	movw	_@RTARG0,#070A4H	; 28836 		;[INF] 4, 1
+	movw	_@RTARG2,#03EBDH	; 16061 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb5E_SelfCleanning_Before:
+; line   378
+$DGL	0,261
+	br	$?L0216						;[INF] 2, 3
+?L0212:
+	cmp	!_D_RxFrontFvVal,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0214						;[INF] 2, 4
+??bb5F_SelfCleanning_Before:
+; line   379
+$DGL	0,262
+	movw	_@RTARG0,#0F5C3H	; -2621 		;[INF] 4, 1
+	movw	_@RTARG2,#03EA8H	; 16040 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb5F_SelfCleanning_Before:
+; line   380
+$DGL	0,263
+	br	$?L0216						;[INF] 2, 3
+?L0214:
+	cmp0	!_D_RxFrontFvVal				;[INF] 3, 1
+	bnz	$?L0216						;[INF] 2, 4
+??bb60_SelfCleanning_Before:
+; line   381
+$DGL	0,264
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03EA3H	; 16035 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb60_SelfCleanning_Before:
+; line   382
+?L0216:
+??bb61_SelfCleanning_Before:
+??eb61_SelfCleanning_Before:
+??eb5B_SelfCleanning_Before:
+; line   383
+$DGL	0,266
+	br	$!?L0228					;[INF] 3, 3
+?L0206:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.5,$$+6					;[INF] 3, 5
+	br	$!?L0228					;[INF] 3, 3
+??bb62_SelfCleanning_Before:
+; line   384
+$DGL	0,267
+	cmp	!_D_RxWideRearFvVal,#04H	; 4 		;[INF] 4, 1
+	bnz	$?L0220						;[INF] 2, 4
+??bb63_SelfCleanning_Before:
+; line   385
+$DGL	0,268
+	movw	_@RTARG0,#0AE14H	; -20972 		;[INF] 4, 1
+	movw	_@RTARG2,#03F07H	; 16135 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb63_SelfCleanning_Before:
+; line   386
+$DGL	0,269
+	br	$!?L0228					;[INF] 3, 3
+?L0220:
+	cmp	!_D_RxWideRearFvVal,#03H	; 3 		;[INF] 4, 1
+	bnz	$?L0222						;[INF] 2, 4
+??bb64_SelfCleanning_Before:
+; line   387
+$DGL	0,270
+	movw	_@RTARG0,#0A3D7H	; -23593 		;[INF] 4, 1
+	movw	_@RTARG2,#03EF0H	; 16112 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb64_SelfCleanning_Before:
+; line   388
+$DGL	0,271
+	br	$?L0193						;[INF] 2, 3
+?L0222:
+	cmp	!_D_RxWideRearFvVal,#02H	; 2 		;[INF] 4, 1
+	bnz	$?L0224						;[INF] 2, 4
+??bb65_SelfCleanning_Before:
+; line   389
+$DGL	0,272
+	movw	_@RTARG0,#028F6H	; 10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03EDCH	; 16092 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb65_SelfCleanning_Before:
+; line   390
+$DGL	0,273
+	br	$?L0193						;[INF] 2, 3
+?L0224:
+	cmp	!_D_RxWideRearFvVal,#01H	; 1 		;[INF] 4, 1
+	bnz	$?L0226						;[INF] 2, 4
+??bb66_SelfCleanning_Before:
+; line   391
+$DGL	0,274
+	movw	_@RTARG0,#08F5CH	; -28836 		;[INF] 4, 1
+	movw	_@RTARG2,#03EC2H	; 16066 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb66_SelfCleanning_Before:
+; line   392
+$DGL	0,275
+	br	$?L0193						;[INF] 2, 3
+?L0226:
+	cmp0	!_D_RxWideRearFvVal				;[INF] 3, 1
+	bnz	$?L0193						;[INF] 2, 4
+??bb67_SelfCleanning_Before:
+; line   393
+$DGL	0,276
+	movw	_@RTARG0,#0F5C3H	; -2621 		;[INF] 4, 1
+	movw	_@RTARG2,#03EA8H	; 16040 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb67_SelfCleanning_Before:
+; line   394
+?L0228:
+??bb68_SelfCleanning_Before:
+??eb68_SelfCleanning_Before:
+??eb62_SelfCleanning_Before:
+; line   395
+??eb53_SelfCleanning_Before:
+; line   397
+$DGL	0,280
+	br	$?L0193						;[INF] 2, 3
+?L0192:
+??bb69_SelfCleanning_Before:
+; line   398
+$DGL	0,281
+	call	!!_PIDControl_OFF				;[INF] 4, 3
+??eb69_SelfCleanning_Before:
+; line   399
+?L0193:
+??eb52_SelfCleanning_Before:
+; line   402
+$DGL	0,285
+	br	$!?L0273					;[INF] 3, 3
+?L0190:
+	cmp	!_D_RxWtTemSetVal,#02H	; 2 			;[INF] 4, 1
+	skz							;[INF] 2, 1
+	br	$!?L0230					;[INF] 3, 3
+??bb6A_SelfCleanning_Before:
+; line   403
+$DGL	0,286
+	movw	ax,!_D_WtSetTemp				;[INF] 3, 1
+	subw	ax,#032H	; 50 				;[INF] 3, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,!_D_T_TempSensor+2				;[INF] 3, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	skc							;[INF] 2, 1
+	br	$!?L0232					;[INF] 3, 3
+??bb6B_SelfCleanning_Before:
+; line   404
+$DGL	0,287
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$$+6					;[INF] 3, 5
+	br	$!?L0234					;[INF] 3, 3
+??bb6C_SelfCleanning_Before:
+; line   405
+$DGL	0,288
+	cmp	!_D_RxRearFvVal,#04H	; 4 			;[INF] 4, 1
+	bnz	$?L0236						;[INF] 2, 4
+??bb6D_SelfCleanning_Before:
+; line   406
+$DGL	0,289
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb6D_SelfCleanning_Before:
+; line   407
+$DGL	0,290
+	br	$!?L0244					;[INF] 3, 3
+?L0236:
+	cmp	!_D_RxRearFvVal,#03H	; 3 			;[INF] 4, 1
+	bnz	$?L0238						;[INF] 2, 4
+??bb6E_SelfCleanning_Before:
+; line   408
+$DGL	0,291
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb6E_SelfCleanning_Before:
+; line   409
+$DGL	0,292
+	br	$?L0244						;[INF] 2, 3
+?L0238:
+	cmp	!_D_RxRearFvVal,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0240						;[INF] 2, 4
+??bb6F_SelfCleanning_Before:
+; line   410
+$DGL	0,293
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb6F_SelfCleanning_Before:
+; line   411
+$DGL	0,294
+	br	$?L0244						;[INF] 2, 3
+?L0240:
+	cmp	!_D_RxRearFvVal,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0242						;[INF] 2, 4
+??bb70_SelfCleanning_Before:
+; line   412
+$DGL	0,295
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb70_SelfCleanning_Before:
+; line   413
+$DGL	0,296
+	br	$?L0244						;[INF] 2, 3
+?L0242:
+	cmp0	!_D_RxRearFvVal					;[INF] 3, 1
+	bnz	$?L0244						;[INF] 2, 4
+??bb71_SelfCleanning_Before:
+; line   414
+$DGL	0,297
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb71_SelfCleanning_Before:
+; line   415
+?L0244:
+??bb72_SelfCleanning_Before:
+??eb72_SelfCleanning_Before:
+??eb6C_SelfCleanning_Before:
+; line   416
+$DGL	0,299
+	br	$!?L0268					;[INF] 3, 3
+?L0234:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.4,$$+6					;[INF] 3, 5
+	br	$!?L0246					;[INF] 3, 3
+??bb73_SelfCleanning_Before:
+; line   417
+$DGL	0,300
+	cmp	!_D_RxFrontFvVal,#04H	; 4 			;[INF] 4, 1
+	bnz	$?L0248						;[INF] 2, 4
+??bb74_SelfCleanning_Before:
+; line   418
+$DGL	0,301
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb74_SelfCleanning_Before:
+; line   419
+$DGL	0,302
+	br	$!?L0256					;[INF] 3, 3
+?L0248:
+	cmp	!_D_RxFrontFvVal,#03H	; 3 			;[INF] 4, 1
+	bnz	$?L0250						;[INF] 2, 4
+??bb75_SelfCleanning_Before:
+; line   420
+$DGL	0,303
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb75_SelfCleanning_Before:
+; line   421
+$DGL	0,304
+	br	$?L0256						;[INF] 2, 3
+?L0250:
+	cmp	!_D_RxFrontFvVal,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0252						;[INF] 2, 4
+??bb76_SelfCleanning_Before:
+; line   422
+$DGL	0,305
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb76_SelfCleanning_Before:
+; line   423
+$DGL	0,306
+	br	$?L0256						;[INF] 2, 3
+?L0252:
+	cmp	!_D_RxFrontFvVal,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0254						;[INF] 2, 4
+??bb77_SelfCleanning_Before:
+; line   424
+$DGL	0,307
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb77_SelfCleanning_Before:
+; line   425
+$DGL	0,308
+	br	$?L0256						;[INF] 2, 3
+?L0254:
+	cmp0	!_D_RxFrontFvVal				;[INF] 3, 1
+	bnz	$?L0256						;[INF] 2, 4
+??bb78_SelfCleanning_Before:
+; line   426
+$DGL	0,309
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb78_SelfCleanning_Before:
+; line   427
+?L0256:
+??bb79_SelfCleanning_Before:
+??eb79_SelfCleanning_Before:
+??eb73_SelfCleanning_Before:
+; line   428
+$DGL	0,311
+	br	$!?L0268					;[INF] 3, 3
+?L0246:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.5,$$+6					;[INF] 3, 5
+	br	$!?L0268					;[INF] 3, 3
+??bb7A_SelfCleanning_Before:
+; line   429
+$DGL	0,312
+	cmp	!_D_RxWideRearFvVal,#04H	; 4 		;[INF] 4, 1
+	bnz	$?L0260						;[INF] 2, 4
+??bb7B_SelfCleanning_Before:
+; line   430
+$DGL	0,313
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb7B_SelfCleanning_Before:
+; line   431
+$DGL	0,314
+	br	$!?L0268					;[INF] 3, 3
+?L0260:
+	cmp	!_D_RxWideRearFvVal,#03H	; 3 		;[INF] 4, 1
+	bnz	$?L0262						;[INF] 2, 4
+??bb7C_SelfCleanning_Before:
+; line   432
+$DGL	0,315
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb7C_SelfCleanning_Before:
+; line   433
+$DGL	0,316
+	br	$?L0233						;[INF] 2, 3
+?L0262:
+	cmp	!_D_RxWideRearFvVal,#02H	; 2 		;[INF] 4, 1
+	bnz	$?L0264						;[INF] 2, 4
+??bb7D_SelfCleanning_Before:
+; line   434
+$DGL	0,317
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb7D_SelfCleanning_Before:
+; line   435
+$DGL	0,318
+	br	$?L0233						;[INF] 2, 3
+?L0264:
+	cmp	!_D_RxWideRearFvVal,#01H	; 1 		;[INF] 4, 1
+	bnz	$?L0266						;[INF] 2, 4
+??bb7E_SelfCleanning_Before:
+; line   436
+$DGL	0,319
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb7E_SelfCleanning_Before:
+; line   437
+$DGL	0,320
+	br	$?L0233						;[INF] 2, 3
+?L0266:
+	cmp0	!_D_RxWideRearFvVal				;[INF] 3, 1
+	bnz	$?L0233						;[INF] 2, 4
+??bb7F_SelfCleanning_Before:
+; line   438
+$DGL	0,321
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03E80H	; 16000 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb7F_SelfCleanning_Before:
+; line   439
+?L0268:
+??bb80_SelfCleanning_Before:
+??eb80_SelfCleanning_Before:
+??eb7A_SelfCleanning_Before:
+; line   440
+??eb6B_SelfCleanning_Before:
+; line   442
+$DGL	0,325
+	br	$?L0233						;[INF] 2, 3
+?L0232:
+??bb81_SelfCleanning_Before:
+; line   443
+$DGL	0,326
+	call	!!_PIDControl_OFF				;[INF] 4, 3
+??eb81_SelfCleanning_Before:
+; line   444
+?L0233:
+??eb6A_SelfCleanning_Before:
+; line   449
+$DGL	0,332
+	br	$!?L0273					;[INF] 3, 3
+?L0230:
+	cmp	!_D_RxWtTemSetVal,#01H	; 1 			;[INF] 4, 1
+	skz							;[INF] 2, 1
+	br	$!?L0273					;[INF] 3, 3
+??bb82_SelfCleanning_Before:
+; line   450
+$DGL	0,333
+	movw	ax,!_D_WtSetTemp				;[INF] 3, 1
+	subw	ax,#032H	; 50 				;[INF] 3, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,!_D_T_TempSensor+2				;[INF] 3, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	skc							;[INF] 2, 1
+	br	$!?L0272					;[INF] 3, 3
+??bb83_SelfCleanning_Before:
+; line   451
+$DGL	0,334
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$$+6					;[INF] 3, 5
+	br	$!?L0274					;[INF] 3, 3
+??bb84_SelfCleanning_Before:
+; line   452
+$DGL	0,335
+	cmp	!_D_RxRearFvVal,#04H	; 4 			;[INF] 4, 1
+	bnz	$?L0276						;[INF] 2, 4
+??bb85_SelfCleanning_Before:
+; line   453
+$DGL	0,336
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb85_SelfCleanning_Before:
+; line   454
+$DGL	0,337
+	br	$!?L0284					;[INF] 3, 3
+?L0276:
+	cmp	!_D_RxRearFvVal,#03H	; 3 			;[INF] 4, 1
+	bnz	$?L0278						;[INF] 2, 4
+??bb86_SelfCleanning_Before:
+; line   455
+$DGL	0,338
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb86_SelfCleanning_Before:
+; line   456
+$DGL	0,339
+	br	$?L0284						;[INF] 2, 3
+?L0278:
+	cmp	!_D_RxRearFvVal,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0280						;[INF] 2, 4
+??bb87_SelfCleanning_Before:
+; line   457
+$DGL	0,340
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb87_SelfCleanning_Before:
+; line   458
+$DGL	0,341
+	br	$?L0284						;[INF] 2, 3
+?L0280:
+	cmp	!_D_RxRearFvVal,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0282						;[INF] 2, 4
+??bb88_SelfCleanning_Before:
+; line   459
+$DGL	0,342
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb88_SelfCleanning_Before:
+; line   460
+$DGL	0,343
+	br	$?L0284						;[INF] 2, 3
+?L0282:
+	cmp0	!_D_RxRearFvVal					;[INF] 3, 1
+	bnz	$?L0284						;[INF] 2, 4
+??bb89_SelfCleanning_Before:
+; line   461
+$DGL	0,344
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb89_SelfCleanning_Before:
+; line   462
+?L0284:
+??bb8A_SelfCleanning_Before:
+??eb8A_SelfCleanning_Before:
+??eb84_SelfCleanning_Before:
+; line   463
+$DGL	0,346
+	br	$!?L0308					;[INF] 3, 3
+?L0274:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.4,$$+6					;[INF] 3, 5
+	br	$!?L0286					;[INF] 3, 3
+??bb8B_SelfCleanning_Before:
+; line   464
+$DGL	0,347
+	cmp	!_D_RxFrontFvVal,#04H	; 4 			;[INF] 4, 1
+	bnz	$?L0288						;[INF] 2, 4
+??bb8C_SelfCleanning_Before:
+; line   465
+$DGL	0,348
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb8C_SelfCleanning_Before:
+; line   466
+$DGL	0,349
+	br	$!?L0296					;[INF] 3, 3
+?L0288:
+	cmp	!_D_RxFrontFvVal,#03H	; 3 			;[INF] 4, 1
+	bnz	$?L0290						;[INF] 2, 4
+??bb8D_SelfCleanning_Before:
+; line   467
+$DGL	0,350
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb8D_SelfCleanning_Before:
+; line   468
+$DGL	0,351
+	br	$?L0296						;[INF] 2, 3
+?L0290:
+	cmp	!_D_RxFrontFvVal,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0292						;[INF] 2, 4
+??bb8E_SelfCleanning_Before:
+; line   469
+$DGL	0,352
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb8E_SelfCleanning_Before:
+; line   470
+$DGL	0,353
+	br	$?L0296						;[INF] 2, 3
+?L0292:
+	cmp	!_D_RxFrontFvVal,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0294						;[INF] 2, 4
+??bb8F_SelfCleanning_Before:
+; line   471
+$DGL	0,354
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb8F_SelfCleanning_Before:
+; line   472
+$DGL	0,355
+	br	$?L0296						;[INF] 2, 3
+?L0294:
+	cmp0	!_D_RxFrontFvVal				;[INF] 3, 1
+	bnz	$?L0296						;[INF] 2, 4
+??bb90_SelfCleanning_Before:
+; line   473
+$DGL	0,356
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb90_SelfCleanning_Before:
+; line   474
+?L0296:
+??bb91_SelfCleanning_Before:
+??eb91_SelfCleanning_Before:
+??eb8B_SelfCleanning_Before:
+; line   475
+$DGL	0,358
+	br	$!?L0308					;[INF] 3, 3
+?L0286:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.5,$$+6					;[INF] 3, 5
+	br	$!?L0308					;[INF] 3, 3
+??bb92_SelfCleanning_Before:
+; line   476
+$DGL	0,359
+	cmp	!_D_RxWideRearFvVal,#04H	; 4 		;[INF] 4, 1
+	bnz	$?L0300						;[INF] 2, 4
+??bb93_SelfCleanning_Before:
+; line   477
+$DGL	0,360
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb93_SelfCleanning_Before:
+; line   478
+$DGL	0,361
+	br	$!?L0308					;[INF] 3, 3
+?L0300:
+	cmp	!_D_RxWideRearFvVal,#03H	; 3 		;[INF] 4, 1
+	bnz	$?L0302						;[INF] 2, 4
+??bb94_SelfCleanning_Before:
+; line   479
+$DGL	0,362
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb94_SelfCleanning_Before:
+; line   480
+$DGL	0,363
+	br	$?L0273						;[INF] 2, 3
+?L0302:
+	cmp	!_D_RxWideRearFvVal,#02H	; 2 		;[INF] 4, 1
+	bnz	$?L0304						;[INF] 2, 4
+??bb95_SelfCleanning_Before:
+; line   481
+$DGL	0,364
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb95_SelfCleanning_Before:
+; line   482
+$DGL	0,365
+	br	$?L0273						;[INF] 2, 3
+?L0304:
+	cmp	!_D_RxWideRearFvVal,#01H	; 1 		;[INF] 4, 1
+	bnz	$?L0306						;[INF] 2, 4
+??bb96_SelfCleanning_Before:
+; line   483
+$DGL	0,366
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb96_SelfCleanning_Before:
+; line   484
+$DGL	0,367
+	br	$?L0273						;[INF] 2, 3
+?L0306:
+	cmp0	!_D_RxWideRearFvVal				;[INF] 3, 1
+	bnz	$?L0273						;[INF] 2, 4
+??bb97_SelfCleanning_Before:
+; line   485
+$DGL	0,368
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03DCCH	; 15820 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb97_SelfCleanning_Before:
+; line   486
+?L0308:
+??bb98_SelfCleanning_Before:
+??eb98_SelfCleanning_Before:
+??eb92_SelfCleanning_Before:
+; line   487
+??eb83_SelfCleanning_Before:
+; line   489
+$DGL	0,372
+	br	$?L0273						;[INF] 2, 3
+?L0272:
+??bb99_SelfCleanning_Before:
+; line   490
+$DGL	0,373
+	call	!!_PIDControl_OFF				;[INF] 4, 3
+??eb99_SelfCleanning_Before:
+; line   491
+?L0273:
+??eb82_SelfCleanning_Before:
+; line   492
+??bb9A_SelfCleanning_Before:
+??eb9A_SelfCleanning_Before:
+??eb51_SelfCleanning_Before:
+; line   495
+$DGL	0,378
+	br	$!?L0345					;[INF] 3, 3
+?L0188:
+??bb9B_SelfCleanning_Before:
+; line   496
+$DGL	0,379
+	cmp	!_D_RxWtTemSetVal,#03H	; 3 			;[INF] 4, 1
+	skz							;[INF] 2, 1
+	br	$!?L0310					;[INF] 3, 3
+??bb9C_SelfCleanning_Before:
+; line   497
+$DGL	0,380
+	movw	ax,!_D_WtSetTemp				;[INF] 3, 1
+	subw	ax,#032H	; 50 				;[INF] 3, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,!_D_T_TempSensor+2				;[INF] 3, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	skc							;[INF] 2, 1
+	br	$!?L0312					;[INF] 3, 3
+??bb9D_SelfCleanning_Before:
+; line   498
+$DGL	0,381
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.2,$?L0314					;[INF] 3, 5
+??bb9E_SelfCleanning_Before:
+; line   499
+$DGL	0,382
+	cmp0	!_D_RxRearFvVal					;[INF] 3, 1
+	bnz	$?L0316						;[INF] 2, 4
+??bb9F_SelfCleanning_Before:
+; line   500
+$DGL	0,383
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,#03F00H	; 16128 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??eb9F_SelfCleanning_Before:
+; line   501
+$DGL	0,384
+	br	$?L0317						;[INF] 2, 3
+?L0316:
+??bbA0_SelfCleanning_Before:
+; line   502
+$DGL	0,385
+	movw	_@RTARG0,#0999AH	; -26214 		;[INF] 4, 1
+	movw	_@RTARG2,#03E99H	; 16025 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebA0_SelfCleanning_Before:
+; line   503
+?L0317:
+??eb9E_SelfCleanning_Before:
+; line   504
+$DGL	0,387
+	br	$!?L0325					;[INF] 3, 3
+?L0314:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.4,$?L0318					;[INF] 3, 5
+??bbA1_SelfCleanning_Before:
+; line   505
+$DGL	0,388
+	cmp0	!_D_RxFrontFvVal				;[INF] 3, 1
+	bnz	$?L0320						;[INF] 2, 4
+??bbA2_SelfCleanning_Before:
+; line   506
+$DGL	0,389
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03ECCH	; 16076 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebA2_SelfCleanning_Before:
+; line   507
+$DGL	0,390
+	br	$?L0313						;[INF] 2, 3
+?L0320:
+??bbA3_SelfCleanning_Before:
+; line   508
+$DGL	0,391
+	movw	_@RTARG0,#0999AH	; -26214 		;[INF] 4, 1
+	movw	_@RTARG2,#03E99H	; 16025 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebA3_SelfCleanning_Before:
+; line   509
+??ebA1_SelfCleanning_Before:
+; line   510
+$DGL	0,393
+	br	$?L0313						;[INF] 2, 3
+?L0318:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.5,$?L0313					;[INF] 3, 5
+??bbA4_SelfCleanning_Before:
+; line   511
+$DGL	0,394
+	cmp0	!_D_RxWideRearFvVal				;[INF] 3, 1
+	bnz	$?L0324						;[INF] 2, 4
+??bbA5_SelfCleanning_Before:
+; line   512
+$DGL	0,395
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03ECCH	; 16076 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebA5_SelfCleanning_Before:
+; line   513
+$DGL	0,396
+	br	$?L0313						;[INF] 2, 3
+?L0324:
+??bbA6_SelfCleanning_Before:
+; line   514
+$DGL	0,397
+	movw	_@RTARG0,#0999AH	; -26214 		;[INF] 4, 1
+	movw	_@RTARG2,#03E99H	; 16025 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebA6_SelfCleanning_Before:
+; line   515
+?L0325:
+??ebA4_SelfCleanning_Before:
+; line   516
+??bbA7_SelfCleanning_Before:
+??ebA7_SelfCleanning_Before:
+??eb9D_SelfCleanning_Before:
+; line   518
+$DGL	0,401
+	br	$?L0313						;[INF] 2, 3
+?L0312:
+??bbA8_SelfCleanning_Before:
+; line   519
+$DGL	0,402
+	call	!!_PIDControl_OFF				;[INF] 4, 3
+??ebA8_SelfCleanning_Before:
+; line   520
+?L0313:
+??eb9C_SelfCleanning_Before:
+; line   522
+$DGL	0,405
+	br	$!?L0345					;[INF] 3, 3
+?L0310:
+	cmp	!_D_RxWtTemSetVal,#02H	; 2 			;[INF] 4, 1
+	skz							;[INF] 2, 1
+	br	$!?L0326					;[INF] 3, 3
+??bbA9_SelfCleanning_Before:
+; line   523
+$DGL	0,406
+	movw	ax,!_D_WtSetTemp				;[INF] 3, 1
+	subw	ax,#032H	; 50 				;[INF] 3, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,!_D_T_TempSensor+2				;[INF] 3, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	skc							;[INF] 2, 1
+	br	$!?L0328					;[INF] 3, 3
+??bbAA_SelfCleanning_Before:
+; line   524
+$DGL	0,407
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.2,$?L0330					;[INF] 3, 5
+??bbAB_SelfCleanning_Before:
+; line   525
+$DGL	0,408
+	cmp0	!_D_RxRearFvVal					;[INF] 3, 1
+	bnz	$?L0332						;[INF] 2, 4
+??bbAC_SelfCleanning_Before:
+; line   526
+$DGL	0,409
+	movw	_@RTARG0,#047AEH	; 18350 		;[INF] 4, 1
+	movw	_@RTARG2,#03EE1H	; 16097 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebAC_SelfCleanning_Before:
+; line   527
+$DGL	0,410
+	br	$?L0333						;[INF] 2, 3
+?L0332:
+??bbAD_SelfCleanning_Before:
+; line   528
+$DGL	0,411
+	movw	_@RTARG0,#0999AH	; -26214 		;[INF] 4, 1
+	movw	_@RTARG2,#03E99H	; 16025 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebAD_SelfCleanning_Before:
+; line   529
+?L0333:
+??ebAB_SelfCleanning_Before:
+; line   530
+$DGL	0,413
+	br	$!?L0341					;[INF] 3, 3
+?L0330:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.4,$?L0334					;[INF] 3, 5
+??bbAE_SelfCleanning_Before:
+; line   531
+$DGL	0,414
+	cmp0	!_D_RxFrontFvVal				;[INF] 3, 1
+	bnz	$?L0336						;[INF] 2, 4
+??bbAF_SelfCleanning_Before:
+; line   532
+$DGL	0,415
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03ECCH	; 16076 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebAF_SelfCleanning_Before:
+; line   533
+$DGL	0,416
+	br	$?L0329						;[INF] 2, 3
+?L0336:
+??bbB0_SelfCleanning_Before:
+; line   534
+$DGL	0,417
+	movw	_@RTARG0,#0999AH	; -26214 		;[INF] 4, 1
+	movw	_@RTARG2,#03E99H	; 16025 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebB0_SelfCleanning_Before:
+; line   535
+??ebAE_SelfCleanning_Before:
+; line   536
+$DGL	0,419
+	br	$?L0329						;[INF] 2, 3
+?L0334:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.5,$?L0329					;[INF] 3, 5
+??bbB1_SelfCleanning_Before:
+; line   537
+$DGL	0,420
+	cmp0	!_D_RxWideRearFvVal				;[INF] 3, 1
+	bnz	$?L0340						;[INF] 2, 4
+??bbB2_SelfCleanning_Before:
+; line   538
+$DGL	0,421
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03ECCH	; 16076 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebB2_SelfCleanning_Before:
+; line   539
+$DGL	0,422
+	br	$?L0329						;[INF] 2, 3
+?L0340:
+??bbB3_SelfCleanning_Before:
+; line   540
+$DGL	0,423
+	movw	_@RTARG0,#0999AH	; -26214 		;[INF] 4, 1
+	movw	_@RTARG2,#03E99H	; 16025 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebB3_SelfCleanning_Before:
+; line   541
+?L0341:
+??ebB1_SelfCleanning_Before:
+; line   542
+??bbB4_SelfCleanning_Before:
+??ebB4_SelfCleanning_Before:
+??ebAA_SelfCleanning_Before:
+; line   544
+$DGL	0,427
+	br	$?L0329						;[INF] 2, 3
+?L0328:
+??bbB5_SelfCleanning_Before:
+; line   545
+$DGL	0,428
+	call	!!_PIDControl_OFF				;[INF] 4, 3
+??ebB5_SelfCleanning_Before:
+; line   546
+?L0329:
+??ebA9_SelfCleanning_Before:
+; line   548
+$DGL	0,431
+	br	$!?L0345					;[INF] 3, 3
+?L0326:
+	cmp	!_D_RxWtTemSetVal,#01H	; 1 			;[INF] 4, 1
+	skz							;[INF] 2, 1
+	br	$!?L0345					;[INF] 3, 3
+??bbB6_SelfCleanning_Before:
+; line   549
+$DGL	0,432
+	movw	ax,!_D_WtSetTemp				;[INF] 3, 1
+	subw	ax,#032H	; 50 				;[INF] 3, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,!_D_T_TempSensor+2				;[INF] 3, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	skc							;[INF] 2, 1
+	br	$!?L0344					;[INF] 3, 3
+??bbB7_SelfCleanning_Before:
+; line   550
+$DGL	0,433
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.2,$?L0346					;[INF] 3, 5
+??bbB8_SelfCleanning_Before:
+; line   551
+$DGL	0,434
+	cmp0	!_D_RxRearFvVal					;[INF] 3, 1
+	bnz	$?L0348						;[INF] 2, 4
+??bbB9_SelfCleanning_Before:
+; line   552
+$DGL	0,435
+	movw	_@RTARG0,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03ECCH	; 16076 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebB9_SelfCleanning_Before:
+; line   553
+$DGL	0,436
+	br	$?L0349						;[INF] 2, 3
+?L0348:
+??bbBA_SelfCleanning_Before:
+; line   554
+$DGL	0,437
+	movw	_@RTARG0,#0999AH	; -26214 		;[INF] 4, 1
+	movw	_@RTARG2,#03E99H	; 16025 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebBA_SelfCleanning_Before:
+; line   555
+?L0349:
+??ebB8_SelfCleanning_Before:
+; line   556
+$DGL	0,439
+	br	$!?L0357					;[INF] 3, 3
+?L0346:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.4,$?L0350					;[INF] 3, 5
+??bbBB_SelfCleanning_Before:
+; line   557
+$DGL	0,440
+	cmp0	!_D_RxFrontFvVal				;[INF] 3, 1
+	bnz	$?L0352						;[INF] 2, 4
+??bbBC_SelfCleanning_Before:
+; line   558
+$DGL	0,441
+	movw	_@RTARG0,#03333H	; 13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03EB3H	; 16051 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebBC_SelfCleanning_Before:
+; line   559
+$DGL	0,442
+	br	$?L0345						;[INF] 2, 3
+?L0352:
+??bbBD_SelfCleanning_Before:
+; line   560
+$DGL	0,443
+	movw	_@RTARG0,#0999AH	; -26214 		;[INF] 4, 1
+	movw	_@RTARG2,#03E99H	; 16025 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebBD_SelfCleanning_Before:
+; line   561
+??ebBB_SelfCleanning_Before:
+; line   562
+$DGL	0,445
+	br	$?L0345						;[INF] 2, 3
+?L0350:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.5,$?L0345					;[INF] 3, 5
+??bbBE_SelfCleanning_Before:
+; line   563
+$DGL	0,446
+	cmp0	!_D_RxWideRearFvVal				;[INF] 3, 1
+	bnz	$?L0356						;[INF] 2, 4
+??bbBF_SelfCleanning_Before:
+; line   564
+$DGL	0,447
+	movw	_@RTARG0,#03333H	; 13107 		;[INF] 4, 1
+	movw	_@RTARG2,#03EB3H	; 16051 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebBF_SelfCleanning_Before:
+; line   565
+$DGL	0,448
+	br	$?L0345						;[INF] 2, 3
+?L0356:
+??bbC0_SelfCleanning_Before:
+; line   566
+$DGL	0,449
+	movw	_@RTARG0,#0999AH	; -26214 		;[INF] 4, 1
+	movw	_@RTARG2,#03E99H	; 16025 		;[INF] 4, 1
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+??ebC0_SelfCleanning_Before:
+; line   567
+?L0357:
+??ebBE_SelfCleanning_Before:
+; line   568
+??bbC1_SelfCleanning_Before:
+??ebC1_SelfCleanning_Before:
+??ebB7_SelfCleanning_Before:
+; line   570
+$DGL	0,453
+	br	$?L0345						;[INF] 2, 3
+?L0344:
+??bbC2_SelfCleanning_Before:
+; line   571
+$DGL	0,454
+	call	!!_PIDControl_OFF				;[INF] 4, 3
+??ebC2_SelfCleanning_Before:
+; line   572
+?L0345:
+??ebB6_SelfCleanning_Before:
+; line   574
+??bbC3_SelfCleanning_Before:
+??ebC3_SelfCleanning_Before:
+??eb9B_SelfCleanning_Before:
+; line   575
+; line   578
+$DGL	0,461
+	movw	ax,!_Kp_Term					;[INF] 3, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	ax,!_Kp_Term+2					;[INF] 3, 1
+	movw	_@RTARG2,ax					;[INF] 2, 1
+	movw	_@RTARG4,#00H	; 0 				;[INF] 4, 1
+	movw	ax,#042C8H	; 17096 			;[INF] 3, 1
+	call	!@@fcmp						;[INF] 3, 3
+	bc	$?L0358						;[INF] 2, 4
+??bbC4_SelfCleanning_Before:
+; line   579
+$DGL	0,462
+	clrw	ax						;[INF] 1, 1
+	movw	bc,#042C8H	; 17096 			;[INF] 3, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+	xchw	ax,bc						;[INF] 1, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+??ebC4_SelfCleanning_Before:
+; line   580
+?L0358:
+; line   581
+$DGL	0,464
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,ax					;[INF] 2, 1
+	movw	ax,!_Kp_Term					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Kp_Term+2					;[INF] 3, 1
+	call	!@@fcmp						;[INF] 3, 3
+	bc	$?L0360						;[INF] 2, 4
+??bbC5_SelfCleanning_Before:
+; line   582
+$DGL	0,465
+	clrw	ax						;[INF] 1, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	!_Kp_Term,ax					;[INF] 3, 1
+	xchw	ax,bc						;[INF] 1, 1
+	movw	!_Kp_Term+2,ax					;[INF] 3, 1
+??ebC5_SelfCleanning_Before:
+; line   583
+?L0360:
+; line   585
+$DGL	0,468
+	movw	ax,!_Error					;[INF] 3, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	ax,!_Error+2					;[INF] 3, 1
+	movw	_@RTARG2,ax					;[INF] 2, 1
+	movw	_@RTARG4,#0CCCDH	; -13107 		;[INF] 4, 1
+	movw	ax,#03DCCH	; 15820 			;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fadd						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_I_Error+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_I_Error,ax					;[INF] 3, 1
+; line   586
+$DGL	0,469
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	movw	_@RTARG2,ax					;[INF] 2, 1
+	movw	_@RTARG4,#00H	; 0 				;[INF] 4, 1
+	movw	ax,#04120H	; 16672 			;[INF] 3, 1
+	call	!@@fcmp						;[INF] 3, 3
+	bc	$?L0362						;[INF] 2, 4
+??bbC6_SelfCleanning_Before:
+; line   587
+$DGL	0,470
+	clrw	ax						;[INF] 1, 1
+	movw	bc,#04120H	; 16672 			;[INF] 3, 1
+	movw	!_I_Error,ax					;[INF] 3, 1
+	xchw	ax,bc						;[INF] 1, 1
+	movw	!_I_Error+2,ax					;[INF] 3, 1
+??ebC6_SelfCleanning_Before:
+; line   588
+?L0362:
+; line   590
+$DGL	0,473
+	clrw	ax						;[INF] 1, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	_@RTARG2,ax					;[INF] 2, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fcmp						;[INF] 3, 3
+	bc	$?L0364						;[INF] 2, 4
+??bbC7_SelfCleanning_Before:
+; line   591
+$DGL	0,474
+	clrw	ax						;[INF] 1, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	!_I_Error,ax					;[INF] 3, 1
+	xchw	ax,bc						;[INF] 1, 1
+	movw	!_I_Error+2,ax					;[INF] 3, 1
+??ebC7_SelfCleanning_Before:
+; line   592
+?L0364:
+; line   594
+$DGL	0,477
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	clrw	bc						;[INF] 1, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	sknc							;[INF] 2, 1
+	br	$!?L0366					;[INF] 3, 3
+	movw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	cmpw	ax,#0C9H	; 201 				;[INF] 3, 1
+	skc							;[INF] 2, 1
+	br	$!?L0366					;[INF] 3, 3
+??bbC8_SelfCleanning_Before:
+; line   597
+$DGL	0,480
+	cmp	!_D_RxWtTemSetVal,#03H	; 3 			;[INF] 4, 1
+	skz							;[INF] 2, 1
+	br	$!?L0368					;[INF] 3, 3
+??bbC9_SelfCleanning_Before:
+; line   598
+$DGL	0,481
+	movw	ax,!_D_WtSetTemp				;[INF] 3, 1
+	subw	ax,#032H	; 50 				;[INF] 3, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,!_D_T_TempSensor+2				;[INF] 3, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	skc							;[INF] 2, 1
+	br	$!?L0370					;[INF] 3, 3
+??bbCA_SelfCleanning_Before:
+; line   599
+$DGL	0,482
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$$+6					;[INF] 3, 5
+	br	$!?L0372					;[INF] 3, 3
+??bbCB_SelfCleanning_Before:
+; line   600
+$DGL	0,483
+	cmp	!_D_RxRearFvVal,#04H	; 4 			;[INF] 4, 1
+	bnz	$?L0374						;[INF] 2, 4
+??bbCC_SelfCleanning_Before:
+; line   601
+$DGL	0,484
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03D23H	; 15651 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebCC_SelfCleanning_Before:
+; line   602
+$DGL	0,485
+	br	$!?L0382					;[INF] 3, 3
+?L0374:
+	cmp	!_D_RxRearFvVal,#03H	; 3 			;[INF] 4, 1
+	bnz	$?L0376						;[INF] 2, 4
+??bbCD_SelfCleanning_Before:
+; line   603
+$DGL	0,486
+	movw	_@RTARG0,#0A5E3H	; -23069 		;[INF] 4, 1
+	movw	_@RTARG2,#03D1BH	; 15643 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebCD_SelfCleanning_Before:
+; line   604
+$DGL	0,487
+	br	$?L0382						;[INF] 2, 3
+?L0376:
+	cmp	!_D_RxRearFvVal,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0378						;[INF] 2, 4
+??bbCE_SelfCleanning_Before:
+; line   605
+$DGL	0,488
+	movw	_@RTARG0,#02B02H	; 11010 		;[INF] 4, 1
+	movw	_@RTARG2,#03D07H	; 15623 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebCE_SelfCleanning_Before:
+; line   606
+$DGL	0,489
+	br	$?L0382						;[INF] 2, 3
+?L0378:
+	cmp	!_D_RxRearFvVal,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0380						;[INF] 2, 4
+??bbCF_SelfCleanning_Before:
+; line   607
+$DGL	0,490
+	movw	_@RTARG0,#02B02H	; 11010 		;[INF] 4, 1
+	movw	_@RTARG2,#03D07H	; 15623 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebCF_SelfCleanning_Before:
+; line   608
+$DGL	0,491
+	br	$?L0382						;[INF] 2, 3
+?L0380:
+	cmp0	!_D_RxRearFvVal					;[INF] 3, 1
+	bnz	$?L0382						;[INF] 2, 4
+??bbD0_SelfCleanning_Before:
+; line   609
+$DGL	0,492
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03C75H	; 15477 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebD0_SelfCleanning_Before:
+; line   610
+?L0382:
+??bbD1_SelfCleanning_Before:
+??ebD1_SelfCleanning_Before:
+??ebCB_SelfCleanning_Before:
+; line   611
+$DGL	0,494
+	br	$!?L0406					;[INF] 3, 3
+?L0372:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.4,$$+6					;[INF] 3, 5
+	br	$!?L0384					;[INF] 3, 3
+??bbD2_SelfCleanning_Before:
+; line   612
+$DGL	0,495
+	cmp	!_D_RxFrontFvVal,#04H	; 4 			;[INF] 4, 1
+	bnz	$?L0386						;[INF] 2, 4
+??bbD3_SelfCleanning_Before:
+; line   613
+$DGL	0,496
+	movw	_@RTARG0,#020C5H	; 8389 			;[INF] 4, 1
+	movw	_@RTARG2,#03D30H	; 15664 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebD3_SelfCleanning_Before:
+; line   614
+$DGL	0,497
+	br	$!?L0394					;[INF] 3, 3
+?L0386:
+	cmp	!_D_RxFrontFvVal,#03H	; 3 			;[INF] 4, 1
+	bnz	$?L0388						;[INF] 2, 4
+??bbD4_SelfCleanning_Before:
+; line   615
+$DGL	0,498
+	movw	_@RTARG0,#020C5H	; 8389 			;[INF] 4, 1
+	movw	_@RTARG2,#03D30H	; 15664 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebD4_SelfCleanning_Before:
+; line   616
+$DGL	0,499
+	br	$?L0394						;[INF] 2, 3
+?L0388:
+	cmp	!_D_RxFrontFvVal,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0390						;[INF] 2, 4
+??bbD5_SelfCleanning_Before:
+; line   617
+$DGL	0,500
+	movw	_@RTARG0,#0A5E3H	; -23069 		;[INF] 4, 1
+	movw	_@RTARG2,#03D1BH	; 15643 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebD5_SelfCleanning_Before:
+; line   618
+$DGL	0,501
+	br	$?L0394						;[INF] 2, 3
+?L0390:
+	cmp	!_D_RxFrontFvVal,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0392						;[INF] 2, 4
+??bbD6_SelfCleanning_Before:
+; line   619
+$DGL	0,502
+	movw	_@RTARG0,#02B02H	; 11010 		;[INF] 4, 1
+	movw	_@RTARG2,#03D07H	; 15623 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebD6_SelfCleanning_Before:
+; line   620
+$DGL	0,503
+	br	$?L0394						;[INF] 2, 3
+?L0392:
+	cmp0	!_D_RxFrontFvVal				;[INF] 3, 1
+	bnz	$?L0394						;[INF] 2, 4
+??bbD7_SelfCleanning_Before:
+; line   621
+$DGL	0,504
+	movw	_@RTARG0,#02B02H	; 11010 		;[INF] 4, 1
+	movw	_@RTARG2,#03D07H	; 15623 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebD7_SelfCleanning_Before:
+; line   622
+?L0394:
+??bbD8_SelfCleanning_Before:
+??ebD8_SelfCleanning_Before:
+??ebD2_SelfCleanning_Before:
+; line   623
+$DGL	0,506
+	br	$!?L0406					;[INF] 3, 3
+?L0384:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.5,$$+6					;[INF] 3, 5
+	br	$!?L0406					;[INF] 3, 3
+??bbD9_SelfCleanning_Before:
+; line   624
+$DGL	0,507
+	cmp	!_D_RxWideRearFvVal,#04H	; 4 		;[INF] 4, 1
+	bnz	$?L0398						;[INF] 2, 4
+??bbDA_SelfCleanning_Before:
+; line   625
+$DGL	0,508
+	movw	_@RTARG0,#047AEH	; 18350 		;[INF] 4, 1
+	movw	_@RTARG2,#03D61H	; 15713 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebDA_SelfCleanning_Before:
+; line   626
+$DGL	0,509
+	br	$!?L0406					;[INF] 3, 3
+?L0398:
+	cmp	!_D_RxWideRearFvVal,#03H	; 3 		;[INF] 4, 1
+	bnz	$?L0400						;[INF] 2, 4
+??bbDB_SelfCleanning_Before:
+; line   627
+$DGL	0,510
+	movw	_@RTARG0,#09BA6H	; -25690 		;[INF] 4, 1
+	movw	_@RTARG2,#03D44H	; 15684 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebDB_SelfCleanning_Before:
+; line   628
+$DGL	0,511
+	br	$?L0371						;[INF] 2, 3
+?L0400:
+	cmp	!_D_RxWideRearFvVal,#02H	; 2 		;[INF] 4, 1
+	bnz	$?L0402						;[INF] 2, 4
+??bbDC_SelfCleanning_Before:
+; line   629
+$DGL	0,512
+	movw	_@RTARG0,#03958H	; 14680 		;[INF] 4, 1
+	movw	_@RTARG2,#03D34H	; 15668 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebDC_SelfCleanning_Before:
+; line   630
+$DGL	0,513
+	br	$?L0371						;[INF] 2, 3
+?L0402:
+	cmp	!_D_RxWideRearFvVal,#01H	; 1 		;[INF] 4, 1
+	bnz	$?L0404						;[INF] 2, 4
+??bbDD_SelfCleanning_Before:
+; line   631
+$DGL	0,514
+	movw	_@RTARG0,#0A5E3H	; -23069 		;[INF] 4, 1
+	movw	_@RTARG2,#03D1BH	; 15643 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebDD_SelfCleanning_Before:
+; line   632
+$DGL	0,515
+	br	$?L0371						;[INF] 2, 3
+?L0404:
+	cmp0	!_D_RxWideRearFvVal				;[INF] 3, 1
+	bnz	$?L0371						;[INF] 2, 4
+??bbDE_SelfCleanning_Before:
+; line   633
+$DGL	0,516
+	movw	_@RTARG0,#02B02H	; 11010 		;[INF] 4, 1
+	movw	_@RTARG2,#03D07H	; 15623 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebDE_SelfCleanning_Before:
+; line   634
+?L0406:
+??bbDF_SelfCleanning_Before:
+??ebDF_SelfCleanning_Before:
+??ebD9_SelfCleanning_Before:
+; line   635
+??ebCA_SelfCleanning_Before:
+; line   637
+$DGL	0,520
+	br	$?L0371						;[INF] 2, 3
+?L0370:
+??bbE0_SelfCleanning_Before:
+; line   638
+$DGL	0,521
+	call	!!_PIDControl_OFF				;[INF] 4, 3
+??ebE0_SelfCleanning_Before:
+; line   639
+?L0371:
+??ebC9_SelfCleanning_Before:
+; line   643
+$DGL	0,526
+	br	$!?L0411					;[INF] 3, 3
+?L0368:
+	cmp	!_D_RxWtTemSetVal,#02H	; 2 			;[INF] 4, 1
+	skz							;[INF] 2, 1
+	br	$!?L0411					;[INF] 3, 3
+??bbE1_SelfCleanning_Before:
+; line   644
+$DGL	0,527
+	movw	ax,!_D_WtSetTemp				;[INF] 3, 1
+	subw	ax,#032H	; 50 				;[INF] 3, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,!_D_T_TempSensor+2				;[INF] 3, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	skc							;[INF] 2, 1
+	br	$!?L0410					;[INF] 3, 3
+??bbE2_SelfCleanning_Before:
+; line   645
+$DGL	0,528
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$$+6					;[INF] 3, 5
+	br	$!?L0412					;[INF] 3, 3
+??bbE3_SelfCleanning_Before:
+; line   646
+$DGL	0,529
+	cmp	!_D_RxRearFvVal,#04H	; 4 			;[INF] 4, 1
+	bnz	$?L0414						;[INF] 2, 4
+??bbE4_SelfCleanning_Before:
+; line   647
+$DGL	0,530
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebE4_SelfCleanning_Before:
+; line   648
+$DGL	0,531
+	br	$!?L0422					;[INF] 3, 3
+?L0414:
+	cmp	!_D_RxRearFvVal,#03H	; 3 			;[INF] 4, 1
+	bnz	$?L0416						;[INF] 2, 4
+??bbE5_SelfCleanning_Before:
+; line   649
+$DGL	0,532
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebE5_SelfCleanning_Before:
+; line   650
+$DGL	0,533
+	br	$?L0422						;[INF] 2, 3
+?L0416:
+	cmp	!_D_RxRearFvVal,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0418						;[INF] 2, 4
+??bbE6_SelfCleanning_Before:
+; line   651
+$DGL	0,534
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebE6_SelfCleanning_Before:
+; line   652
+$DGL	0,535
+	br	$?L0422						;[INF] 2, 3
+?L0418:
+	cmp	!_D_RxRearFvVal,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0420						;[INF] 2, 4
+??bbE7_SelfCleanning_Before:
+; line   653
+$DGL	0,536
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebE7_SelfCleanning_Before:
+; line   654
+$DGL	0,537
+	br	$?L0422						;[INF] 2, 3
+?L0420:
+	cmp0	!_D_RxRearFvVal					;[INF] 3, 1
+	bnz	$?L0422						;[INF] 2, 4
+??bbE8_SelfCleanning_Before:
+; line   655
+$DGL	0,538
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebE8_SelfCleanning_Before:
+; line   656
+?L0422:
+??bbE9_SelfCleanning_Before:
+??ebE9_SelfCleanning_Before:
+??ebE3_SelfCleanning_Before:
+; line   657
+$DGL	0,540
+	br	$!?L0446					;[INF] 3, 3
+?L0412:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.4,$$+6					;[INF] 3, 5
+	br	$!?L0424					;[INF] 3, 3
+??bbEA_SelfCleanning_Before:
+; line   658
+$DGL	0,541
+	cmp	!_D_RxFrontFvVal,#04H	; 4 			;[INF] 4, 1
+	bnz	$?L0426						;[INF] 2, 4
+??bbEB_SelfCleanning_Before:
+; line   659
+$DGL	0,542
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebEB_SelfCleanning_Before:
+; line   660
+$DGL	0,543
+	br	$!?L0434					;[INF] 3, 3
+?L0426:
+	cmp	!_D_RxFrontFvVal,#03H	; 3 			;[INF] 4, 1
+	bnz	$?L0428						;[INF] 2, 4
+??bbEC_SelfCleanning_Before:
+; line   661
+$DGL	0,544
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebEC_SelfCleanning_Before:
+; line   662
+$DGL	0,545
+	br	$?L0434						;[INF] 2, 3
+?L0428:
+	cmp	!_D_RxFrontFvVal,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0430						;[INF] 2, 4
+??bbED_SelfCleanning_Before:
+; line   663
+$DGL	0,546
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebED_SelfCleanning_Before:
+; line   664
+$DGL	0,547
+	br	$?L0434						;[INF] 2, 3
+?L0430:
+	cmp	!_D_RxFrontFvVal,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0432						;[INF] 2, 4
+??bbEE_SelfCleanning_Before:
+; line   665
+$DGL	0,548
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebEE_SelfCleanning_Before:
+; line   666
+$DGL	0,549
+	br	$?L0434						;[INF] 2, 3
+?L0432:
+	cmp0	!_D_RxFrontFvVal				;[INF] 3, 1
+	bnz	$?L0434						;[INF] 2, 4
+??bbEF_SelfCleanning_Before:
+; line   667
+$DGL	0,550
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebEF_SelfCleanning_Before:
+; line   668
+?L0434:
+??bbF0_SelfCleanning_Before:
+??ebF0_SelfCleanning_Before:
+??ebEA_SelfCleanning_Before:
+; line   669
+$DGL	0,552
+	br	$!?L0446					;[INF] 3, 3
+?L0424:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.5,$$+6					;[INF] 3, 5
+	br	$!?L0446					;[INF] 3, 3
+??bbF1_SelfCleanning_Before:
+; line   670
+$DGL	0,553
+	cmp	!_D_RxWideRearFvVal,#04H	; 4 		;[INF] 4, 1
+	bnz	$?L0438						;[INF] 2, 4
+??bbF2_SelfCleanning_Before:
+; line   671
+$DGL	0,554
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebF2_SelfCleanning_Before:
+; line   672
+$DGL	0,555
+	br	$!?L0446					;[INF] 3, 3
+?L0438:
+	cmp	!_D_RxWideRearFvVal,#03H	; 3 		;[INF] 4, 1
+	bnz	$?L0440						;[INF] 2, 4
+??bbF3_SelfCleanning_Before:
+; line   673
+$DGL	0,556
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebF3_SelfCleanning_Before:
+; line   674
+$DGL	0,557
+	br	$?L0411						;[INF] 2, 3
+?L0440:
+	cmp	!_D_RxWideRearFvVal,#02H	; 2 		;[INF] 4, 1
+	bnz	$?L0442						;[INF] 2, 4
+??bbF4_SelfCleanning_Before:
+; line   675
+$DGL	0,558
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebF4_SelfCleanning_Before:
+; line   676
+$DGL	0,559
+	br	$?L0411						;[INF] 2, 3
+?L0442:
+	cmp	!_D_RxWideRearFvVal,#01H	; 1 		;[INF] 4, 1
+	bnz	$?L0444						;[INF] 2, 4
+??bbF5_SelfCleanning_Before:
+; line   677
+$DGL	0,560
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebF5_SelfCleanning_Before:
+; line   678
+$DGL	0,561
+	br	$?L0411						;[INF] 2, 3
+?L0444:
+	cmp0	!_D_RxWideRearFvVal				;[INF] 3, 1
+	bnz	$?L0411						;[INF] 2, 4
+??bbF6_SelfCleanning_Before:
+; line   679
+$DGL	0,562
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03CF5H	; 15605 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebF6_SelfCleanning_Before:
+; line   680
+?L0446:
+??bbF7_SelfCleanning_Before:
+??ebF7_SelfCleanning_Before:
+??ebF1_SelfCleanning_Before:
+; line   681
+??ebE2_SelfCleanning_Before:
+; line   683
+$DGL	0,566
+	br	$?L0411						;[INF] 2, 3
+?L0410:
+??bbF8_SelfCleanning_Before:
+; line   684
+$DGL	0,567
+	call	!!_PIDControl_OFF				;[INF] 4, 3
+??ebF8_SelfCleanning_Before:
+; line   685
+?L0411:
+??ebE1_SelfCleanning_Before:
+; line   686
+; line   689
+$DGL	0,572
+	cmp	!_D_RxWtTemSetVal,#01H	; 1 			;[INF] 4, 1
+	skz							;[INF] 2, 1
+	br	$!?L0451					;[INF] 3, 3
+??bbF9_SelfCleanning_Before:
+; line   690
+$DGL	0,573
+	movw	ax,!_D_WtSetTemp				;[INF] 3, 1
+	subw	ax,#032H	; 50 				;[INF] 3, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,!_D_T_TempSensor+2				;[INF] 3, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	skc							;[INF] 2, 1
+	br	$!?L0450					;[INF] 3, 3
+??bbFA_SelfCleanning_Before:
+; line   691
+$DGL	0,574
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$$+6					;[INF] 3, 5
+	br	$!?L0452					;[INF] 3, 3
+??bbFB_SelfCleanning_Before:
+; line   692
+$DGL	0,575
+	cmp	!_D_RxRearFvVal,#04H	; 4 			;[INF] 4, 1
+	bnz	$?L0454						;[INF] 2, 4
+??bbFC_SelfCleanning_Before:
+; line   693
+$DGL	0,576
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03C23H	; 15395 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebFC_SelfCleanning_Before:
+; line   694
+$DGL	0,577
+	br	$!?L0462					;[INF] 3, 3
+?L0454:
+	cmp	!_D_RxRearFvVal,#03H	; 3 			;[INF] 4, 1
+	bnz	$?L0456						;[INF] 2, 4
+??bbFD_SelfCleanning_Before:
+; line   695
+$DGL	0,578
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03C23H	; 15395 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebFD_SelfCleanning_Before:
+; line   696
+$DGL	0,579
+	br	$?L0462						;[INF] 2, 3
+?L0456:
+	cmp	!_D_RxRearFvVal,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0458						;[INF] 2, 4
+??bbFE_SelfCleanning_Before:
+; line   697
+$DGL	0,580
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03C23H	; 15395 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebFE_SelfCleanning_Before:
+; line   698
+$DGL	0,581
+	br	$?L0462						;[INF] 2, 3
+?L0458:
+	cmp	!_D_RxRearFvVal,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0460						;[INF] 2, 4
+??bbFF_SelfCleanning_Before:
+; line   699
+$DGL	0,582
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03C23H	; 15395 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??ebFF_SelfCleanning_Before:
+; line   700
+$DGL	0,583
+	br	$?L0462						;[INF] 2, 3
+?L0460:
+	cmp0	!_D_RxRearFvVal					;[INF] 3, 1
+	bnz	$?L0462						;[INF] 2, 4
+??bb100_SelfCleanning_Before:
+; line   701
+$DGL	0,584
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03C23H	; 15395 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??eb100_SelfCleanning_Before:
+; line   702
+?L0462:
+??bb101_SelfCleanning_Before:
+??eb101_SelfCleanning_Before:
+??ebFB_SelfCleanning_Before:
+; line   703
+$DGL	0,586
+	br	$!?L0486					;[INF] 3, 3
+?L0452:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.4,$$+6					;[INF] 3, 5
+	br	$!?L0464					;[INF] 3, 3
+??bb102_SelfCleanning_Before:
+; line   704
+$DGL	0,587
+	cmp	!_D_RxFrontFvVal,#04H	; 4 			;[INF] 4, 1
+	bnz	$?L0466						;[INF] 2, 4
+??bb103_SelfCleanning_Before:
+; line   705
+$DGL	0,588
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03C23H	; 15395 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??eb103_SelfCleanning_Before:
+; line   706
+$DGL	0,589
+	br	$!?L0474					;[INF] 3, 3
+?L0466:
+	cmp	!_D_RxFrontFvVal,#03H	; 3 			;[INF] 4, 1
+	bnz	$?L0468						;[INF] 2, 4
+??bb104_SelfCleanning_Before:
+; line   707
+$DGL	0,590
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03C23H	; 15395 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??eb104_SelfCleanning_Before:
+; line   708
+$DGL	0,591
+	br	$?L0474						;[INF] 2, 3
+?L0468:
+	cmp	!_D_RxFrontFvVal,#02H	; 2 			;[INF] 4, 1
+	bnz	$?L0470						;[INF] 2, 4
+??bb105_SelfCleanning_Before:
+; line   709
+$DGL	0,592
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03C23H	; 15395 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??eb105_SelfCleanning_Before:
+; line   710
+$DGL	0,593
+	br	$?L0474						;[INF] 2, 3
+?L0470:
+	cmp	!_D_RxFrontFvVal,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0472						;[INF] 2, 4
+??bb106_SelfCleanning_Before:
+; line   711
+$DGL	0,594
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03C23H	; 15395 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??eb106_SelfCleanning_Before:
+; line   712
+$DGL	0,595
+	br	$?L0474						;[INF] 2, 3
+?L0472:
+	cmp0	!_D_RxFrontFvVal				;[INF] 3, 1
+	bnz	$?L0474						;[INF] 2, 4
+??bb107_SelfCleanning_Before:
+; line   713
+$DGL	0,596
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03C23H	; 15395 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??eb107_SelfCleanning_Before:
+; line   714
+?L0474:
+??bb108_SelfCleanning_Before:
+??eb108_SelfCleanning_Before:
+??eb102_SelfCleanning_Before:
+; line   715
+$DGL	0,598
+	br	$!?L0486					;[INF] 3, 3
+?L0464:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.5,$$+6					;[INF] 3, 5
+	br	$!?L0486					;[INF] 3, 3
+??bb109_SelfCleanning_Before:
+; line   716
+$DGL	0,599
+	cmp	!_D_RxWideRearFvVal,#04H	; 4 		;[INF] 4, 1
+	bnz	$?L0478						;[INF] 2, 4
+??bb10A_SelfCleanning_Before:
+; line   717
+$DGL	0,600
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03C75H	; 15477 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??eb10A_SelfCleanning_Before:
+; line   718
+$DGL	0,601
+	br	$!?L0486					;[INF] 3, 3
+?L0478:
+	cmp	!_D_RxWideRearFvVal,#03H	; 3 		;[INF] 4, 1
+	bnz	$?L0480						;[INF] 2, 4
+??bb10B_SelfCleanning_Before:
+; line   719
+$DGL	0,602
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03C75H	; 15477 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??eb10B_SelfCleanning_Before:
+; line   720
+$DGL	0,603
+	br	$?L0486						;[INF] 2, 3
+?L0480:
+	cmp	!_D_RxWideRearFvVal,#02H	; 2 		;[INF] 4, 1
+	bnz	$?L0482						;[INF] 2, 4
+??bb10C_SelfCleanning_Before:
+; line   721
+$DGL	0,604
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03C75H	; 15477 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??eb10C_SelfCleanning_Before:
+; line   722
+$DGL	0,605
+	br	$?L0367						;[INF] 2, 3
+?L0482:
+	cmp	!_D_RxWideRearFvVal,#01H	; 1 		;[INF] 4, 1
+	bnz	$?L0484						;[INF] 2, 4
+??bb10D_SelfCleanning_Before:
+; line   723
+$DGL	0,606
+	movw	_@RTARG0,#0C28FH	; -15729 		;[INF] 4, 1
+	movw	_@RTARG2,#03C75H	; 15477 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??eb10D_SelfCleanning_Before:
+; line   724
+$DGL	0,607
+	br	$?L0367						;[INF] 2, 3
+?L0484:
+	cmp0	!_D_RxWideRearFvVal				;[INF] 3, 1
+	bnz	$?L0367						;[INF] 2, 4
+??bb10E_SelfCleanning_Before:
+; line   725
+$DGL	0,608
+	movw	_@RTARG0,#0D70AH	; -10486 		;[INF] 4, 1
+	movw	_@RTARG2,#03C23H	; 15395 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??eb10E_SelfCleanning_Before:
+; line   726
+?L0486:
+??bb10F_SelfCleanning_Before:
+??eb10F_SelfCleanning_Before:
+??eb109_SelfCleanning_Before:
+; line   727
+??ebFA_SelfCleanning_Before:
+; line   729
+$DGL	0,612
+	br	$?L0367						;[INF] 2, 3
+?L0450:
+??bb110_SelfCleanning_Before:
+; line   730
+$DGL	0,613
+	call	!!_PIDControl_OFF				;[INF] 4, 3
+??eb110_SelfCleanning_Before:
+; line   731
+?L0451:
+??ebF9_SelfCleanning_Before:
+; line   732
+??bb111_SelfCleanning_Before:
+??eb111_SelfCleanning_Before:
+??ebC8_SelfCleanning_Before:
+; line   735
+$DGL	0,618
+	br	$?L0367						;[INF] 2, 3
+?L0366:
+??bb112_SelfCleanning_Before:
+; line   736
+$DGL	0,619
+	movw	_@RTARG0,#0FDF4H	; -524 			;[INF] 4, 1
+	movw	_@RTARG2,#03CD4H	; 15572 		;[INF] 4, 1
+	movw	ax,!_I_Error					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_I_Error+2					;[INF] 3, 1
+	call	!@@fmul						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_Ki_Term+2,ax					;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_Ki_Term,ax					;[INF] 3, 1
+??eb112_SelfCleanning_Before:
+; line   737
+?L0367:
+; line   739
+$DGL	0,622
+	movw	ax,!_Kp_Term					;[INF] 3, 1
+	movw	_@RTARG0,ax					;[INF] 2, 1
+	movw	ax,!_Kp_Term+2					;[INF] 3, 1
+	movw	_@RTARG2,ax					;[INF] 2, 1
+	movw	ax,!_Ki_Term					;[INF] 3, 1
+	movw	_@RTARG4,ax					;[INF] 2, 1
+	movw	ax,!_Ki_Term+2					;[INF] 3, 1
+	call	!@@fadd						;[INF] 3, 3
+	movw	ax,_@RTARG2					;[INF] 2, 1
+	movw	!_PIDHeaterOut+2,ax				;[INF] 3, 1
+	movw	ax,_@RTARG0					;[INF] 2, 1
+	movw	!_PIDHeaterOut,ax				;[INF] 3, 1
+; line   740
+$DGL	0,623
+	movw	ax,#064H	; 100 				;[INF] 3, 1
+	movw	!_T_WtDeltaT_Self,ax				;[INF] 3, 1
+??eb50_SelfCleanning_Before:
+; line   741
+?L0186:
+??eb4D_SelfCleanning_Before:
+; line   743
+??eb4C_SelfCleanning_Before:
+; line   744
+$DGL	0,627
+	br	$?L0177						;[INF] 2, 3
+?L0176:
+??bb113_SelfCleanning_Before:
+; line   745
+$DGL	0,628
+	call	!!_PIDControl_OFF				;[INF] 4, 3
+??eb113_SelfCleanning_Before:
+; line   746
+?L0177:
+; line   748
+$DGL	0,631
+	cmp0	!_D_RxWtTemSetVal				;[INF] 3, 1
+	bnz	$?L0488						;[INF] 2, 4
+??bb114_SelfCleanning_Before:
+; line   749
+$DGL	0,632
+	clrw	ax						;[INF] 1, 1
+	cmpw	ax,!_T_OperTime					;[INF] 3, 1
+	bnz	$?L0492						;[INF] 2, 4
+??bb115_SelfCleanning_Before:
+; line   750
+$DGL	0,633
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+; line   751
+$DGL	0,634
+	movw	!_T_WtOverTempChk,ax				;[INF] 3, 1
+; line   752
+$DGL	0,635
+	mov	!_M_BeforeSelfcln,#04H	; 4 			;[INF] 4, 1
+??eb115_SelfCleanning_Before:
+; line   753
+??eb114_SelfCleanning_Before:
+; line   754
+$DGL	0,637
+	br	$?L0492						;[INF] 2, 3
+?L0488:
+	clrw	ax						;[INF] 1, 1
+	cmpw	ax,!_T_OperTime					;[INF] 3, 1
+	bnz	$?L0492						;[INF] 2, 4
+??bb116_SelfCleanning_Before:
+; line   755
+$DGL	0,638
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line   756
+$DGL	0,639
+	clr1	P14.1						;[INF] 3, 2
+; line   757
+$DGL	0,640
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+; line   758
+$DGL	0,641
+	call	!!_PIDControl_OFF				;[INF] 4, 3
+; line   759
+$DGL	0,642
+	movw	ax,#0FH	; 15 					;[INF] 3, 1
+	movw	!_T_WtOverTempChk,ax				;[INF] 3, 1
+; line   760
+$DGL	0,643
+	mov	!_M_BeforeSelfcln,#04H	; 4 			;[INF] 4, 1
+??eb116_SelfCleanning_Before:
+; line   761
+?L0492:
+??bb117_SelfCleanning_Before:
+??eb117_SelfCleanning_Before:
+; line   762
+$DGL	0,645
+	br	$!?L0035					;[INF] 3, 3
+; line   763
+?L0041:
+; line   765
+$DGL	0,648
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bf	a.0,$?L0496					;[INF] 3, 5
+??bb118_SelfCleanning_Before:
+; line   766
+$DGL	0,649
+	clrw	ax						;[INF] 1, 1
+	cmpw	ax,!_T_WtOverTempChk				;[INF] 3, 1
+	bz	$?L0498						;[INF] 2, 4
+	cmp0	!_D_RxWtTemSetVal				;[INF] 3, 1
+	bnz	$?L0496						;[INF] 2, 4
+?L0498:
+??bb119_SelfCleanning_Before:
+; line   768
+$DGL	0,651
+	clr1	!_F_NozzleCheck.0				;[INF] 4, 2
+; line   769
+$DGL	0,652
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line   770
+$DGL	0,653
+	clr1	P0.6						;[INF] 3, 2
+; line   771
+$DGL	0,654
+	mov	!_T_SolOffWait,#01EH	; 30 			;[INF] 4, 1
+; line   772
+$DGL	0,655
+	mov	!_M_BeforeSelfcln,#05H	; 5 			;[INF] 4, 1
+??eb119_SelfCleanning_Before:
+; line   773
+?L0496:
+??eb118_SelfCleanning_Before:
+; line   774
+; line   775
+$DGL	0,658
+	br	$!?L0035					;[INF] 3, 3
+; line   777
+?L0042:
+; line   778
+$DGL	0,661
+	movw	ax,!_DT_WtSetTemp+6				;[INF] 3, 1
+	cmpw	ax,!_D_T_TempSensor+4				;[INF] 3, 1
+	bc	$?L0501						;[INF] 2, 4
+	movw	ax,!_D_T_TempSensor+2				;[INF] 3, 1
+	cmpw	ax,#019BH	; 411 				;[INF] 3, 1
+	bc	$?L0499						;[INF] 2, 4
+?L0501:
+??bb11A_SelfCleanning_Before:
+; line   779
+$DGL	0,662
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0654H	; 1620 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0502						;[INF] 2, 4
+??bb11B_SelfCleanning_Before:
+; line   780
+$DGL	0,663
+	set1	P0.6						;[INF] 3, 2
+; line   781
+$DGL	0,664
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line   782
+$DGL	0,665
+	cmp0	!_T_BuzzerOnOff					;[INF] 3, 1
+	bnz	$?L0503						;[INF] 2, 4
+??bb11C_SelfCleanning_Before:
+; line   783
+$DGL	0,666
+	mov	!_T_BuzzerOnOff,#014H	; 20 			;[INF] 4, 1
+; line   784
+$DGL	0,667
+	oneb	!_ToneStep					;[INF] 3, 1
+??eb11C_SelfCleanning_Before:
+; line   785
+??eb11B_SelfCleanning_Before:
+; line   786
+$DGL	0,669
+	br	$?L0503						;[INF] 2, 3
+?L0502:
+??bb11D_SelfCleanning_Before:
+; line   787
+$DGL	0,670
+	mov	!_T_WtHighCutThrow,#01EH	; 30 		;[INF] 4, 1
+??eb11D_SelfCleanning_Before:
+; line   788
+?L0503:
+; line   790
+$DGL	0,673
+	cmp0	!_T_WtHighCutThrow				;[INF] 3, 1
+	bnz	$?L0508						;[INF] 2, 4
+??bb11E_SelfCleanning_Before:
+; line   791
+$DGL	0,674
+	clr1	P0.6						;[INF] 3, 2
+; line   792
+$DGL	0,675
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line   793
+$DGL	0,676
+	movw	!_B_KeyBackUp_2,ax				;[INF] 3, 1
+; line   794
+$DGL	0,677
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+; line   795
+$DGL	0,678
+	clrb	!_M_OPStep					;[INF] 3, 1
+??eb11E_SelfCleanning_Before:
+; line   796
+??eb11A_SelfCleanning_Before:
+; line   797
+$DGL	0,680
+	br	$?L0508						;[INF] 2, 3
+?L0499:
+??bb11F_SelfCleanning_Before:
+; line   798
+$DGL	0,681
+	cmp0	!_T_SolOffWait					;[INF] 3, 1
+	sknz							;[INF] 2, 1
+??bb120_SelfCleanning_Before:
+; line   799
+$DGL	0,682
+	mov	!_M_BeforeSelfcln,#011H	; 17 			;[INF] 4, 1
+??eb120_SelfCleanning_Before:
+; line   800
+?L0508:
+??eb11F_SelfCleanning_Before:
+; line   801
+; line   802
+$DGL	0,685
+	br	$!?L0035					;[INF] 3, 3
+; line   804
+?L0043:
+; line   805
+$DGL	0,688
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.5,$?L0510					;[INF] 3, 5
+??bb121_SelfCleanning_Before:
+; line   806
+$DGL	0,689
+	mov	!_M_BeforeSelfcln,#06H	; 6 			;[INF] 4, 1
+??eb121_SelfCleanning_Before:
+; line   807
+$DGL	0,690
+	br	$?L0512						;[INF] 2, 3
+?L0510:
+??bb122_SelfCleanning_Before:
+; line   808
+$DGL	0,691
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0654H	; 1620 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0512						;[INF] 2, 4
+??bb123_SelfCleanning_Before:
+; line   809
+$DGL	0,692
+	set1	P0.6						;[INF] 3, 2
+; line   810
+$DGL	0,693
+	set1	!_F_HeaterOper.0				;[INF] 4, 2
+; line   811
+$DGL	0,694
+	mov	!_M_BeforeSelfcln,#06H	; 6 			;[INF] 4, 1
+??eb123_SelfCleanning_Before:
+; line   812
+?L0512:
+??eb122_SelfCleanning_Before:
+; line   813
+; line   820
+$DGL	0,703
+	br	$!?L0035					;[INF] 3, 3
+; line   822
+?L0044:
+; line   823
+$DGL	0,706
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$?L0516					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1+1				;[INF] 3, 1
+	bf	a.7,$?L0514					;[INF] 3, 5
+?L0516:
+??bb124_SelfCleanning_Before:
+; line   824
+$DGL	0,707
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	a,!_D_RxRearNzVal				;[INF] 3, 1
+	inc	a						;[INF] 1, 1
+	clrb	x						;[INF] 1, 1
+	shrw	ax,7						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,_RearLocation[bc]				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb125_SelfCleanning_Before:
+; line   826
+$DGL	0,709
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb125_SelfCleanning_Before:
+; line   827
+?L0517:
+??eb124_SelfCleanning_Before:
+; line   828
+$DGL	0,711
+	br	$?L0529						;[INF] 2, 3
+?L0514:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.6,$?L0519					;[INF] 3, 5
+??bb126_SelfCleanning_Before:
+; line   829
+$DGL	0,712
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	a,!_D_RxKidsNzVal				;[INF] 3, 1
+	inc	a						;[INF] 1, 1
+	clrb	x						;[INF] 1, 1
+	shrw	ax,7						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,_RearLocation[bc]				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0529						;[INF] 2, 4
+??bb127_SelfCleanning_Before:
+; line   831
+$DGL	0,714
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb127_SelfCleanning_Before:
+; line   832
+??eb126_SelfCleanning_Before:
+; line   833
+$DGL	0,716
+	br	$?L0529						;[INF] 2, 3
+?L0519:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.5,$?L0523					;[INF] 3, 5
+??bb128_SelfCleanning_Before:
+; line   834
+$DGL	0,717
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	a,!_D_RxWideRearNzVal				;[INF] 3, 1
+	inc	a						;[INF] 1, 1
+	clrb	x						;[INF] 1, 1
+	shrw	ax,7						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,_WidRearLocation[bc]				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0529						;[INF] 2, 4
+??bb129_SelfCleanning_Before:
+; line   836
+$DGL	0,719
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb129_SelfCleanning_Before:
+; line   837
+??eb128_SelfCleanning_Before:
+; line   838
+$DGL	0,721
+	br	$?L0529						;[INF] 2, 3
+?L0523:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.4,$?L0529					;[INF] 3, 5
+??bb12A_SelfCleanning_Before:
+; line   839
+$DGL	0,722
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	a,!_D_RxFrontNzVal				;[INF] 3, 1
+	inc	a						;[INF] 1, 1
+	clrb	x						;[INF] 1, 1
+	shrw	ax,7						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,_FrontLocation[bc]				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb12B_SelfCleanning_Before:
+; line   841
+$DGL	0,724
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb12B_SelfCleanning_Before:
+; line   842
+?L0529:
+??eb12A_SelfCleanning_Before:
+; line   843
+??bb12C_SelfCleanning_Before:
+??eb12C_SelfCleanning_Before:
+; line   845
+$DGL	0,728
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bf	a.0,$?L0534					;[INF] 3, 5
+??bb12D_SelfCleanning_Before:
+; line   846
+$DGL	0,729
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.5,$?L0533					;[INF] 3, 5
+??bb12E_SelfCleanning_Before:
+; line   847
+$DGL	0,730
+	clr1	P0.6						;[INF] 3, 2
+; line   848
+$DGL	0,731
+	clrb	!_F_NozzleCheck					;[INF] 3, 1
+; line   849
+$DGL	0,732
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line   850
+$DGL	0,733
+	mov	!_M_BeforeSelfcln,#07H	; 7 			;[INF] 4, 1
+??eb12E_SelfCleanning_Before:
+; line   851
+$DGL	0,734
+	br	$?L0534						;[INF] 2, 3
+?L0533:
+??bb12F_SelfCleanning_Before:
+; line   852
+$DGL	0,735
+	clr1	P0.6						;[INF] 3, 2
+; line   853
+$DGL	0,736
+	clrb	!_F_NozzleCheck					;[INF] 3, 1
+; line   854
+$DGL	0,737
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line   855
+$DGL	0,738
+	mov	!_T_SolOffWait,#028H	; 40 			;[INF] 4, 1
+; line   856
+$DGL	0,739
+	mov	!_M_BeforeSelfcln,#066H	; 102 			;[INF] 4, 1
+??eb12F_SelfCleanning_Before:
+; line   857
+?L0534:
+??eb12D_SelfCleanning_Before:
+; line   865
+; line   866
+$DGL	0,749
+	br	$!?L0035					;[INF] 3, 3
+; line   868
+?L0045:
+; line   869
+$DGL	0,752
+	cmp0	!_T_SolOffWait					;[INF] 3, 1
+	sknz							;[INF] 2, 1
+??bb130_SelfCleanning_Before:
+; line   870
+$DGL	0,753
+	mov	!_M_BeforeSelfcln,#07H	; 7 			;[INF] 4, 1
+??eb130_SelfCleanning_Before:
+; line   871
+?L0535:
+; line   872
+$DGL	0,755
+	br	$!?L0035					;[INF] 3, 3
+; line   874
+?L0046:
+; line   875
+$DGL	0,758
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$?L0539					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1+1				;[INF] 3, 1
+	bt	a.7,$?L0539					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.6,$?L0537					;[INF] 3, 5
+?L0539:
+??bb131_SelfCleanning_Before:
+; line   876
+$DGL	0,759
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,!_DT_FVRLocation+2				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0548						;[INF] 2, 4
+??bb132_SelfCleanning_Before:
+; line   878
+$DGL	0,761
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb132_SelfCleanning_Before:
+; line   879
+??eb131_SelfCleanning_Before:
+; line   880
+$DGL	0,763
+	br	$?L0548						;[INF] 2, 3
+?L0537:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.5,$?L0542					;[INF] 3, 5
+??bb133_SelfCleanning_Before:
+; line   881
+$DGL	0,764
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,!_DT_FVWLocation+2				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0548						;[INF] 2, 4
+??bb134_SelfCleanning_Before:
+; line   883
+$DGL	0,766
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb134_SelfCleanning_Before:
+; line   884
+??eb133_SelfCleanning_Before:
+; line   885
+$DGL	0,768
+	br	$?L0548						;[INF] 2, 3
+?L0542:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.4,$?L0548					;[INF] 3, 5
+??bb135_SelfCleanning_Before:
+; line   886
+$DGL	0,769
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,!_DT_FVFLocation+2				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb136_SelfCleanning_Before:
+; line   888
+$DGL	0,771
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb136_SelfCleanning_Before:
+; line   889
+?L0548:
+??eb135_SelfCleanning_Before:
+; line   890
+??bb137_SelfCleanning_Before:
+??eb137_SelfCleanning_Before:
+; line   892
+$DGL	0,775
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bf	a.0,$?L0035					;[INF] 3, 5
+??bb138_SelfCleanning_Before:
+; line   893
+$DGL	0,776
+	clrb	!_BD_RxRearFvVal				;[INF] 3, 1
+; line   894
+$DGL	0,777
+	clrb	!_BD_RxKidsFvVal				;[INF] 3, 1
+; line   895
+$DGL	0,778
+	clrb	!_BD_RxWideRearFvVal				;[INF] 3, 1
+; line   896
+$DGL	0,779
+	clrb	!_BD_RxFrontFvVal				;[INF] 3, 1
+; line   897
+$DGL	0,780
+	oneb	!_F_SelfCleaning_END				;[INF] 3, 1
+; line   898
+$DGL	0,781
+	clr1	!_F_NozzleCheck.0				;[INF] 4, 2
+; line   899
+$DGL	0,782
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+; line   900
+$DGL	0,783
+	mov	[hl+7],#01H	; ret,1 			;[INF] 3, 1
+??eb138_SelfCleanning_Before:
+; line   901
+; line   902
+$DGL	0,785
+	br	$?L0035						;[INF] 2, 3
+; line   904
+?L0047:
+; line   905
+$DGL	0,788
+	clrb	!_F_NozzleCheck					;[INF] 3, 1
+; line   906
+$DGL	0,789
+	clr1	P0.6						;[INF] 3, 2
+; line   907
+$DGL	0,790
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line   908
+$DGL	0,791
+	clrw	ax						;[INF] 1, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line   909
+$DGL	0,792
+	clrb	!_M_SelClrStep_10				;[INF] 3, 1
+; line   910
+$DGL	0,793
+	clrb	!_M_OPStep					;[INF] 3, 1
+; line   911
+??eb00_SelfCleanning_Before:
+; line   912
+?L0035:
+; line   913
+$DGL	0,796
+	mov	a,[hl+7]	; ret 				;[INF] 2, 1
+	shrw	ax,8						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+; line   914
+; line   914
+$DGL	0,797
+??ef_SelfCleanning_Before:
+	addw	sp,#08H						;[INF] 2, 1
+	pop	hl						;[INF] 1, 1
+	ret							;[INF] 1, 6
+??ee_SelfCleanning_Before:
+; line   924
+_AfterSelfCln:
+$DGL	1,1497
+	push	hl						;[INF] 1, 1
+??bf_AfterSelfCln:
+; line   925
+$DGL	0,2
+	mov	l,#00H	; 0 					;[INF] 2, 1
+; line   927
+$DGL	0,4
+	mov	a,!_M_AfterSelfcln				;[INF] 3, 1
+	cmp0	a						;[INF] 1, 1
+	bz	$?L0555						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0557					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0558					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0559					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0560					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0561					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0562					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0563					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0564					;[INF] 3, 3
+	sub	a,#0A2H	; 162 					;[INF] 2, 1
+	bz	$?L0556						;[INF] 2, 4
+	br	$!?L0565					;[INF] 3, 3
+??bb00_AfterSelfCln:
+; line   928
+?L0555:
+; line   929
+$DGL	0,6
+	call	!!_PIDControl_OFF				;[INF] 4, 3
+; line   930
+$DGL	0,7
+	clrw	ax						;[INF] 1, 1
+	movw	!_WtValuebuf,ax					;[INF] 3, 1
+; line   931
+$DGL	0,8
+	clrb	!_F_SelfCleaning_END				;[INF] 3, 1
+; line   932
+$DGL	0,9
+	movw	!_T_NoHeatLimet,ax				;[INF] 3, 1
+; line   933
+$DGL	0,10
+	clrb	!_WaterHeaterCount				;[INF] 3, 1
+; line   934
+$DGL	0,11
+	movw	bc,ax						;[INF] 1, 1
+	movw	!_D_WaterHeaterOnTime,ax			;[INF] 3, 1
+	xchw	ax,bc						;[INF] 1, 1
+	movw	!_D_WaterHeaterOnTime+2,ax			;[INF] 3, 1
+; line   935
+$DGL	0,12
+	clrw	ax						;[INF] 1, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	!_D_WaterHeaterOut,ax				;[INF] 3, 1
+	xchw	ax,bc						;[INF] 1, 1
+	movw	!_D_WaterHeaterOut+2,ax				;[INF] 3, 1
+; line   936
+$DGL	0,13
+	mov	!_T_DryStopDelay,#03CH	; 60 			;[INF] 4, 1
+; line   937
+$DGL	0,14
+	clr1	!_OperFlag.1					;[INF] 4, 2
+; line   938
+$DGL	0,15
+	clr1	!_F_HeaterOper.2				;[INF] 4, 2
+; line   939
+$DGL	0,16
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line   940
+$DGL	0,17
+	clr1	P0.6						;[INF] 3, 2
+; line   941
+$DGL	0,18
+	movw	ax,!_D_WtSetTemp				;[INF] 3, 1
+	movw	!_D_WtSetTempBack,ax				;[INF] 3, 1
+; line   942
+$DGL	0,19
+	clr1	!_F_WHFlag.0					;[INF] 4, 2
+; line   943
+$DGL	0,20
+	clrb	!_f_SelfTime					;[INF] 3, 1
+; line   944
+$DGL	0,21
+	clrw	ax						;[INF] 1, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line   945
+$DGL	0,22
+	mov	!_T_SolOffWait,#01EH	; 30 			;[INF] 4, 1
+; line   946
+$DGL	0,23
+	clrb	!_f_DryTurboOper				;[INF] 3, 1
+; line   947
+$DGL	0,24
+	clrb	!_D_RxKidsFvVal					;[INF] 3, 1
+	clrb	!_D_RxKidsFvVal_Backup				;[INF] 3, 1
+; line   948
+$DGL	0,25
+	mov	!_D_RxKidsNzVal,#04H	; 4 			;[INF] 4, 1
+; line   949
+$DGL	0,26
+	clr1	!_F_StatusFlag.2				;[INF] 4, 2
+; line   950
+$DGL	0,27
+	movw	!_T_Kids_Timer,ax				;[INF] 3, 1
+; line   951
+$DGL	0,28
+	cmp	!_B_OperModeBefore,#05H	; 5 			;[INF] 4, 1
+	bz	$?L0568						;[INF] 2, 4
+??bb01_AfterSelfCln:
+; line   952
+$DGL	0,29
+	clr1	!_OperFlag.0					;[INF] 4, 2
+; line   953
+$DGL	0,30
+	oneb	!_Move_Cnt					;[INF] 3, 1
+??eb01_AfterSelfCln:
+; line   954
+?L0568:
+; line   955
+$DGL	0,32
+	mov	!_M_AfterSelfcln,#0AAH	; 170 			;[INF] 4, 1
+; line   956
+$DGL	0,33
+	br	$!?L0554					;[INF] 3, 3
+; line   958
+?L0556:
+; line   959
+$DGL	0,36
+	mov	a,!_F_Dry_Operflag				;[INF] 3, 1
+	bf	a.0,$?L0570					;[INF] 3, 5
+??bb02_AfterSelfCln:
+; line   960
+$DGL	0,37
+	mov	x,!_DT_DYFan					;[INF] 3, 1
+	clrb	a						;[INF] 1, 1
+	call	!!_DryFan_Oper					;[INF] 4, 3
+; line   961
+$DGL	0,38
+	cmp0	!_T_DryStopDelay				;[INF] 3, 1
+	bnz	$?L0571						;[INF] 2, 4
+??bb03_AfterSelfCln:
+; line   962
+$DGL	0,39
+	clrw	ax						;[INF] 1, 1
+	call	!!_DryFan_Oper					;[INF] 4, 3
+; line   963
+$DGL	0,40
+	clrb	!_f_DryTurboOper				;[INF] 3, 1
+; line   964
+$DGL	0,41
+	oneb	!_M_AfterSelfcln				;[INF] 3, 1
+??eb03_AfterSelfCln:
+; line   965
+??eb02_AfterSelfCln:
+; line   966
+$DGL	0,43
+	br	$?L0571						;[INF] 2, 3
+?L0570:
+??bb04_AfterSelfCln:
+; line   967
+$DGL	0,44
+	clrb	!_T_DryStopDelay				;[INF] 3, 1
+; line   968
+$DGL	0,45
+	oneb	!_M_AfterSelfcln				;[INF] 3, 1
+??eb04_AfterSelfCln:
+; line   969
+?L0571:
+; line   970
+$DGL	0,47
+	br	$!?L0554					;[INF] 3, 3
+; line   972
+?L0557:
+; line   973
+$DGL	0,50
+	cmp0	!_T_SolOffWait					;[INF] 3, 1
+	sknz							;[INF] 2, 1
+??bb05_AfterSelfCln:
+; line   974
+$DGL	0,51
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb05_AfterSelfCln:
+; line   975
+?L0574:
+; line   977
+$DGL	0,54
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bf	a.0,$?L0579					;[INF] 3, 5
+??bb06_AfterSelfCln:
+; line   978
+$DGL	0,55
+	clrb	!_F_NozzleCheck					;[INF] 3, 1
+; line   979
+$DGL	0,56
+	mov	a,!_F_Dry_Operflag				;[INF] 3, 1
+	bf	a.0,$?L0578					;[INF] 3, 5
+??bb07_AfterSelfCln:
+; line   980
+$DGL	0,57
+	mov	!_M_AfterSelfcln,#08H	; 8 			;[INF] 4, 1
+??eb07_AfterSelfCln:
+; line   981
+$DGL	0,58
+	br	$?L0579						;[INF] 2, 3
+?L0578:
+??bb08_AfterSelfCln:
+; line   982
+$DGL	0,59
+	mov	!_M_AfterSelfcln,#02H	; 2 			;[INF] 4, 1
+??eb08_AfterSelfCln:
+; line   983
+?L0579:
+??eb06_AfterSelfCln:
+; line   984
+; line   985
+$DGL	0,62
+	br	$!?L0554					;[INF] 3, 3
+; line   987
+?L0558:
+; line   988
+$DGL	0,65
+	cmp	!_M_OPStep,#06H	; 6 				;[INF] 4, 1
+	bz	$?L0580						;[INF] 2, 4
+??bb09_AfterSelfCln:
+; line   990
+$DGL	0,67
+	movw	ax,#0320H	; 800 				;[INF] 3, 1
+	cmpw	ax,!_C_NZMove					;[INF] 3, 1
+	bnz	$?L0582						;[INF] 2, 4
+	cmpw	ax,!_C_NZPosition				;[INF] 3, 1
+	bnz	$?L0582						;[INF] 2, 4
+	cmp0	!_F_NozzleReset					;[INF] 3, 1
+	bnz	$?L0582						;[INF] 2, 4
+??bb0A_AfterSelfCln:
+; line   991
+$DGL	0,68
+	mov	!_M_AfterSelfcln,a				;[INF] 3, 1
+; line   992
+$DGL	0,69
+	oneb	!_F_NozzleReset					;[INF] 3, 1
+??eb0A_AfterSelfCln:
+; line   993
+$DGL	0,70
+	br	$?L0581						;[INF] 2, 3
+?L0582:
+??bb0B_AfterSelfCln:
+; line   994
+$DGL	0,71
+	oneb	!_F_NozzleReset					;[INF] 3, 1
+; line   995
+$DGL	0,72
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0320H	; 800 				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0581						;[INF] 2, 4
+??bb0C_AfterSelfCln:
+; line   996
+$DGL	0,73
+	movw	ax,#03E8H	; 1000 				;[INF] 3, 1
+	movw	!_C_NZPosition,ax				;[INF] 3, 1
+; line   997
+$DGL	0,74
+	movw	!_C_NZMove,ax					;[INF] 3, 1
+; line   998
+$DGL	0,75
+	mov	!_M_AfterSelfcln,a				;[INF] 3, 1
+??eb0C_AfterSelfCln:
+; line   999
+??eb0B_AfterSelfCln:
+; line  1000
+??eb09_AfterSelfCln:
+; line  1001
+$DGL	0,78
+	br	$?L0581						;[INF] 2, 3
+?L0580:
+??bb0D_AfterSelfCln:
+; line  1002
+$DGL	0,79
+	mov	!_M_AfterSelfcln,#03H	; 3 			;[INF] 4, 1
+??eb0D_AfterSelfCln:
+; line  1003
+?L0581:
+; line  1004
+$DGL	0,81
+	br	$!?L0554					;[INF] 3, 3
+; line  1006
+?L0559:
+; line  1007
+$DGL	0,84
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+; line  1008
+$DGL	0,85
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bf	a.0,$?L0586					;[INF] 3, 5
+??bb0E_AfterSelfCln:
+; line  1009
+$DGL	0,86
+	clrb	!_F_NozzleCheck					;[INF] 3, 1
+; line  1010
+$DGL	0,87
+	clr1	P0.6						;[INF] 3, 2
+; line  1011
+$DGL	0,88
+	mov	!_M_AfterSelfcln,#04H	; 4 			;[INF] 4, 1
+??eb0E_AfterSelfCln:
+; line  1012
+?L0586:
+; line  1013
+$DGL	0,90
+	br	$!?L0554					;[INF] 3, 3
+; line  1015
+?L0560:
+; line  1016
+$DGL	0,93
+	cmp0	!_T_NozzleResetWait				;[INF] 3, 1
+	skz							;[INF] 2, 1
+	br	$!?L0553					;[INF] 3, 3
+??bb0F_AfterSelfCln:
+; line  1017
+??eb0F_AfterSelfCln:
+; line  1018
+; line  1021
+$DGL	0,98
+	cmp	!_M_OPStep,#01H	; 1 				;[INF] 4, 1
+	bz	$?L0592						;[INF] 2, 4
+	cmp	!_M_OPStep,#02H	; 2 				;[INF] 4, 1
+	bz	$?L0592						;[INF] 2, 4
+	cmp	!_M_OPStep,#03H	; 3 				;[INF] 4, 1
+	bz	$?L0592						;[INF] 2, 4
+	cmp	!_M_OPStep,#04H	; 4 				;[INF] 4, 1
+	bz	$?L0592						;[INF] 2, 4
+	cmp	!_M_OPStep,#05H	; 5 				;[INF] 4, 1
+	bz	$?L0592						;[INF] 2, 4
+	cmp	!_M_OPStep,#08H	; 8 				;[INF] 4, 1
+	skz							;[INF] 2, 1
+	br	$!?L0590					;[INF] 3, 3
+?L0592:
+	cmp	!_F_NozzleReset,#01H	; 1 			;[INF] 4, 1
+	skz							;[INF] 2, 1
+	br	$!?L0590					;[INF] 3, 3
+??bb10_AfterSelfCln:
+; line  1024
+$DGL	0,101
+	cmp	!_M_OPStep,#01H	; 1 				;[INF] 4, 1
+	bz	$?L0595						;[INF] 2, 4
+	cmp	!_M_OPStep,#05H	; 5 				;[INF] 4, 1
+	bnz	$?L0593						;[INF] 2, 4
+?L0595:
+??bb11_AfterSelfCln:
+; line  1025
+$DGL	0,102
+	mov	!_D_SelClrfRevision,#0DDH	; 221 		;[INF] 4, 1
+; line  1026
+$DGL	0,103
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,!_DT_FVRLocation+2				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb12_AfterSelfCln:
+; line  1028
+$DGL	0,105
+	set1	!_F_NozzleCheck.1				;[INF] 4, 2
+??eb12_AfterSelfCln:
+; line  1029
+?L0596:
+??eb11_AfterSelfCln:
+; line  1030
+$DGL	0,107
+	br	$!?L0616					;[INF] 3, 3
+?L0593:
+	cmp	!_M_OPStep,#02H	; 2 				;[INF] 4, 1
+	bnz	$?L0598						;[INF] 2, 4
+??bb13_AfterSelfCln:
+; line  1031
+$DGL	0,108
+	mov	!_D_SelClrfRevision,#0DDH	; 221 		;[INF] 4, 1
+; line  1032
+$DGL	0,109
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,!_DT_FVWLocation+2				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb14_AfterSelfCln:
+; line  1034
+$DGL	0,111
+	set1	!_F_NozzleCheck.1				;[INF] 4, 2
+??eb14_AfterSelfCln:
+; line  1035
+?L0600:
+??eb13_AfterSelfCln:
+; line  1036
+$DGL	0,113
+	br	$!?L0616					;[INF] 3, 3
+?L0598:
+	cmp	!_M_OPStep,#03H	; 3 				;[INF] 4, 1
+	bnz	$?L0602						;[INF] 2, 4
+??bb15_AfterSelfCln:
+; line  1037
+$DGL	0,114
+	mov	!_D_SelClrfRevision,#0DDH	; 221 		;[INF] 4, 1
+; line  1038
+$DGL	0,115
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,!_DT_FVFLocation+2				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb16_AfterSelfCln:
+; line  1040
+$DGL	0,117
+	set1	!_F_NozzleCheck.1				;[INF] 4, 2
+??eb16_AfterSelfCln:
+; line  1041
+?L0604:
+??eb15_AfterSelfCln:
+; line  1042
+$DGL	0,119
+	br	$?L0616						;[INF] 2, 3
+?L0602:
+	cmp	!_M_OPStep,#04H	; 4 				;[INF] 4, 1
+	bnz	$?L0606						;[INF] 2, 4
+??bb17_AfterSelfCln:
+; line  1044
+$DGL	0,121
+	cmp	!_M_AutoOperMode,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0608						;[INF] 2, 4
+??bb18_AfterSelfCln:
+; line  1045
+$DGL	0,122
+	mov	!_D_SelClrfRevision,#0DDH	; 221 		;[INF] 4, 1
+; line  1046
+$DGL	0,123
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,!_DT_FVRLocation+2				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0616						;[INF] 2, 4
+??bb19_AfterSelfCln:
+; line  1048
+$DGL	0,125
+	set1	!_F_NozzleCheck.1				;[INF] 4, 2
+; line  1049
+$DGL	0,126
+	clrb	!_M_AutoOperMode				;[INF] 3, 1
+??eb19_AfterSelfCln:
+; line  1050
+??eb18_AfterSelfCln:
+; line  1051
+$DGL	0,128
+	br	$?L0616						;[INF] 2, 3
+?L0608:
+	cmp	!_M_AutoOperMode,#03H	; 3 			;[INF] 4, 1
+	bnz	$?L0612						;[INF] 2, 4
+??bb1A_AfterSelfCln:
+; line  1052
+$DGL	0,129
+	mov	!_D_SelClrfRevision,#0DDH	; 221 		;[INF] 4, 1
+; line  1053
+$DGL	0,130
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,!_DT_FVFLocation+2				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0616						;[INF] 2, 4
+??bb1B_AfterSelfCln:
+; line  1055
+$DGL	0,132
+	set1	!_F_NozzleCheck.1				;[INF] 4, 2
+; line  1056
+$DGL	0,133
+	clrb	!_M_AutoOperMode				;[INF] 3, 1
+??eb1B_AfterSelfCln:
+; line  1057
+??eb1A_AfterSelfCln:
+; line  1058
+$DGL	0,135
+	br	$?L0616						;[INF] 2, 3
+?L0612:
+??bb1C_AfterSelfCln:
+; line  1059
+$DGL	0,136
+	set1	!_F_NozzleCheck.1				;[INF] 4, 2
+??eb1C_AfterSelfCln:
+; line  1060
+??eb17_AfterSelfCln:
+; line  1061
+$DGL	0,138
+	br	$?L0616						;[INF] 2, 3
+?L0606:
+??bb1D_AfterSelfCln:
+; line  1062
+$DGL	0,139
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,!_DT_FVRLocation+2				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0616						;[INF] 2, 4
+??bb1E_AfterSelfCln:
+; line  1063
+$DGL	0,140
+	clrb	!_D_SelClrfRevision				;[INF] 3, 1
+; line  1064
+$DGL	0,141
+	set1	!_F_NozzleCheck.1				;[INF] 4, 2
+??eb1E_AfterSelfCln:
+; line  1065
+?L0616:
+??eb1D_AfterSelfCln:
+; line  1066
+; line  1067
+$DGL	0,144
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bt	a.0,$?L0620					;[INF] 3, 5
+??bb1F_AfterSelfCln:
+; line  1068
+$DGL	0,145
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0320H	; 800 				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb20_AfterSelfCln:
+; line  1069
+$DGL	0,146
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb20_AfterSelfCln:
+; line  1070
+?L0620:
+??eb1F_AfterSelfCln:
+; line  1071
+; line  1073
+$DGL	0,150
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bf	a.0,$?L0624					;[INF] 3, 5
+??bb21_AfterSelfCln:
+; line  1074
+$DGL	0,151
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#04D8H	; 1240 				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb22_AfterSelfCln:
+; line  1075
+$DGL	0,152
+	set1	!_F_NozzleCheck.2				;[INF] 4, 2
+??eb22_AfterSelfCln:
+; line  1076
+?L0624:
+??eb21_AfterSelfCln:
+; line  1077
+; line  1078
+$DGL	0,155
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bf	a.0,$?L0591					;[INF] 3, 5
+	bf	a.1,$?L0591					;[INF] 3, 5
+	bf	a.2,$?L0591					;[INF] 3, 5
+??bb23_AfterSelfCln:
+; line  1079
+$DGL	0,156
+	clrb	!_F_NozzleCheck					;[INF] 3, 1
+; line  1080
+$DGL	0,157
+	set1	P0.6						;[INF] 3, 2
+; line  1081
+$DGL	0,158
+	mov	!_T_AfterSelfClean,#046H	; 70 		;[INF] 4, 1
+; line  1082
+$DGL	0,159
+	mov	!_M_AfterSelfcln,#05H	; 5 			;[INF] 4, 1
+; line  1083
+$DGL	0,160
+	clrb	!_F_NozzleReset					;[INF] 3, 1
+??eb23_AfterSelfCln:
+; line  1084
+??eb10_AfterSelfCln:
+; line  1085
+$DGL	0,162
+	br	$?L0591						;[INF] 2, 3
+?L0590:
+??bb24_AfterSelfCln:
+; line  1086
+$DGL	0,163
+	mov	!_M_AfterSelfcln,#08H	; 8 			;[INF] 4, 1
+??eb24_AfterSelfCln:
+; line  1087
+?L0591:
+; line  1088
+$DGL	0,165
+	br	$!?L0554					;[INF] 3, 3
+; line  1090
+?L0561:
+; line  1091
+$DGL	0,168
+	cmp0	!_T_AfterSelfClean				;[INF] 3, 1
+	sknz							;[INF] 2, 1
+??bb25_AfterSelfCln:
+; line  1092
+$DGL	0,169
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb25_AfterSelfCln:
+; line  1093
+?L0628:
+; line  1094
+$DGL	0,171
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bf	a.0,$?L0630					;[INF] 3, 5
+??bb26_AfterSelfCln:
+; line  1095
+$DGL	0,172
+	clr1	P0.6						;[INF] 3, 2
+; line  1096
+$DGL	0,173
+	mov	!_T_SolOffWait,#01EH	; 30 			;[INF] 4, 1
+; line  1097
+$DGL	0,174
+	clr1	!_F_NozzleCheck.0				;[INF] 4, 2
+; line  1098
+$DGL	0,175
+	mov	!_M_AfterSelfcln,#06H	; 6 			;[INF] 4, 1
+??eb26_AfterSelfCln:
+; line  1099
+?L0630:
+; line  1100
+$DGL	0,177
+	br	$!?L0554					;[INF] 3, 3
+; line  1102
+?L0562:
+; line  1103
+$DGL	0,180
+	cmp0	!_T_SolOffWait					;[INF] 3, 1
+	bnz	$?L0634						;[INF] 2, 4
+??bb27_AfterSelfCln:
+; line  1104
+$DGL	0,181
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	a,!_D_SelClrfRevision				;[INF] 3, 1
+	sarw	ax,8						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,#0320H	; 800 				;[INF] 3, 1
+	subw	ax,bc						;[INF] 1, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0634						;[INF] 2, 4
+??bb28_AfterSelfCln:
+; line  1105
+$DGL	0,182
+	movw	ax,#03E8H	; 1000 				;[INF] 3, 1
+	movw	!_C_NZPosition,ax				;[INF] 3, 1
+; line  1106
+$DGL	0,183
+	movw	!_C_NZMove,ax					;[INF] 3, 1
+; line  1107
+$DGL	0,184
+	mov	!_M_AfterSelfcln,#07H	; 7 			;[INF] 4, 1
+??eb28_AfterSelfCln:
+; line  1108
+?L0634:
+??eb27_AfterSelfCln:
+; line  1109
+; line  1110
+$DGL	0,187
+	br	$!?L0554					;[INF] 3, 3
+; line  1112
+?L0563:
+; line  1114
+$DGL	0,191
+	cmp	!_C_FlowValveResetCount,#03H	; 3 		;[INF] 4, 1
+	bc	$?L0639						;[INF] 2, 4
+	clrw	ax						;[INF] 1, 1
+	cmpw	ax,!_B_KeyBackUp_1				;[INF] 3, 1
+	bz	$?L0638						;[INF] 2, 4
+?L0639:
+	cmp0	!_F_FVResetBusy					;[INF] 3, 1
+	bz	$?L0636						;[INF] 2, 4
+?L0638:
+??bb29_AfterSelfCln:
+; line  1117
+$DGL	0,194
+	oneb	!_F_FVResetBusy					;[INF] 3, 1
+; line  1118
+$DGL	0,195
+	call	!!_FV_Reset					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0637						;[INF] 2, 4
+??bb2A_AfterSelfCln:
+; line  1119
+$DGL	0,196
+	clrb	!_F_FVResetBusy					;[INF] 3, 1
+; line  1120
+$DGL	0,197
+	clrb	!_C_FlowValveResetCount				;[INF] 3, 1
+; line  1121
+$DGL	0,198
+	mov	!_M_AfterSelfcln,#08H	; 8 			;[INF] 4, 1
+??eb2A_AfterSelfCln:
+; line  1122
+??eb29_AfterSelfCln:
+; line  1123
+$DGL	0,200
+	br	$?L0637						;[INF] 2, 3
+?L0636:
+??bb2B_AfterSelfCln:
+; line  1124
+$DGL	0,201
+	inc	!_C_FlowValveResetCount				;[INF] 3, 2
+; line  1125
+$DGL	0,202
+	mov	!_M_AfterSelfcln,#08H	; 8 			;[INF] 4, 1
+??eb2B_AfterSelfCln:
+; line  1126
+?L0637:
+; line  1127
+$DGL	0,204
+	br	$!?L0554					;[INF] 3, 3
+; line  1129
+?L0564:
+; line  1130
+$DGL	0,207
+	cmp0	!_M_OPStep					;[INF] 3, 1
+	bz	$?L0642						;[INF] 2, 4
+	cmp	!_M_OPStep,#07H	; 7 				;[INF] 4, 1
+	bnc	$?L0642						;[INF] 2, 4
+??bb2C_AfterSelfCln:
+; line  1132
+$DGL	0,209
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bt	a.0,$?L0643					;[INF] 3, 5
+??bb2D_AfterSelfCln:
+; line  1133
+$DGL	0,210
+	movw	ax,#03CAH	; 970 				;[INF] 3, 1
+	call	!!_DryArm_Set					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0643						;[INF] 2, 4
+??bb2E_AfterSelfCln:
+; line  1134
+$DGL	0,211
+	movw	ax,#03E8H	; 1000 				;[INF] 3, 1
+	movw	!_C_DAPosition,ax				;[INF] 3, 1
+; line  1135
+$DGL	0,212
+	movw	!_C_DAMove,ax					;[INF] 3, 1
+; line  1136
+$DGL	0,213
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb2E_AfterSelfCln:
+; line  1137
+??eb2D_AfterSelfCln:
+; line  1138
+??eb2C_AfterSelfCln:
+; line  1139
+$DGL	0,216
+	br	$?L0643						;[INF] 2, 3
+?L0642:
+??bb2F_AfterSelfCln:
+; line  1140
+$DGL	0,217
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb2F_AfterSelfCln:
+; line  1141
+?L0643:
+; line  1143
+$DGL	0,220
+	mov	a,!_F_Dry_Operflag				;[INF] 3, 1
+	bf	a.0,$?L0648					;[INF] 3, 5
+??bb30_AfterSelfCln:
+; line  1144
+$DGL	0,221
+	set1	!_F_NozzleCheck.1				;[INF] 4, 2
+??eb30_AfterSelfCln:
+; line  1145
+$DGL	0,222
+	br	$?L0650						;[INF] 2, 3
+?L0648:
+??bb31_AfterSelfCln:
+; line  1146
+$DGL	0,223
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0654H	; 1620 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb32_AfterSelfCln:
+; line  1147
+$DGL	0,224
+	set1	!_F_NozzleCheck.1				;[INF] 4, 2
+??eb32_AfterSelfCln:
+; line  1148
+?L0650:
+??eb31_AfterSelfCln:
+; line  1149
+; line  1151
+$DGL	0,228
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bf	a.0,$?L0554					;[INF] 3, 5
+	bf	a.1,$?L0554					;[INF] 3, 5
+??bb33_AfterSelfCln:
+; line  1152
+$DGL	0,229
+	clrb	!_F_NozzleCheck					;[INF] 3, 1
+; line  1153
+$DGL	0,230
+	clr1	!_F_Dry_Operflag.0				;[INF] 4, 2
+; line  1154
+$DGL	0,231
+	clrb	!_M_AfterSelfcln				;[INF] 3, 1
+; line  1155
+$DGL	0,232
+	cmp	!_B_OperModeBefore,#04H	; 4 			;[INF] 4, 1
+	bnz	$?L0654						;[INF] 2, 4
+??bb34_AfterSelfCln:
+; line  1156
+$DGL	0,233
+	clrb	!_M_SelClrStep_40				;[INF] 3, 1
+; line  1157
+$DGL	0,234
+	mov	!_M_OPStep,#04H	; 4 				;[INF] 4, 1
+??eb34_AfterSelfCln:
+; line  1158
+?L0654:
+; line  1159
+$DGL	0,236
+	mov	a,!_F_StatusFlag				;[INF] 3, 1
+	bf	a.0,$?L0656					;[INF] 3, 5
+??bb35_AfterSelfCln:
+; line  1160
+$DGL	0,237
+	set1	!_F_KeyData_1.6					;[INF] 4, 2
+; line  1161
+$DGL	0,238
+	set1	!_OperFlag.0					;[INF] 4, 2
+; line  1162
+$DGL	0,239
+	set1	!_F_StatusFlag.1				;[INF] 4, 2
+; line  1163
+$DGL	0,240
+	oneb	!_Move_Cnt					;[INF] 3, 1
+; line  1164
+$DGL	0,241
+	mov	!_M_OPStep,#05H	; 5 				;[INF] 4, 1
+; line  1165
+$DGL	0,242
+	clr1	!_F_StatusFlag.0				;[INF] 4, 2
+??eb35_AfterSelfCln:
+; line  1166
+?L0656:
+; line  1167
+$DGL	0,244
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.7,$?L0658					;[INF] 3, 5
+??bb36_AfterSelfCln:
+; line  1168
+$DGL	0,245
+	mov	!_M_OPStep,#06H	; 6 				;[INF] 4, 1
+??eb36_AfterSelfCln:
+; line  1169
+$DGL	0,246
+	br	$?L0661						;[INF] 2, 3
+?L0658:
+	mov	a,!_B_KeyBackUp_2				;[INF] 3, 1
+	bf	a.3,$?L0660					;[INF] 3, 5
+??bb37_AfterSelfCln:
+; line  1170
+$DGL	0,247
+	mov	!_M_OPStep,#08H	; 8 				;[INF] 4, 1
+??eb37_AfterSelfCln:
+; line  1171
+$DGL	0,248
+	br	$?L0661						;[INF] 2, 3
+?L0660:
+??bb38_AfterSelfCln:
+; line  1172
+$DGL	0,249
+	clrb	!_M_OPStep					;[INF] 3, 1
+; line  1173
+$DGL	0,250
+	clrb	!_Stop_Buzcnt					;[INF] 3, 1
+??eb38_AfterSelfCln:
+; line  1174
+?L0661:
+; line  1175
+$DGL	0,252
+	mov	l,#01H	; 1 					;[INF] 2, 1
+??eb33_AfterSelfCln:
+; line  1176
+; line  1177
+$DGL	0,254
+	br	$?L0554						;[INF] 2, 3
+; line  1179
+?L0565:
+; line  1180
+$DGL	0,257
+	clr1	P0.6						;[INF] 3, 2
+; line  1181
+$DGL	0,258
+	clrb	!_M_AfterSelfcln				;[INF] 3, 1
+; line  1182
+??eb00_AfterSelfCln:
+; line  1183
+?L0554:
+; line  1184
+$DGL	0,261
+	movw	ax,hl						;[INF] 1, 1
+	clrb	a						;[INF] 1, 1
+	movw	bc,ax						;[INF] 1, 1
+; line  1185
+?L0553:
+; line  1185
+$DGL	0,262
+??ef_AfterSelfCln:
+	pop	hl						;[INF] 1, 1
+	ret							;[INF] 1, 6
+??ee_AfterSelfCln:
+; line  1194
+_SC_MainOperStep00:
+$DGL	1,1732
+??bf_SC_MainOperStep00:
+; line  1196
+$DGL	0,3
+	cmp	!_M_Program,#022H	; 34 			;[INF] 4, 1
+	bnz	$?L0681						;[INF] 2, 4
+??bb00_SC_MainOperStep00:
+; line  1197
+$DGL	0,4
+	call	!!_KeyScanService				;[INF] 4, 3
+; line  1199
+$DGL	0,6
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$?L0668					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1+1				;[INF] 3, 1
+	bf	a.7,$?L0666					;[INF] 3, 5
+?L0668:
+??bb01_SC_MainOperStep00:
+; line  1200
+$DGL	0,7
+	mov	a,!_B_KeyBackUp_1+1				;[INF] 3, 1
+	bf	a.7,$?L0669					;[INF] 3, 5
+??bb02_SC_MainOperStep00:
+; line  1201
+$DGL	0,8
+	oneb	!_M_AutoOperMode				;[INF] 3, 1
+??eb02_SC_MainOperStep00:
+; line  1202
+?L0669:
+; line  1203
+$DGL	0,10
+	oneb	!_M_OPStep					;[INF] 3, 1
+??eb01_SC_MainOperStep00:
+; line  1204
+$DGL	0,11
+	br	$?L0681						;[INF] 2, 3
+?L0666:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.5,$?L0671					;[INF] 3, 5
+??bb03_SC_MainOperStep00:
+; line  1205
+$DGL	0,12
+	mov	!_M_OPStep,#02H	; 2 				;[INF] 4, 1
+??eb03_SC_MainOperStep00:
+; line  1206
+$DGL	0,13
+	br	$?L0681						;[INF] 2, 3
+?L0671:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.4,$?L0673					;[INF] 3, 5
+??bb04_SC_MainOperStep00:
+; line  1207
+$DGL	0,14
+	mov	!_M_OPStep,#03H	; 3 				;[INF] 4, 1
+??eb04_SC_MainOperStep00:
+; line  1208
+$DGL	0,15
+	br	$?L0681						;[INF] 2, 3
+?L0673:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.6,$?L0675					;[INF] 3, 5
+??bb05_SC_MainOperStep00:
+; line  1209
+$DGL	0,16
+	mov	!_M_OPStep,#05H	; 5 				;[INF] 4, 1
+??eb05_SC_MainOperStep00:
+; line  1210
+$DGL	0,17
+	br	$?L0681						;[INF] 2, 3
+?L0675:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.7,$?L0677					;[INF] 3, 5
+??bb06_SC_MainOperStep00:
+; line  1211
+$DGL	0,18
+	mov	!_M_OPStep,#06H	; 6 				;[INF] 4, 1
+??eb06_SC_MainOperStep00:
+; line  1212
+$DGL	0,19
+	br	$?L0681						;[INF] 2, 3
+?L0677:
+	mov	a,!_B_KeyBackUp_2				;[INF] 3, 1
+	bf	a.2,$?L0679					;[INF] 3, 5
+??bb07_SC_MainOperStep00:
+; line  1213
+$DGL	0,20
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_2,ax				;[INF] 3, 1
+; line  1214
+$DGL	0,21
+	mov	!_M_OPStep,#07H	; 7 				;[INF] 4, 1
+; line  1215
+$DGL	0,22
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+??eb07_SC_MainOperStep00:
+; line  1216
+$DGL	0,23
+	br	$?L0681						;[INF] 2, 3
+?L0679:
+	mov	a,!_B_KeyBackUp_2				;[INF] 3, 1
+	bf	a.3,$?L0681					;[INF] 3, 5
+??bb08_SC_MainOperStep00:
+; line  1217
+$DGL	0,24
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_2,ax				;[INF] 3, 1
+; line  1218
+$DGL	0,25
+	mov	!_M_OPStep,#08H	; 8 				;[INF] 4, 1
+; line  1219
+$DGL	0,26
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+??eb08_SC_MainOperStep00:
+; line  1220
+?L0681:
+??bb09_SC_MainOperStep00:
+??eb09_SC_MainOperStep00:
+??eb00_SC_MainOperStep00:
+; line  1221
+; line  1223
+$DGL	0,30
+	br	!!_WtOutputoper					;[INF] 4, 3
+??ef_SC_MainOperStep00:
+??ee_SC_MainOperStep00:
+; line  1233
+_SC_MainOperStep10:
+$DGL	1,1778
+??bf_SC_MainOperStep10:
+; line  1235
+$DGL	0,3
+	call	!!_KeyScanService				;[INF] 4, 3
+; line  1237
+$DGL	0,5
+	mov	a,!_M_SelClrStep_10				;[INF] 3, 1
+	cmp0	a						;[INF] 1, 1
+	bz	$?L0686						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0687						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0688						;[INF] 2, 4
+	br	$?L0689						;[INF] 2, 3
+??bb00_SC_MainOperStep10:
+; line  1238
+?L0686:
+; line  1239
+$DGL	0,7
+	call	!!_SelfCleanning_Before				;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0685						;[INF] 2, 4
+??bb01_SC_MainOperStep10:
+; line  1240
+$DGL	0,8
+	movw	ax,#04B0H	; 1200 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+; line  1241
+$DGL	0,9
+	oneb	!_M_SelClrStep_10				;[INF] 3, 1
+??eb01_SC_MainOperStep10:
+; line  1242
+; line  1243
+$DGL	0,11
+	br	$?L0685						;[INF] 2, 3
+; line  1245
+?L0687:
+; line  1246
+$DGL	0,14
+	set1	P0.6						;[INF] 3, 2
+; line  1247
+$DGL	0,15
+	set1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1248
+$DGL	0,16
+	cmp	!_Move_Cnt,#02H	; 2 				;[INF] 4, 1
+	sknz							;[INF] 2, 1
+??bb02_SC_MainOperStep10:
+	set1	!_OperFlag.0					;[INF] 4, 2
+??eb02_SC_MainOperStep10:
+?L0694:
+; line  1250
+$DGL	0,18
+	movw	ax,#04B0H	; 1200 				;[INF] 3, 1
+	push	ax						;[INF] 1, 1
+	mov	x,!_D_RxRearNzVal				;[INF] 3, 1
+	clrb	a						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	onew	ax						;[INF] 1, 1
+	call	!!_Massage_Move_Control				;[INF] 4, 3
+	addw	sp,#04H	; 4 					;[INF] 2, 1
+; line  1252
+$DGL	0,20
+	clrw	ax						;[INF] 1, 1
+	cmpw	ax,!_T_OperTime					;[INF] 3, 1
+	bnz	$?L0685						;[INF] 2, 4
+??bb03_SC_MainOperStep10:
+; line  1253
+$DGL	0,21
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1254
+$DGL	0,22
+	mov	!_M_SelClrStep_10,#02H	; 2 			;[INF] 4, 1
+; line  1255
+$DGL	0,23
+	clrb	!_OperFlag					;[INF] 3, 1
+; line  1256
+$DGL	0,24
+	oneb	!_F_Remote_OperStop				;[INF] 3, 1
+; line  1257
+$DGL	0,25
+	clr1	!_OperFlag1.0					;[INF] 4, 2
+??eb03_SC_MainOperStep10:
+; line  1258
+; line  1259
+$DGL	0,27
+	br	$?L0685						;[INF] 2, 3
+; line  1261
+?L0688:
+; line  1262
+$DGL	0,30
+	call	!!_AfterSelfCln					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0685						;[INF] 2, 4
+??bb04_SC_MainOperStep10:
+; line  1263
+$DGL	0,31
+	clrb	!_M_SelClrStep_10				;[INF] 3, 1
+; line  1268
+$DGL	0,36
+	ret							;[INF] 1, 6
+??eb04_SC_MainOperStep10:
+; line  1269
+; line  1270
+; line  1272
+?L0689:
+; line  1273
+$DGL	0,41
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1274
+$DGL	0,42
+	clr1	P0.6						;[INF] 3, 2
+; line  1275
+$DGL	0,43
+	clrw	ax						;[INF] 1, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line  1276
+$DGL	0,44
+	clrb	!_M_SelClrStep_10				;[INF] 3, 1
+; line  1277
+$DGL	0,45
+	ret							;[INF] 1, 6
+; line  1278
+??eb00_SC_MainOperStep10:
+; line  1279
+?L0685:
+; line  1281
+$DGL	0,49
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.5,$?L0702					;[INF] 3, 5
+	bt	a.4,$?L0702					;[INF] 3, 5
+	bf	a.6,$?L0700					;[INF] 3, 5
+?L0702:
+??bb05_SC_MainOperStep10:
+; line  1283
+$DGL	0,51
+	mov	!_M_SelClrStep_10,#02H	; 2 			;[INF] 4, 1
+; line  1284
+$DGL	0,52
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+??eb05_SC_MainOperStep10:
+; line  1285
+$DGL	0,53
+	ret							;[INF] 1, 6
+?L0700:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.7,$?L0703					;[INF] 3, 5
+??bb06_SC_MainOperStep10:
+; line  1286
+$DGL	0,54
+	mov	!_M_SelClrStep_10,#02H	; 2 			;[INF] 4, 1
+; line  1287
+$DGL	0,55
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+??eb06_SC_MainOperStep10:
+; line  1288
+$DGL	0,56
+	ret							;[INF] 1, 6
+?L0703:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.0,$?L0707					;[INF] 3, 5
+	mov	a,!_DI_SeatLevel				;[INF] 3, 1
+	bt	a.0,$?L0705					;[INF] 3, 5
+?L0707:
+??bb07_SC_MainOperStep10:
+; line  1289
+$DGL	0,57
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1290
+$DGL	0,58
+	mov	!_M_SelClrStep_10,#02H	; 2 			;[INF] 4, 1
+; line  1291
+$DGL	0,59
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+; line  1292
+$DGL	0,60
+	clrb	!_OperFlag					;[INF] 3, 1
+; line  1293
+$DGL	0,61
+	oneb	!_F_Remote_OperStop				;[INF] 3, 1
+??eb07_SC_MainOperStep10:
+; line  1294
+$DGL	0,62
+	ret							;[INF] 1, 6
+?L0705:
+	mov	a,!_B_KeyBackUp_1+1				;[INF] 3, 1
+	bf	a.7,$?L0710					;[INF] 3, 5
+??bb08_SC_MainOperStep10:
+; line  1295
+$DGL	0,63
+	cmp	!_M_SelClrStep_10,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0710						;[INF] 2, 4
+??bb09_SC_MainOperStep10:
+; line  1296
+$DGL	0,64
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1297
+$DGL	0,65
+	oneb	!_B_OperModeBefore				;[INF] 3, 1
+; line  1298
+$DGL	0,66
+	oneb	!_M_AutoOperMode				;[INF] 3, 1
+; line  1299
+$DGL	0,67
+	clrb	!_M_SelClrStep_10				;[INF] 3, 1
+; line  1300
+$DGL	0,68
+	mov	!_M_OPStep,#04H	; 4 				;[INF] 4, 1
+??eb09_SC_MainOperStep10:
+; line  1301
+?L0710:
+??eb08_SC_MainOperStep10:
+; line  1302
+; line  1303
+; line  1303
+$DGL	0,71
+??ef_SC_MainOperStep10:
+	ret							;[INF] 1, 6
+??ee_SC_MainOperStep10:
+; line  1312
+_SC_MainOperStep20:
+$DGL	1,1824
+??bf_SC_MainOperStep20:
+; line  1314
+$DGL	0,3
+	call	!!_KeyScanService				;[INF] 4, 3
+; line  1316
+$DGL	0,5
+	mov	a,!_M_SelClrStep_20				;[INF] 3, 1
+	cmp0	a						;[INF] 1, 1
+	bz	$?L0715						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0716						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0717						;[INF] 2, 4
+	br	$?L0718						;[INF] 2, 3
+??bb00_SC_MainOperStep20:
+; line  1317
+?L0715:
+; line  1318
+$DGL	0,7
+	call	!!_SelfCleanning_Before				;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0714						;[INF] 2, 4
+??bb01_SC_MainOperStep20:
+; line  1319
+$DGL	0,8
+	movw	ax,#04B0H	; 1200 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+; line  1320
+$DGL	0,9
+	oneb	!_M_SelClrStep_20				;[INF] 3, 1
+??eb01_SC_MainOperStep20:
+; line  1321
+; line  1322
+$DGL	0,11
+	br	$?L0714						;[INF] 2, 3
+; line  1324
+?L0716:
+; line  1325
+$DGL	0,14
+	set1	P0.6						;[INF] 3, 2
+; line  1326
+$DGL	0,15
+	set1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1327
+$DGL	0,16
+	cmp	!_Move_Cnt,#02H	; 2 				;[INF] 4, 1
+	sknz							;[INF] 2, 1
+??bb02_SC_MainOperStep20:
+	set1	!_OperFlag.0					;[INF] 4, 2
+??eb02_SC_MainOperStep20:
+?L0723:
+; line  1328
+$DGL	0,17
+	movw	ax,#04B0H	; 1200 				;[INF] 3, 1
+	push	ax						;[INF] 1, 1
+	mov	x,!_D_RxWideRearFvVal				;[INF] 3, 1
+	clrb	a						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	call	!!_Massage_Move_Control				;[INF] 4, 3
+	addw	sp,#04H	; 4 					;[INF] 2, 1
+; line  1330
+$DGL	0,19
+	clrw	ax						;[INF] 1, 1
+	cmpw	ax,!_T_OperTime					;[INF] 3, 1
+	bnz	$?L0714						;[INF] 2, 4
+??bb03_SC_MainOperStep20:
+; line  1331
+$DGL	0,20
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1332
+$DGL	0,21
+	mov	!_M_SelClrStep_20,#02H	; 2 			;[INF] 4, 1
+; line  1333
+$DGL	0,22
+	clrb	!_OperFlag					;[INF] 3, 1
+; line  1334
+$DGL	0,23
+	oneb	!_F_Remote_OperStop				;[INF] 3, 1
+??eb03_SC_MainOperStep20:
+; line  1335
+; line  1336
+$DGL	0,25
+	br	$?L0714						;[INF] 2, 3
+; line  1338
+?L0717:
+; line  1339
+$DGL	0,28
+	call	!!_AfterSelfCln					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0714						;[INF] 2, 4
+??bb04_SC_MainOperStep20:
+; line  1340
+$DGL	0,29
+	clrb	!_M_SelClrStep_20				;[INF] 3, 1
+; line  1344
+$DGL	0,33
+	ret							;[INF] 1, 6
+??eb04_SC_MainOperStep20:
+; line  1345
+; line  1346
+; line  1348
+?L0718:
+; line  1349
+$DGL	0,38
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1350
+$DGL	0,39
+	clr1	P0.6						;[INF] 3, 2
+; line  1351
+$DGL	0,40
+	clrw	ax						;[INF] 1, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line  1352
+$DGL	0,41
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1353
+$DGL	0,42
+	clrb	!_M_SelClrStep_20				;[INF] 3, 1
+; line  1354
+$DGL	0,43
+	ret							;[INF] 1, 6
+; line  1355
+??eb00_SC_MainOperStep20:
+; line  1356
+?L0714:
+; line  1359
+$DGL	0,48
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$?L0731					;[INF] 3, 5
+	bt	a.4,$?L0731					;[INF] 3, 5
+	bt	a.6,$?L0731					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1+1				;[INF] 3, 1
+	bf	a.7,$?L0729					;[INF] 3, 5
+?L0731:
+??bb05_SC_MainOperStep20:
+; line  1360
+$DGL	0,49
+	mov	!_M_SelClrStep_20,#02H	; 2 			;[INF] 4, 1
+; line  1361
+$DGL	0,50
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+??eb05_SC_MainOperStep20:
+; line  1362
+$DGL	0,51
+	ret							;[INF] 1, 6
+?L0729:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.7,$?L0732					;[INF] 3, 5
+??bb06_SC_MainOperStep20:
+; line  1363
+$DGL	0,52
+	mov	!_M_SelClrStep_20,#02H	; 2 			;[INF] 4, 1
+; line  1364
+$DGL	0,53
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+??eb06_SC_MainOperStep20:
+; line  1365
+$DGL	0,54
+	ret							;[INF] 1, 6
+?L0732:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.0,$?L0736					;[INF] 3, 5
+	mov	a,!_DI_SeatLevel				;[INF] 3, 1
+	bt	a.0,$?L0734					;[INF] 3, 5
+?L0736:
+??bb07_SC_MainOperStep20:
+; line  1366
+$DGL	0,55
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1367
+$DGL	0,56
+	mov	!_M_SelClrStep_20,#02H	; 2 			;[INF] 4, 1
+; line  1368
+$DGL	0,57
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+; line  1369
+$DGL	0,58
+	clrb	!_OperFlag					;[INF] 3, 1
+; line  1370
+$DGL	0,59
+	oneb	!_F_Remote_OperStop				;[INF] 3, 1
+??eb07_SC_MainOperStep20:
+; line  1371
+?L0734:
+; line  1372
+; line  1372
+$DGL	0,61
+??ef_SC_MainOperStep20:
+	ret							;[INF] 1, 6
+??ee_SC_MainOperStep20:
+; line  1381
+_SC_MainOperStep30:
+$DGL	1,1862
+??bf_SC_MainOperStep30:
+; line  1383
+$DGL	0,3
+	call	!!_KeyScanService				;[INF] 4, 3
+; line  1385
+$DGL	0,5
+	mov	a,!_M_SelClrStep_30				;[INF] 3, 1
+	cmp0	a						;[INF] 1, 1
+	bz	$?L0740						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0741						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0742						;[INF] 2, 4
+	br	$?L0743						;[INF] 2, 3
+??bb00_SC_MainOperStep30:
+; line  1386
+?L0740:
+; line  1387
+$DGL	0,7
+	call	!!_SelfCleanning_Before				;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0739						;[INF] 2, 4
+??bb01_SC_MainOperStep30:
+; line  1388
+$DGL	0,8
+	movw	ax,#04B0H	; 1200 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+; line  1389
+$DGL	0,9
+	oneb	!_M_SelClrStep_30				;[INF] 3, 1
+??eb01_SC_MainOperStep30:
+; line  1390
+; line  1391
+$DGL	0,11
+	br	$?L0739						;[INF] 2, 3
+; line  1393
+?L0741:
+; line  1394
+$DGL	0,14
+	set1	P0.6						;[INF] 3, 2
+; line  1395
+$DGL	0,15
+	set1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1396
+$DGL	0,16
+	cmp	!_Move_Cnt,#02H	; 2 				;[INF] 4, 1
+	sknz							;[INF] 2, 1
+??bb02_SC_MainOperStep30:
+	set1	!_OperFlag.0					;[INF] 4, 2
+??eb02_SC_MainOperStep30:
+?L0748:
+; line  1397
+$DGL	0,17
+	movw	ax,#04B0H	; 1200 				;[INF] 3, 1
+	push	ax						;[INF] 1, 1
+	mov	x,!_D_RxFrontFvVal				;[INF] 3, 1
+	clrb	a						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	x,#03H	; 3 					;[INF] 2, 1
+	call	!!_Massage_Move_Control				;[INF] 4, 3
+	addw	sp,#04H	; 4 					;[INF] 2, 1
+; line  1399
+$DGL	0,19
+	clrw	ax						;[INF] 1, 1
+	cmpw	ax,!_T_OperTime					;[INF] 3, 1
+	bnz	$?L0739						;[INF] 2, 4
+??bb03_SC_MainOperStep30:
+; line  1400
+$DGL	0,20
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1401
+$DGL	0,21
+	mov	!_M_SelClrStep_30,#02H	; 2 			;[INF] 4, 1
+; line  1402
+$DGL	0,22
+	clrb	!_OperFlag					;[INF] 3, 1
+; line  1403
+$DGL	0,23
+	oneb	!_F_Remote_OperStop				;[INF] 3, 1
+??eb03_SC_MainOperStep30:
+; line  1404
+; line  1405
+$DGL	0,25
+	br	$?L0739						;[INF] 2, 3
+; line  1407
+?L0742:
+; line  1408
+$DGL	0,28
+	call	!!_AfterSelfCln					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0739						;[INF] 2, 4
+??bb04_SC_MainOperStep30:
+; line  1409
+$DGL	0,29
+	clrb	!_M_SelClrStep_30				;[INF] 3, 1
+; line  1413
+$DGL	0,33
+	ret							;[INF] 1, 6
+??eb04_SC_MainOperStep30:
+; line  1414
+; line  1415
+; line  1417
+?L0743:
+; line  1418
+$DGL	0,38
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1419
+$DGL	0,39
+	clr1	P0.6						;[INF] 3, 2
+; line  1420
+$DGL	0,40
+	clrw	ax						;[INF] 1, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line  1421
+$DGL	0,41
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1422
+$DGL	0,42
+	clrb	!_M_SelClrStep_30				;[INF] 3, 1
+; line  1423
+??eb00_SC_MainOperStep30:
+; line  1424
+?L0739:
+; line  1426
+$DGL	0,46
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$?L0756					;[INF] 3, 5
+	bt	a.5,$?L0756					;[INF] 3, 5
+	bf	a.6,$?L0754					;[INF] 3, 5
+?L0756:
+??bb05_SC_MainOperStep30:
+; line  1427
+$DGL	0,47
+	mov	!_M_SelClrStep_30,#02H	; 2 			;[INF] 4, 1
+; line  1428
+$DGL	0,48
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+??eb05_SC_MainOperStep30:
+; line  1429
+$DGL	0,49
+	ret							;[INF] 1, 6
+?L0754:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.7,$?L0757					;[INF] 3, 5
+??bb06_SC_MainOperStep30:
+; line  1430
+$DGL	0,50
+	mov	!_M_SelClrStep_30,#02H	; 2 			;[INF] 4, 1
+; line  1431
+$DGL	0,51
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+??eb06_SC_MainOperStep30:
+; line  1432
+$DGL	0,52
+	ret							;[INF] 1, 6
+?L0757:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.0,$?L0761					;[INF] 3, 5
+	mov	a,!_DI_SeatLevel				;[INF] 3, 1
+	bt	a.0,$?L0759					;[INF] 3, 5
+?L0761:
+??bb07_SC_MainOperStep30:
+; line  1433
+$DGL	0,53
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1434
+$DGL	0,54
+	mov	!_M_SelClrStep_30,#02H	; 2 			;[INF] 4, 1
+; line  1435
+$DGL	0,55
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+; line  1436
+$DGL	0,56
+	clrb	!_OperFlag					;[INF] 3, 1
+; line  1437
+$DGL	0,57
+	oneb	!_F_Remote_OperStop				;[INF] 3, 1
+??eb07_SC_MainOperStep30:
+; line  1438
+$DGL	0,58
+	ret							;[INF] 1, 6
+?L0759:
+	mov	a,!_B_KeyBackUp_1+1				;[INF] 3, 1
+	bf	a.7,$?L0764					;[INF] 3, 5
+??bb08_SC_MainOperStep30:
+; line  1439
+$DGL	0,59
+	cmp	!_M_SelClrStep_30,#01H	; 1 			;[INF] 4, 1
+	bnz	$?L0764						;[INF] 2, 4
+??bb09_SC_MainOperStep30:
+; line  1440
+$DGL	0,60
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1441
+$DGL	0,61
+	mov	!_B_OperModeBefore,#03H	; 3 			;[INF] 4, 1
+; line  1442
+$DGL	0,62
+	mov	!_M_AutoOperMode,#03H	; 3 			;[INF] 4, 1
+; line  1443
+$DGL	0,63
+	clrb	!_M_SelClrStep_30				;[INF] 3, 1
+; line  1444
+$DGL	0,64
+	mov	!_M_OPStep,#04H	; 4 				;[INF] 4, 1
+??eb09_SC_MainOperStep30:
+; line  1445
+?L0764:
+??eb08_SC_MainOperStep30:
+; line  1446
+; line  1447
+; line  1447
+$DGL	0,67
+??ef_SC_MainOperStep30:
+	ret							;[INF] 1, 6
+??ee_SC_MainOperStep30:
+; line  1456
+_SC_MainOperStep40:
+$DGL	1,1908
+??bf_SC_MainOperStep40:
+; line  1458
+$DGL	0,3
+	call	!!_KeyScanService				;[INF] 4, 3
+; line  1460
+$DGL	0,5
+	mov	a,!_M_SelClrStep_40				;[INF] 3, 1
+	cmp0	a						;[INF] 1, 1
+	bz	$?L0769						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0770						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0771						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0772						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0773					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0774					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0775					;[INF] 3, 3
+	dec	a						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+	br	$!?L0776					;[INF] 3, 3
+	br	$!?L0777					;[INF] 3, 3
+??bb00_SC_MainOperStep40:
+; line  1461
+?L0769:
+; line  1462
+$DGL	0,7
+	set1	P0.6						;[INF] 3, 2
+; line  1463
+$DGL	0,8
+	set1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1464
+$DGL	0,9
+	movw	ax,!_T_OperTime					;[INF] 3, 1
+	cmpw	ax,#02BDH	; 701 				;[INF] 3, 1
+	bc	$?L0780						;[INF] 2, 4
+??bb01_SC_MainOperStep40:
+; line  1465
+$DGL	0,10
+	call	!!_Auto_NozzleControl				;[INF] 4, 3
+; line  1466
+$DGL	0,11
+	call	!!_Auto_FlowValveControl			;[INF] 4, 3
+??eb01_SC_MainOperStep40:
+; line  1467
+$DGL	0,12
+	br	$?L0781						;[INF] 2, 3
+?L0780:
+??bb02_SC_MainOperStep40:
+; line  1468
+$DGL	0,13
+	set1	!_OperFlag.0					;[INF] 4, 2
+; line  1469
+$DGL	0,14
+	oneb	!_M_SelClrStep_40				;[INF] 3, 1
+??eb02_SC_MainOperStep40:
+; line  1470
+?L0781:
+; line  1471
+$DGL	0,16
+	br	$!?L0768					;[INF] 3, 3
+; line  1473
+?L0770:
+; line  1474
+$DGL	0,19
+	call	!!_Auto_NozzleControl				;[INF] 4, 3
+; line  1475
+$DGL	0,20
+	call	!!_Auto_FlowValveControl			;[INF] 4, 3
+; line  1477
+$DGL	0,22
+	movw	ax,!_T_OperTime					;[INF] 3, 1
+	cmpw	ax,#01F4H	; 500 				;[INF] 3, 1
+	bnc	$?L0782						;[INF] 2, 4
+??bb03_SC_MainOperStep40:
+; line  1478
+$DGL	0,23
+	set1	!_OperFlag.1					;[INF] 4, 2
+; line  1479
+$DGL	0,24
+	mov	!_M_SelClrStep_40,#02H	; 2 			;[INF] 4, 1
+??eb03_SC_MainOperStep40:
+; line  1480
+?L0782:
+; line  1481
+$DGL	0,26
+	br	$!?L0768					;[INF] 3, 3
+; line  1483
+?L0771:
+; line  1484
+$DGL	0,29
+	call	!!_Auto_NozzleControl				;[INF] 4, 3
+; line  1485
+$DGL	0,30
+	call	!!_Auto_FlowValveControl			;[INF] 4, 3
+; line  1487
+$DGL	0,32
+	clrw	ax						;[INF] 1, 1
+	cmpw	ax,!_T_OperTime					;[INF] 3, 1
+	bnz	$?L0784						;[INF] 2, 4
+??bb04_SC_MainOperStep40:
+; line  1488
+$DGL	0,33
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1489
+$DGL	0,34
+	clr1	P0.6						;[INF] 3, 2
+; line  1490
+$DGL	0,35
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1491
+$DGL	0,36
+	mov	!_T_SolOffWait,#01EH	; 30 			;[INF] 4, 1
+; line  1492
+$DGL	0,37
+	mov	!_M_SelClrStep_40,#03H	; 3 			;[INF] 4, 1
+??eb04_SC_MainOperStep40:
+; line  1493
+?L0784:
+; line  1494
+$DGL	0,39
+	br	$!?L0768					;[INF] 3, 3
+; line  1496
+?L0772:
+; line  1497
+$DGL	0,42
+	cmp0	!_T_SolOffWait					;[INF] 3, 1
+	bnz	$?L0786						;[INF] 2, 4
+??bb05_SC_MainOperStep40:
+; line  1498
+$DGL	0,43
+	mov	!_M_SelClrStep_40,#04H	; 4 			;[INF] 4, 1
+; line  1499
+$DGL	0,44
+	clrb	!_OperFlag					;[INF] 3, 1
+??eb05_SC_MainOperStep40:
+; line  1500
+?L0786:
+; line  1501
+$DGL	0,46
+	br	$!?L0768					;[INF] 3, 3
+; line  1503
+?L0773:
+; line  1504
+$DGL	0,49
+	call	!!_AfterSelfCln					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0788						;[INF] 2, 4
+??bb06_SC_MainOperStep40:
+; line  1505
+$DGL	0,50
+	clrb	!_F_NozzleCheck					;[INF] 3, 1
+; line  1506
+$DGL	0,51
+	clrb	!_F_CompulsionStop				;[INF] 3, 1
+; line  1507
+$DGL	0,52
+	clrb	!_M_SelClrStep_40				;[INF] 3, 1
+; line  1508
+$DGL	0,53
+	ret							;[INF] 1, 6
+??eb06_SC_MainOperStep40:
+; line  1510
+?L0788:
+; line  1511
+$DGL	0,56
+	br	$?L0768						;[INF] 2, 3
+; line  1513
+?L0774:
+; line  1514
+$DGL	0,59
+	mov	!_B_OperModeBefore,#06H	; 6 			;[INF] 4, 1
+; line  1515
+$DGL	0,60
+	oneb	!_F_CompulsionStop				;[INF] 3, 1
+; line  1516
+$DGL	0,61
+	movw	ax,#079EH	; 1950 				;[INF] 3, 1
+	call	!!_DryArm_Set					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0768						;[INF] 2, 4
+??bb07_SC_MainOperStep40:
+; line  1517
+$DGL	0,62
+	movw	ax,#0708H	; 1800 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line  1518
+$DGL	0,63
+	mov	!_D_RxDryTempVal,#02H	; 2 			;[INF] 4, 1
+; line  1520
+$DGL	0,65
+	oneb	!_D_RxDryFanVal					;[INF] 3, 1
+; line  1525
+$DGL	0,70
+	oneb	!_f_DryTurboOper				;[INF] 3, 1
+; line  1526
+$DGL	0,71
+	mov	!_M_SelClrStep_40,#06H	; 6 			;[INF] 4, 1
+??eb07_SC_MainOperStep40:
+; line  1527
+; line  1528
+$DGL	0,73
+	br	$?L0768						;[INF] 2, 3
+; line  1530
+?L0775:
+; line  1531
+$DGL	0,76
+	set1	!_F_HeaterOper.2				;[INF] 4, 2
+; line  1532
+$DGL	0,77
+	set1	!_F_Dry_Operflag.0				;[INF] 4, 2
+; line  1533
+$DGL	0,78
+	mov	b,!_D_RxDryFanVal				;[INF] 3, 1
+	mov	a,_DT_DYFan[b]					;[INF] 3, 1
+	shrw	ax,8						;[INF] 2, 1
+	call	!!_DryFan_Oper					;[INF] 4, 3
+; line  1535
+$DGL	0,80
+	clrw	ax						;[INF] 1, 1
+	cmpw	ax,!_T_OperTime					;[INF] 3, 1
+	bnz	$?L0768						;[INF] 2, 4
+??bb08_SC_MainOperStep40:
+; line  1536
+$DGL	0,81
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1537
+$DGL	0,82
+	movw	!_B_KeyBackUp_2,ax				;[INF] 3, 1
+; line  1538
+$DGL	0,83
+	mov	!_M_SelClrStep_40,#07H	; 7 			;[INF] 4, 1
+; line  1539
+$DGL	0,84
+	oneb	!_F_CompulsionStop				;[INF] 3, 1
+??eb08_SC_MainOperStep40:
+; line  1540
+; line  1541
+$DGL	0,86
+	br	$?L0768						;[INF] 2, 3
+; line  1543
+?L0776:
+; line  1544
+$DGL	0,89
+	call	!!_AfterSelfCln					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0768						;[INF] 2, 4
+??bb09_SC_MainOperStep40:
+; line  1545
+$DGL	0,90
+	clrb	!_F_NozzleCheck					;[INF] 3, 1
+; line  1546
+$DGL	0,91
+	clrb	!_M_SelClrStep_40				;[INF] 3, 1
+; line  1547
+$DGL	0,92
+	clrb	!_F_CompulsionStop				;[INF] 3, 1
+; line  1548
+$DGL	0,93
+	ret							;[INF] 1, 6
+??eb09_SC_MainOperStep40:
+; line  1549
+; line  1550
+; line  1552
+?L0777:
+; line  1553
+$DGL	0,98
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1554
+$DGL	0,99
+	clr1	P0.6						;[INF] 3, 2
+; line  1555
+$DGL	0,100
+	clrw	ax						;[INF] 1, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line  1556
+$DGL	0,101
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1557
+$DGL	0,102
+	clrb	!_M_SelClrStep_40				;[INF] 3, 1
+; line  1558
+??eb00_SC_MainOperStep40:
+; line  1559
+?L0768:
+; line  1561
+$DGL	0,106
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.2,$?L0796					;[INF] 3, 5
+??bb0A_SC_MainOperStep40:
+; line  1562
+$DGL	0,107
+	cmp	!_M_AutoOperMode,#01H	; 1 			;[INF] 4, 1
+	bz	$?L0798						;[INF] 2, 4
+??bb0B_SC_MainOperStep40:
+; line  1563
+$DGL	0,108
+	mov	!_M_SelClrStep_40,#07H	; 7 			;[INF] 4, 1
+??eb0B_SC_MainOperStep40:
+; line  1564
+$DGL	0,109
+	br	$?L0799						;[INF] 2, 3
+?L0798:
+??bb0C_SC_MainOperStep40:
+; line  1565
+$DGL	0,110
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+??eb0C_SC_MainOperStep40:
+; line  1566
+?L0799:
+??eb0A_SC_MainOperStep40:
+; line  1567
+$DGL	0,112
+	ret							;[INF] 1, 6
+?L0796:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.4,$?L0800					;[INF] 3, 5
+??bb0D_SC_MainOperStep40:
+; line  1568
+$DGL	0,113
+	cmp	!_M_AutoOperMode,#03H	; 3 			;[INF] 4, 1
+	bz	$?L0802						;[INF] 2, 4
+??bb0E_SC_MainOperStep40:
+; line  1569
+$DGL	0,114
+	mov	!_M_SelClrStep_40,#07H	; 7 			;[INF] 4, 1
+??eb0E_SC_MainOperStep40:
+; line  1570
+$DGL	0,115
+	br	$?L0803						;[INF] 2, 3
+?L0802:
+??bb0F_SC_MainOperStep40:
+; line  1571
+$DGL	0,116
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+??eb0F_SC_MainOperStep40:
+; line  1572
+?L0803:
+??eb0D_SC_MainOperStep40:
+; line  1573
+$DGL	0,118
+	ret							;[INF] 1, 6
+?L0800:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.7,$?L0804					;[INF] 3, 5
+??bb10_SC_MainOperStep40:
+; line  1574
+$DGL	0,119
+	cmp	!_M_SelClrStep_40,#05H	; 5 			;[INF] 4, 1
+	bnc	$?L0806						;[INF] 2, 4
+??bb11_SC_MainOperStep40:
+; line  1575
+$DGL	0,120
+	mov	!_M_SelClrStep_40,#07H	; 7 			;[INF] 4, 1
+; line  1576
+$DGL	0,121
+	clrb	!_OperFlag					;[INF] 3, 1
+??eb11_SC_MainOperStep40:
+; line  1577
+$DGL	0,122
+	ret							;[INF] 1, 6
+?L0806:
+??bb12_SC_MainOperStep40:
+; line  1578
+$DGL	0,123
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+??eb12_SC_MainOperStep40:
+; line  1579
+??eb10_SC_MainOperStep40:
+; line  1580
+$DGL	0,125
+	ret							;[INF] 1, 6
+?L0804:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.6,$?L0810					;[INF] 3, 5
+	bf	a.5,$?L0808					;[INF] 3, 5
+?L0810:
+??bb13_SC_MainOperStep40:
+; line  1581
+$DGL	0,126
+	mov	!_M_SelClrStep_40,#07H	; 7 			;[INF] 4, 1
+; line  1582
+$DGL	0,127
+	clrb	!_OperFlag					;[INF] 3, 1
+??eb13_SC_MainOperStep40:
+; line  1583
+$DGL	0,128
+	ret							;[INF] 1, 6
+?L0808:
+	mov	a,!_B_KeyBackUp_1+1				;[INF] 3, 1
+	bf	a.7,$?L0811					;[INF] 3, 5
+??bb14_SC_MainOperStep40:
+; line  1584
+$DGL	0,129
+	cmp	!_M_SelClrStep_40,#04H	; 4 			;[INF] 4, 1
+	bz	$?L0815						;[INF] 2, 4
+??bb15_SC_MainOperStep40:
+; line  1585
+$DGL	0,130
+	oneb	!_M_AutoOperMode				;[INF] 3, 1
+; line  1586
+$DGL	0,131
+	mov	!_M_SelClrStep_40,#07H	; 7 			;[INF] 4, 1
+; line  1587
+$DGL	0,132
+	mov	!_M_OPStep,#04H	; 4 				;[INF] 4, 1
+??eb15_SC_MainOperStep40:
+; line  1588
+??eb14_SC_MainOperStep40:
+; line  1589
+$DGL	0,134
+	ret							;[INF] 1, 6
+?L0811:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.0,$?L0817					;[INF] 3, 5
+	mov	a,!_DI_SeatLevel				;[INF] 3, 1
+	bt	a.0,$?L0815					;[INF] 3, 5
+?L0817:
+??bb16_SC_MainOperStep40:
+; line  1590
+$DGL	0,135
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1591
+$DGL	0,136
+	clrb	!_OperFlag					;[INF] 3, 1
+; line  1592
+$DGL	0,137
+	mov	!_M_SelClrStep_40,#07H	; 7 			;[INF] 4, 1
+??eb16_SC_MainOperStep40:
+; line  1593
+?L0815:
+??bb17_SC_MainOperStep40:
+??eb17_SC_MainOperStep40:
+; line  1594
+; line  1594
+$DGL	0,139
+??ef_SC_MainOperStep40:
+	ret							;[INF] 1, 6
+??ee_SC_MainOperStep40:
+; line  1605
+_SC_MainOperStep50:
+$DGL	1,2010
+	push	hl						;[INF] 1, 1
+??bf_SC_MainOperStep50:
+; line  1606
+$DGL	0,2
+	mov	l,#00H	; 0 					;[INF] 2, 1
+; line  1608
+$DGL	0,4
+	call	!!_KeyScanService				;[INF] 4, 3
+; line  1610
+$DGL	0,6
+	mov	a,!_M_SelClrStep_50				;[INF] 3, 1
+	cmp0	a						;[INF] 1, 1
+	bz	$?L0821						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0822						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0823						;[INF] 2, 4
+	br	$?L0824						;[INF] 2, 3
+??bb00_SC_MainOperStep50:
+; line  1611
+?L0821:
+; line  1612
+$DGL	0,8
+	call	!!_SelfCleanning_Before				;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0820						;[INF] 2, 4
+??bb01_SC_MainOperStep50:
+; line  1613
+$DGL	0,9
+	movw	ax,#04B0H	; 1200 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+	movw	!_D_OperTime,ax					;[INF] 3, 1
+; line  1614
+$DGL	0,10
+	oneb	!_M_SelClrStep_50				;[INF] 3, 1
+??eb01_SC_MainOperStep50:
+; line  1615
+; line  1616
+$DGL	0,12
+	br	$?L0820						;[INF] 2, 3
+; line  1618
+?L0822:
+; line  1619
+$DGL	0,15
+	set1	P0.6						;[INF] 3, 2
+; line  1620
+$DGL	0,16
+	set1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1621
+$DGL	0,17
+	movw	ax,#04B0H	; 1200 				;[INF] 3, 1
+	push	ax						;[INF] 1, 1
+	mov	x,!_D_RxKidsFvVal				;[INF] 3, 1
+	clrb	a						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	x,#05H	; 5 					;[INF] 2, 1
+	call	!!_Massage_Move_Control				;[INF] 4, 3
+	addw	sp,#04H	; 4 					;[INF] 2, 1
+; line  1623
+$DGL	0,19
+	clrw	ax						;[INF] 1, 1
+	cmpw	ax,!_T_OperTime					;[INF] 3, 1
+	bnz	$?L0820						;[INF] 2, 4
+??bb02_SC_MainOperStep50:
+; line  1624
+$DGL	0,20
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1625
+$DGL	0,21
+	mov	!_M_SelClrStep_50,#02H	; 2 			;[INF] 4, 1
+; line  1626
+$DGL	0,22
+	clrb	!_Move_Cnt					;[INF] 3, 1
+; line  1627
+$DGL	0,23
+	clrb	!_OperFlag					;[INF] 3, 1
+; line  1628
+$DGL	0,24
+	clrb	!_D_RxKidsFvVal					;[INF] 3, 1
+	clrb	!_D_RxKidsFvVal_Backup				;[INF] 3, 1
+; line  1629
+$DGL	0,25
+	mov	!_D_RxKidsNzVal,#04H	; 4 			;[INF] 4, 1
+??eb02_SC_MainOperStep50:
+; line  1630
+; line  1631
+$DGL	0,27
+	br	$?L0820						;[INF] 2, 3
+; line  1633
+?L0823:
+; line  1634
+$DGL	0,30
+	call	!!_AfterSelfCln					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0820						;[INF] 2, 4
+??bb03_SC_MainOperStep50:
+; line  1635
+$DGL	0,31
+	clrb	!_M_SelClrStep_50				;[INF] 3, 1
+; line  1636
+$DGL	0,32
+	br	$?L0838						;[INF] 2, 3
+??eb03_SC_MainOperStep50:
+; line  1637
+; line  1638
+; line  1640
+?L0824:
+; line  1641
+$DGL	0,37
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1642
+$DGL	0,38
+	clr1	P0.6						;[INF] 3, 2
+; line  1643
+$DGL	0,39
+	clrw	ax						;[INF] 1, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line  1644
+$DGL	0,40
+	clrb	!_M_SelClrStep_50				;[INF] 3, 1
+; line  1645
+$DGL	0,41
+	br	$?L0838						;[INF] 2, 3
+; line  1646
+??eb00_SC_MainOperStep50:
+; line  1647
+?L0820:
+; line  1649
+$DGL	0,45
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.5,$?L0835					;[INF] 3, 5
+	bt	a.4,$?L0835					;[INF] 3, 5
+	bf	a.2,$?L0833					;[INF] 3, 5
+?L0835:
+??bb04_SC_MainOperStep50:
+; line  1651
+$DGL	0,47
+	mov	!_M_SelClrStep_50,#02H	; 2 			;[INF] 4, 1
+; line  1652
+$DGL	0,48
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+??eb04_SC_MainOperStep50:
+; line  1653
+$DGL	0,49
+	br	$?L0838						;[INF] 2, 3
+?L0833:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.7,$?L0836					;[INF] 3, 5
+??bb05_SC_MainOperStep50:
+; line  1654
+$DGL	0,50
+	mov	!_M_SelClrStep_50,#02H	; 2 			;[INF] 4, 1
+; line  1655
+$DGL	0,51
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+??eb05_SC_MainOperStep50:
+; line  1656
+$DGL	0,52
+	br	$?L0838						;[INF] 2, 3
+?L0836:
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.0,$?L0838					;[INF] 3, 5
+??bb06_SC_MainOperStep50:
+; line  1657
+$DGL	0,53
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1658
+$DGL	0,54
+	mov	!_M_SelClrStep_50,#02H	; 2 			;[INF] 4, 1
+; line  1659
+$DGL	0,55
+	clrb	!_M_BeforeSelfcln				;[INF] 3, 1
+; line  1660
+$DGL	0,56
+	clrb	!_OperFlag					;[INF] 3, 1
+??eb06_SC_MainOperStep50:
+; line  1661
+?L0838:
+??bb07_SC_MainOperStep50:
+??eb07_SC_MainOperStep50:
+; line  1662
+; line  1662
+$DGL	0,58
+??ef_SC_MainOperStep50:
+	pop	hl						;[INF] 1, 1
+	ret							;[INF] 1, 6
+??ee_SC_MainOperStep50:
+; line  1672
+_SC_MainOperStep60:
+$DGL	1,2049
+	push	hl						;[INF] 1, 1
+??bf_SC_MainOperStep60:
+; line  1673
+$DGL	0,2
+	mov	l,#00H	; 0 					;[INF] 2, 1
+; line  1675
+$DGL	0,4
+	call	!!_KeyScanService				;[INF] 4, 3
+; line  1678
+$DGL	0,7
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.2,$?L0844					;[INF] 3, 5
+	bt	a.5,$?L0844					;[INF] 3, 5
+	bt	a.4,$?L0844					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1+1				;[INF] 3, 1
+	bt	a.7,$?L0844					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.6,$?L0842					;[INF] 3, 5
+?L0844:
+??bb00_SC_MainOperStep60:
+; line  1679
+$DGL	0,8
+	clrw	ax						;[INF] 1, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line  1680
+$DGL	0,9
+	mov	!_M_SelClrStep_60,#03H	; 3 			;[INF] 4, 1
+??eb00_SC_MainOperStep60:
+; line  1681
+?L0842:
+; line  1683
+$DGL	0,12
+	mov	a,!_DI_SeatLevel				;[INF] 3, 1
+	bf	a.0,$?L0847					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bf	a.0,$?L0845					;[INF] 3, 5
+?L0847:
+??bb01_SC_MainOperStep60:
+; line  1684
+$DGL	0,13
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1685
+$DGL	0,14
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line  1686
+$DGL	0,15
+	mov	!_M_SelClrStep_60,#03H	; 3 			;[INF] 4, 1
+??eb01_SC_MainOperStep60:
+; line  1688
+?L0845:
+; line  1690
+$DGL	0,19
+	mov	a,!_M_SelClrStep_60				;[INF] 3, 1
+	cmp0	a						;[INF] 1, 1
+	bz	$?L0849						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0850						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0851						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0852						;[INF] 2, 4
+	br	$?L0853						;[INF] 2, 3
+??bb02_SC_MainOperStep60:
+; line  1691
+?L0849:
+; line  1692
+$DGL	0,21
+	clr1	!_F_HeaterOper.2				;[INF] 4, 2
+; line  1693
+$DGL	0,22
+	clrw	ax						;[INF] 1, 1
+	call	!!_DryFan_Oper					;[INF] 4, 3
+; line  1694
+$DGL	0,23
+	oneb	!_M_SelClrStep_60				;[INF] 3, 1
+; line  1695
+$DGL	0,24
+	br	$?L0848						;[INF] 2, 3
+; line  1697
+?L0850:
+; line  1698
+$DGL	0,27
+	movw	ax,#079EH	; 1950 				;[INF] 3, 1
+	call	!!_DryArm_Set					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0848						;[INF] 2, 4
+??bb03_SC_MainOperStep60:
+; line  1699
+$DGL	0,28
+	movw	ax,#0708H	; 1800 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line  1700
+$DGL	0,29
+	mov	!_M_SelClrStep_60,#02H	; 2 			;[INF] 4, 1
+; line  1702
+$DGL	0,31
+	oneb	!_D_RxDryFanVal					;[INF] 3, 1
+; line  1707
+$DGL	0,36
+	oneb	!_f_DryTurboOper				;[INF] 3, 1
+??eb03_SC_MainOperStep60:
+; line  1708
+; line  1709
+$DGL	0,38
+	br	$?L0848						;[INF] 2, 3
+; line  1711
+?L0851:
+; line  1712
+$DGL	0,41
+	set1	!_F_HeaterOper.2				;[INF] 4, 2
+; line  1713
+$DGL	0,42
+	mov	b,!_D_RxDryFanVal				;[INF] 3, 1
+	mov	a,_DT_DYFan[b]					;[INF] 3, 1
+	shrw	ax,8						;[INF] 2, 1
+	call	!!_DryFan_Oper					;[INF] 4, 3
+; line  1714
+$DGL	0,43
+	set1	!_F_Dry_Operflag.0				;[INF] 4, 2
+; line  1715
+$DGL	0,44
+	clrw	ax						;[INF] 1, 1
+	cmpw	ax,!_T_OperTime					;[INF] 3, 1
+	bnz	$?L0848						;[INF] 2, 4
+??bb04_SC_MainOperStep60:
+; line  1716
+$DGL	0,45
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1717
+$DGL	0,46
+	mov	!_M_SelClrStep_60,#03H	; 3 			;[INF] 4, 1
+??eb04_SC_MainOperStep60:
+; line  1718
+; line  1719
+$DGL	0,48
+	br	$?L0848						;[INF] 2, 3
+; line  1721
+?L0852:
+; line  1722
+$DGL	0,51
+	call	!!_AfterSelfCln					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0848						;[INF] 2, 4
+??bb05_SC_MainOperStep60:
+; line  1723
+$DGL	0,52
+	clrb	!_M_SelClrStep_60				;[INF] 3, 1
+; line  1727
+$DGL	0,56
+	clrb	!_B_OperModeBefore				;[INF] 3, 1
+??eb05_SC_MainOperStep60:
+; line  1728
+; line  1729
+$DGL	0,58
+	br	$?L0848						;[INF] 2, 3
+; line  1731
+?L0853:
+; line  1732
+$DGL	0,61
+	clr1	!_F_HeaterOper.2				;[INF] 4, 2
+; line  1733
+$DGL	0,62
+	clr1	!_F_Dry_Operflag.0				;[INF] 4, 2
+; line  1734
+$DGL	0,63
+	clrw	ax						;[INF] 1, 1
+	call	!!_DryFan_Oper					;[INF] 4, 3
+; line  1735
+$DGL	0,64
+	clrb	!_M_SelClrStep_60				;[INF] 3, 1
+; line  1736
+$DGL	0,65
+	clrb	!_M_OPStep					;[INF] 3, 1
+; line  1737
+??eb02_SC_MainOperStep60:
+; line  1738
+?L0848:
+; line  1739
+$DGL	0,68
+??ef_SC_MainOperStep60:
+	pop	hl						;[INF] 1, 1
+	ret							;[INF] 1, 6
+??ee_SC_MainOperStep60:
+; line  1749
+_SC_MainOperStep80:
+$DGL	1,2080
+??bf_SC_MainOperStep80:
+; line  1752
+$DGL	0,4
+	call	!!_KeyScanService				;[INF] 4, 3
+; line  1754
+$DGL	0,6
+	mov	a,!_DI_SeatLevel				;[INF] 3, 1
+	bt	a.0,$?L0866					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.0,$?L0866					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_2				;[INF] 3, 1
+	bt	a.3,$?L0866					;[INF] 3, 5
+	bf	a.2,$?L0864					;[INF] 3, 5
+?L0866:
+??bb00_SC_MainOperStep80:
+; line  1756
+$DGL	0,8
+	cmp	!_M_SelClrStep_80,#04H	; 4 			;[INF] 4, 1
+	bz	$?L0867						;[INF] 2, 4
+??bb01_SC_MainOperStep80:
+; line  1757
+$DGL	0,9
+	clr1	!_B_KeyBackUp_2.2				;[INF] 4, 2
+; line  1758
+$DGL	0,10
+	clr1	!_F_CleanningKeyflag.1				;[INF] 4, 2
+; line  1759
+$DGL	0,11
+	mov	!_ToneStep,#03H	; 3 				;[INF] 4, 1
+??eb01_SC_MainOperStep80:
+; line  1760
+$DGL	0,12
+	br	$?L0876						;[INF] 2, 3
+?L0867:
+??bb02_SC_MainOperStep80:
+; line  1761
+$DGL	0,13
+	mov	a,!_B_KeyBackUp_2				;[INF] 3, 1
+	bf	a.3,$?L0869					;[INF] 3, 5
+??bb03_SC_MainOperStep80:
+; line  1762
+$DGL	0,14
+	mov	a,!_F_CleanningKeyflag				;[INF] 3, 1
+	bf	a.0,$?L0871					;[INF] 3, 5
+??bb04_SC_MainOperStep80:
+; line  1763
+$DGL	0,15
+	clr1	!_F_CleanningKeyflag.0				;[INF] 4, 2
+; line  1764
+$DGL	0,16
+	clr1	!_B_KeyBackUp_2.3				;[INF] 4, 2
+??eb04_SC_MainOperStep80:
+; line  1765
+$DGL	0,17
+	br	$?L0876						;[INF] 2, 3
+?L0871:
+??bb05_SC_MainOperStep80:
+; line  1766
+$DGL	0,18
+	set1	!_F_CleanningKeyflag.0				;[INF] 4, 2
+; line  1767
+$DGL	0,19
+	set1	!_B_KeyBackUp_2.3				;[INF] 4, 2
+??eb05_SC_MainOperStep80:
+; line  1768
+??eb03_SC_MainOperStep80:
+; line  1769
+$DGL	0,21
+	br	$?L0876						;[INF] 2, 3
+?L0869:
+	mov	a,!_B_KeyBackUp_2				;[INF] 3, 1
+	bf	a.2,$?L0876					;[INF] 3, 5
+??bb06_SC_MainOperStep80:
+; line  1770
+$DGL	0,22
+	mov	a,!_F_CleanningKeyflag				;[INF] 3, 1
+	bf	a.1,$?L0875					;[INF] 3, 5
+??bb07_SC_MainOperStep80:
+; line  1771
+$DGL	0,23
+	clr1	!_F_CleanningKeyflag.1				;[INF] 4, 2
+; line  1772
+$DGL	0,24
+	clr1	!_B_KeyBackUp_2.2				;[INF] 4, 2
+??eb07_SC_MainOperStep80:
+; line  1773
+$DGL	0,25
+	br	$?L0876						;[INF] 2, 3
+?L0875:
+??bb08_SC_MainOperStep80:
+; line  1774
+$DGL	0,26
+	set1	!_F_CleanningKeyflag.1				;[INF] 4, 2
+; line  1775
+$DGL	0,27
+	set1	!_B_KeyBackUp_2.2				;[INF] 4, 2
+??eb08_SC_MainOperStep80:
+; line  1776
+?L0876:
+??eb06_SC_MainOperStep80:
+; line  1777
+??bb09_SC_MainOperStep80:
+??eb09_SC_MainOperStep80:
+??eb02_SC_MainOperStep80:
+; line  1778
+; line  1780
+$DGL	0,32
+	mov	!_M_SelClrStep_80,#04H	; 4 			;[INF] 4, 1
+??eb00_SC_MainOperStep80:
+; line  1781
+?L0864:
+; line  1783
+$DGL	0,35
+	mov	a,!_M_SelClrStep_80				;[INF] 3, 1
+	cmp0	a						;[INF] 1, 1
+	bz	$?L0878						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0879						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0880						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0881						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0882						;[INF] 2, 4
+	br	$!?L0883					;[INF] 3, 3
+??bb0A_SC_MainOperStep80:
+; line  1784
+?L0878:
+; line  1785
+$DGL	0,37
+	clr1	P0.6						;[INF] 3, 2
+; line  1786
+$DGL	0,38
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1787
+$DGL	0,39
+	movw	!_B_KeyBackUp_2,ax				;[INF] 3, 1
+; line  1788
+$DGL	0,40
+	oneb	!_M_SelClrStep_80				;[INF] 3, 1
+; line  1789
+$DGL	0,41
+	clrb	!_B_OperModeBefore				;[INF] 3, 1
+; line  1790
+$DGL	0,42
+	ret							;[INF] 1, 6
+; line  1792
+?L0879:
+; line  1793
+$DGL	0,45
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0654H	; 1620 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0886						;[INF] 2, 4
+??bb0B_SC_MainOperStep80:
+; line  1794
+$DGL	0,46
+	movw	ax,#012CH	; 300 				;[INF] 3, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line  1795
+$DGL	0,47
+	mov	!_M_SelClrStep_80,#02H	; 2 			;[INF] 4, 1
+??eb0B_SC_MainOperStep80:
+; line  1796
+?L0886:
+; line  1797
+$DGL	0,49
+	ret							;[INF] 1, 6
+; line  1799
+?L0880:
+; line  1800
+$DGL	0,52
+	set1	P0.6						;[INF] 3, 2
+; line  1801
+$DGL	0,53
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#07D0H	; 2000 				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb0C_SC_MainOperStep80:
+; line  1802
+$DGL	0,54
+	mov	!_M_SelClrStep_80,#03H	; 3 			;[INF] 4, 1
+??eb0C_SC_MainOperStep80:
+; line  1803
+?L0888:
+; line  1804
+$DGL	0,56
+	ret							;[INF] 1, 6
+; line  1806
+?L0881:
+; line  1807
+$DGL	0,59
+	set1	P0.6						;[INF] 3, 2
+; line  1808
+$DGL	0,60
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#03E8H	; 1000 				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb0D_SC_MainOperStep80:
+; line  1809
+$DGL	0,61
+	mov	!_M_SelClrStep_80,#02H	; 2 			;[INF] 4, 1
+??eb0D_SC_MainOperStep80:
+; line  1810
+?L0890:
+; line  1812
+$DGL	0,64
+	clrw	ax						;[INF] 1, 1
+	cmpw	ax,!_T_OperTime					;[INF] 3, 1
+	sknz							;[INF] 2, 1
+??bb0E_SC_MainOperStep80:
+; line  1813
+$DGL	0,65
+	mov	!_M_SelClrStep_80,#04H	; 4 			;[INF] 4, 1
+??eb0E_SC_MainOperStep80:
+; line  1814
+?L0892:
+; line  1815
+$DGL	0,67
+	ret							;[INF] 1, 6
+; line  1816
+?L0882:
+; line  1817
+$DGL	0,69
+	call	!!_AfterSelfCln					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0894						;[INF] 2, 4
+??bb0F_SC_MainOperStep80:
+; line  1818
+$DGL	0,70
+	clrb	!_M_SelClrStep_80				;[INF] 3, 1
+; line  1819
+$DGL	0,71
+	clrb	!_B_OperModeBefore				;[INF] 3, 1
+; line  1820
+$DGL	0,72
+	mov	a,!_B_KeyBackUp_2				;[INF] 3, 1
+	bf	a.3,$?L0896					;[INF] 3, 5
+??bb10_SC_MainOperStep80:
+; line  1821
+$DGL	0,73
+	mov	!_M_OPStep,#08H	; 8 				;[INF] 4, 1
+??eb10_SC_MainOperStep80:
+; line  1822
+$DGL	0,74
+	br	$?L0899						;[INF] 2, 3
+?L0896:
+	mov	a,!_B_KeyBackUp_2				;[INF] 3, 1
+	bf	a.2,$?L0898					;[INF] 3, 5
+??bb11_SC_MainOperStep80:
+; line  1823
+$DGL	0,75
+	mov	!_M_OPStep,#07H	; 7 				;[INF] 4, 1
+??eb11_SC_MainOperStep80:
+; line  1824
+$DGL	0,76
+	br	$?L0899						;[INF] 2, 3
+?L0898:
+??bb12_SC_MainOperStep80:
+; line  1825
+$DGL	0,77
+	clrb	!_M_OPStep					;[INF] 3, 1
+??eb12_SC_MainOperStep80:
+; line  1826
+?L0899:
+; line  1827
+$DGL	0,79
+	clrb	!_F_CleanningKeyflag				;[INF] 3, 1
+; line  1828
+$DGL	0,80
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1829
+$DGL	0,81
+	movw	!_B_KeyBackUp_2,ax				;[INF] 3, 1
+??eb0F_SC_MainOperStep80:
+; line  1830
+?L0894:
+; line  1831
+$DGL	0,83
+	ret							;[INF] 1, 6
+; line  1832
+?L0883:
+; line  1833
+$DGL	0,85
+	clrw	ax						;[INF] 1, 1
+	movw	!_T_OperTime,ax					;[INF] 3, 1
+; line  1834
+$DGL	0,86
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1835
+$DGL	0,87
+	clr1	P0.6						;[INF] 3, 2
+; line  1836
+$DGL	0,88
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,!_RearLocation				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb13_SC_MainOperStep80:
+; line  1837
+$DGL	0,89
+	set1	!_F_NozzleCheck.0				;[INF] 4, 2
+??eb13_SC_MainOperStep80:
+; line  1838
+?L0900:
+; line  1839
+$DGL	0,91
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0654H	; 1620 				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	sknz							;[INF] 2, 1
+??bb14_SC_MainOperStep80:
+; line  1840
+$DGL	0,92
+	set1	!_F_NozzleCheck.1				;[INF] 4, 2
+??eb14_SC_MainOperStep80:
+; line  1841
+?L0902:
+; line  1843
+$DGL	0,95
+	mov	a,!_F_NozzleCheck				;[INF] 3, 1
+	bf	a.0,$?L0877					;[INF] 3, 5
+	bf	a.1,$?L0877					;[INF] 3, 5
+??bb15_SC_MainOperStep80:
+; line  1845
+$DGL	0,97
+	clrb	!_M_SelClrStep_80				;[INF] 3, 1
+; line  1846
+$DGL	0,98
+	clrb	!_M_OPStep					;[INF] 3, 1
+; line  1847
+$DGL	0,99
+	clrb	!_F_NozzleCheck					;[INF] 3, 1
+??eb15_SC_MainOperStep80:
+; line  1848
+; line  1849
+??eb0A_SC_MainOperStep80:
+; line  1850
+?L0877:
+; line  1851
+$DGL	0,103
+??ef_SC_MainOperStep80:
+	ret							;[INF] 1, 6
+??ee_SC_MainOperStep80:
+; line  1860
+_SC_MainOperStep90:
+$DGL	1,2174
+??bf_SC_MainOperStep90:
+; line  1862
+$DGL	0,3
+	call	!!_KeyScanService				;[INF] 4, 3
+; line  1864
+$DGL	0,5
+	mov	a,!_DI_SeatLevel				;[INF] 3, 1
+	bt	a.0,$?L0910					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_1				;[INF] 3, 1
+	bt	a.0,$?L0910					;[INF] 3, 5
+	mov	a,!_B_KeyBackUp_2				;[INF] 3, 1
+	bt	a.3,$?L0910					;[INF] 3, 5
+	bf	a.2,$?L0908					;[INF] 3, 5
+?L0910:
+??bb00_SC_MainOperStep90:
+; line  1866
+$DGL	0,7
+	cmp	!_M_SelClrStep_90,#03H	; 3 			;[INF] 4, 1
+	bz	$?L0911						;[INF] 2, 4
+??bb01_SC_MainOperStep90:
+; line  1867
+$DGL	0,8
+	clr1	!_B_KeyBackUp_2.3				;[INF] 4, 2
+; line  1868
+$DGL	0,9
+	clr1	!_F_CleanningKeyflag.1				;[INF] 4, 2
+; line  1869
+$DGL	0,10
+	mov	!_ToneStep,#03H	; 3 				;[INF] 4, 1
+??eb01_SC_MainOperStep90:
+; line  1870
+$DGL	0,11
+	br	$?L0913						;[INF] 2, 3
+?L0911:
+??bb02_SC_MainOperStep90:
+; line  1872
+$DGL	0,13
+	mov	a,!_B_KeyBackUp_2				;[INF] 3, 1
+	bf	a.2,$?L0913					;[INF] 3, 5
+??bb03_SC_MainOperStep90:
+; line  1873
+$DGL	0,14
+	set1	!_B_KeyBackUp_2.2				;[INF] 4, 2
+??eb03_SC_MainOperStep90:
+; line  1874
+?L0913:
+??bb04_SC_MainOperStep90:
+??eb04_SC_MainOperStep90:
+??eb02_SC_MainOperStep90:
+; line  1888
+; line  1889
+$DGL	0,30
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1890
+$DGL	0,31
+	movw	!_B_KeyBackUp_2,ax				;[INF] 3, 1
+; line  1891
+$DGL	0,32
+	mov	!_M_SelClrStep_90,#03H	; 3 			;[INF] 4, 1
+??eb00_SC_MainOperStep90:
+; line  1892
+?L0908:
+; line  1895
+$DGL	0,36
+	mov	a,!_M_SelClrStep_90				;[INF] 3, 1
+	cmp0	a						;[INF] 1, 1
+	bz	$?L0916						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0917						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0918						;[INF] 2, 4
+	dec	a						;[INF] 1, 1
+	bz	$?L0919						;[INF] 2, 4
+	br	$?L0920						;[INF] 2, 3
+??bb05_SC_MainOperStep90:
+; line  1896
+?L0916:
+; line  1897
+$DGL	0,38
+	clr1	!_F_HeaterOper.0				;[INF] 4, 2
+; line  1898
+$DGL	0,39
+	clr1	P0.6						;[INF] 3, 2
+; line  1899
+$DGL	0,40
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1900
+$DGL	0,41
+	movw	!_B_KeyBackUp_2,ax				;[INF] 3, 1
+; line  1901
+$DGL	0,42
+	oneb	!_M_SelClrStep_90				;[INF] 3, 1
+; line  1902
+$DGL	0,43
+	ret							;[INF] 1, 6
+; line  1904
+?L0917:
+; line  1906
+$DGL	0,47
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,#0834H	; 2100 				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0915						;[INF] 2, 4
+??bb06_SC_MainOperStep90:
+; line  1907
+$DGL	0,48
+	mov	!_M_SelClrStep_90,#02H	; 2 			;[INF] 4, 1
+??eb06_SC_MainOperStep90:
+; line  1908
+; line  1909
+$DGL	0,50
+	ret							;[INF] 1, 6
+; line  1916
+; line  1918
+?L0918:
+; line  1920
+$DGL	0,61
+	ret							;[INF] 1, 6
+; line  1928
+?L0919:
+; line  1929
+$DGL	0,70
+	call	!!_AfterSelfCln					;[INF] 4, 3
+	dec	c						;[INF] 1, 1
+	bnz	$?L0915						;[INF] 2, 4
+??bb07_SC_MainOperStep90:
+; line  1930
+$DGL	0,71
+	clrb	!_M_SelClrStep_90				;[INF] 3, 1
+; line  1931
+$DGL	0,72
+	mov	a,!_B_KeyBackUp_2				;[INF] 3, 1
+	bf	a.2,$?L0927					;[INF] 3, 5
+??bb08_SC_MainOperStep90:
+; line  1932
+$DGL	0,73
+	mov	!_M_OPStep,#07H	; 7 				;[INF] 4, 1
+??eb08_SC_MainOperStep90:
+; line  1933
+$DGL	0,74
+	br	$?L0930						;[INF] 2, 3
+?L0927:
+	mov	a,!_B_KeyBackUp_2				;[INF] 3, 1
+	bf	a.3,$?L0929					;[INF] 3, 5
+??bb09_SC_MainOperStep90:
+; line  1934
+$DGL	0,75
+	mov	!_M_OPStep,#08H	; 8 				;[INF] 4, 1
+??eb09_SC_MainOperStep90:
+; line  1935
+$DGL	0,76
+	br	$?L0930						;[INF] 2, 3
+?L0929:
+??bb0A_SC_MainOperStep90:
+; line  1936
+$DGL	0,77
+	clrb	!_M_OPStep					;[INF] 3, 1
+??eb0A_SC_MainOperStep90:
+; line  1937
+?L0930:
+; line  1938
+$DGL	0,79
+	clrb	!_F_CleanningKeyflag				;[INF] 3, 1
+; line  1939
+$DGL	0,80
+	clrw	ax						;[INF] 1, 1
+	movw	!_B_KeyBackUp_1,ax				;[INF] 3, 1
+; line  1940
+$DGL	0,81
+	movw	!_B_KeyBackUp_2,ax				;[INF] 3, 1
+??eb07_SC_MainOperStep90:
+; line  1941
+; line  1942
+$DGL	0,83
+	ret							;[INF] 1, 6
+; line  1943
+?L0920:
+; line  1944
+$DGL	0,85
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	ax,!_RearLocation				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0915						;[INF] 2, 4
+??bb0B_SC_MainOperStep90:
+; line  1945
+$DGL	0,86
+	clrb	!_M_SelClrStep_90				;[INF] 3, 1
+; line  1946
+$DGL	0,87
+	clrb	!_M_OPStep					;[INF] 3, 1
+??eb0B_SC_MainOperStep90:
+; line  1947
+; line  1948
+??eb05_SC_MainOperStep90:
+; line  1949
+?L0915:
+; line  1950
+$DGL	0,91
+??ef_SC_MainOperStep90:
+	ret							;[INF] 1, 6
+??ee_SC_MainOperStep90:
+; line  1959
+_Massage_Move_Control:
+$DGL	1,2228
+	push	hl						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	movw	hl,sp						;[INF] 3, 1
+??bf_Massage_Move_Control:
+; line  1960
+$DGL	0,2
+	mov	[hl+1],#00H	; ret,0 			;[INF] 3, 1
+; line  1962
+$DGL	0,4
+	mov	a,!_OperFlag					;[INF] 3, 1
+	bf	a.0,$?L0935					;[INF] 3, 5
+??bb00_Massage_Move_Control:
+; line  1963
+$DGL	0,5
+	mov	a,[hl+2]	; Mode 				;[INF] 2, 1
+	shrw	ax,8						;[INF] 2, 1
+	call	!!_NZMoveFun					;[INF] 4, 3
+??eb00_Massage_Move_Control:
+; line  1964
+$DGL	0,6
+	br	$?L0943						;[INF] 2, 3
+?L0935:
+??bb01_Massage_Move_Control:
+; line  1965
+$DGL	0,7
+	mov	a,[hl+2]	; Mode 				;[INF] 2, 1
+	dec	a						;[INF] 1, 1
+	bnz	$?L0937						;[INF] 2, 4
+??bb02_Massage_Move_Control:
+; line  1966
+$DGL	0,8
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	a,!_D_RxRearNzVal				;[INF] 3, 1
+	inc	a						;[INF] 1, 1
+	clrb	x						;[INF] 1, 1
+	shrw	ax,7						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,_RearLocation[bc]				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+??eb02_Massage_Move_Control:
+; line  1967
+$DGL	0,9
+	br	$?L0943						;[INF] 2, 3
+?L0937:
+	mov	a,[hl+2]	; Mode 				;[INF] 2, 1
+	cmp	a,#05H	; 5 					;[INF] 2, 1
+	bnz	$?L0939						;[INF] 2, 4
+??bb03_Massage_Move_Control:
+; line  1968
+$DGL	0,10
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	a,!_D_RxKidsNzVal				;[INF] 3, 1
+	inc	a						;[INF] 1, 1
+	clrb	x						;[INF] 1, 1
+	shrw	ax,7						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,_RearLocation[bc]				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+??eb03_Massage_Move_Control:
+; line  1969
+$DGL	0,11
+	br	$?L0943						;[INF] 2, 3
+?L0939:
+	mov	a,[hl+2]	; Mode 				;[INF] 2, 1
+	cmp	a,#02H	; 2 					;[INF] 2, 1
+	bnz	$?L0941						;[INF] 2, 4
+??bb04_Massage_Move_Control:
+; line  1970
+$DGL	0,12
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	a,!_D_RxWideRearNzVal				;[INF] 3, 1
+	inc	a						;[INF] 1, 1
+	clrb	x						;[INF] 1, 1
+	shrw	ax,7						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,_WidRearLocation[bc]				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+??eb04_Massage_Move_Control:
+; line  1971
+$DGL	0,13
+	br	$?L0943						;[INF] 2, 3
+?L0941:
+	mov	a,[hl+2]	; Mode 				;[INF] 2, 1
+	cmp	a,#03H	; 3 					;[INF] 2, 1
+	bnz	$?L0943						;[INF] 2, 4
+??bb05_Massage_Move_Control:
+; line  1972
+$DGL	0,14
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	a,!_D_RxFrontNzVal				;[INF] 3, 1
+	inc	a						;[INF] 1, 1
+	clrb	x						;[INF] 1, 1
+	shrw	ax,7						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,_FrontLocation[bc]				;[INF] 3, 1
+	call	!!_Nozzle_Set					;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+??eb05_Massage_Move_Control:
+; line  1973
+?L0943:
+??bb06_Massage_Move_Control:
+??eb06_Massage_Move_Control:
+??eb01_Massage_Move_Control:
+; line  1974
+; line  1976
+$DGL	0,18
+	mov	a,!_OperFlag					;[INF] 3, 1
+	bf	a.1,$?L0945					;[INF] 3, 5
+??bb07_Massage_Move_Control:
+; line  1977
+$DGL	0,19
+	mov	a,[hl+2]	; Mode 				;[INF] 2, 1
+	shrw	ax,8						;[INF] 2, 1
+	call	!!_MassageFun					;[INF] 4, 3
+??eb07_Massage_Move_Control:
+; line  1978
+$DGL	0,20
+	br	$!?L0979					;[INF] 3, 3
+?L0945:
+??bb08_Massage_Move_Control:
+; line  1979
+$DGL	0,21
+	movw	ax,[hl+12]	; Timer 			;[INF] 2, 1
+	subw	ax,#0AH	; 10 					;[INF] 3, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,!_T_OperTime					;[INF] 3, 1
+	cmpw	ax,bc						;[INF] 1, 1
+	skc							;[INF] 2, 1
+	br	$!?L0979					;[INF] 3, 3
+	cmp0	!_T_FvMoveTimer					;[INF] 3, 1
+	skz							;[INF] 2, 1
+	br	$!?L0979					;[INF] 3, 3
+??bb09_Massage_Move_Control:
+; line  1980
+$DGL	0,22
+	mov	a,[hl+2]	; Mode 				;[INF] 2, 1
+	dec	a						;[INF] 1, 1
+	bnz	$?L0949						;[INF] 2, 4
+??bb0A_Massage_Move_Control:
+; line  1981
+$DGL	0,23
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	a,!_BD_RxRearFvVal				;[INF] 3, 1
+	inc	a						;[INF] 1, 1
+	clrb	x						;[INF] 1, 1
+	shrw	ax,7						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,_DT_FVRLocation[bc]				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0955						;[INF] 2, 4
+??bb0B_Massage_Move_Control:
+; line  1982
+$DGL	0,24
+	mov	a,!_BD_RxRearFvVal				;[INF] 3, 1
+	cmp	a,!_D_RxRearFvVal				;[INF] 3, 1
+	bnc	$?L0953						;[INF] 2, 4
+??bb0C_Massage_Move_Control:
+; line  1983
+$DGL	0,25
+	inc	!_BD_RxRearFvVal				;[INF] 3, 2
+; line  1984
+$DGL	0,26
+	mov	!_T_FvMoveTimer,#046H	; 70 			;[INF] 4, 1
+; line  1985
+$DGL	0,27
+	clr1	!_F_FV_Directionflag.0				;[INF] 4, 2
+; line  1986
+$DGL	0,28
+	set1	!_F_FV_Directionflag.1				;[INF] 4, 2
+??eb0C_Massage_Move_Control:
+; line  1987
+$DGL	0,29
+	br	$?L0955						;[INF] 2, 3
+?L0953:
+	mov	a,!_D_RxRearFvVal				;[INF] 3, 1
+	cmp	a,!_BD_RxRearFvVal				;[INF] 3, 1
+	bnc	$?L0955						;[INF] 2, 4
+??bb0D_Massage_Move_Control:
+; line  1988
+$DGL	0,30
+	dec	!_BD_RxRearFvVal				;[INF] 3, 2
+; line  1989
+$DGL	0,31
+	mov	!_T_FvMoveTimer,#046H	; 70 			;[INF] 4, 1
+; line  1990
+$DGL	0,32
+	clr1	!_F_FV_Directionflag.1				;[INF] 4, 2
+; line  1991
+$DGL	0,33
+	set1	!_F_FV_Directionflag.0				;[INF] 4, 2
+??eb0D_Massage_Move_Control:
+; line  1992
+?L0955:
+??eb0B_Massage_Move_Control:
+; line  1993
+??eb0A_Massage_Move_Control:
+; line  1994
+$DGL	0,36
+	br	$!?L0979					;[INF] 3, 3
+?L0949:
+	mov	a,[hl+2]	; Mode 				;[INF] 2, 1
+	cmp	a,#05H	; 5 					;[INF] 2, 1
+	bnz	$?L0957						;[INF] 2, 4
+??bb0E_Massage_Move_Control:
+; line  1995
+$DGL	0,37
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	a,!_BD_RxKidsFvVal				;[INF] 3, 1
+	inc	a						;[INF] 1, 1
+	clrb	x						;[INF] 1, 1
+	shrw	ax,7						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,_DT_FVRLocation[bc]				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0963						;[INF] 2, 4
+??bb0F_Massage_Move_Control:
+; line  1996
+$DGL	0,38
+	mov	a,!_BD_RxKidsFvVal				;[INF] 3, 1
+	cmp	a,!_D_RxKidsFvVal				;[INF] 3, 1
+	bnc	$?L0961						;[INF] 2, 4
+??bb10_Massage_Move_Control:
+; line  1997
+$DGL	0,39
+	inc	!_BD_RxKidsFvVal				;[INF] 3, 2
+; line  1998
+$DGL	0,40
+	mov	!_T_FvMoveTimer,#046H	; 70 			;[INF] 4, 1
+; line  1999
+$DGL	0,41
+	clr1	!_F_FV_Directionflag.0				;[INF] 4, 2
+; line  2000
+$DGL	0,42
+	set1	!_F_FV_Directionflag.1				;[INF] 4, 2
+??eb10_Massage_Move_Control:
+; line  2001
+$DGL	0,43
+	br	$?L0963						;[INF] 2, 3
+?L0961:
+	mov	a,!_D_RxKidsFvVal				;[INF] 3, 1
+	cmp	a,!_BD_RxKidsFvVal				;[INF] 3, 1
+	bnc	$?L0963						;[INF] 2, 4
+??bb11_Massage_Move_Control:
+; line  2002
+$DGL	0,44
+	dec	!_BD_RxKidsFvVal				;[INF] 3, 2
+; line  2003
+$DGL	0,45
+	mov	!_T_FvMoveTimer,#046H	; 70 			;[INF] 4, 1
+; line  2004
+$DGL	0,46
+	clr1	!_F_FV_Directionflag.1				;[INF] 4, 2
+; line  2005
+$DGL	0,47
+	set1	!_F_FV_Directionflag.0				;[INF] 4, 2
+??eb11_Massage_Move_Control:
+; line  2006
+?L0963:
+??eb0F_Massage_Move_Control:
+; line  2007
+??eb0E_Massage_Move_Control:
+; line  2008
+$DGL	0,50
+	br	$!?L0979					;[INF] 3, 3
+?L0957:
+	mov	a,[hl+2]	; Mode 				;[INF] 2, 1
+	cmp	a,#02H	; 2 					;[INF] 2, 1
+	bnz	$?L0965						;[INF] 2, 4
+??bb12_Massage_Move_Control:
+; line  2009
+$DGL	0,51
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	a,!_BD_RxWideRearFvVal				;[INF] 3, 1
+	inc	a						;[INF] 1, 1
+	clrb	x						;[INF] 1, 1
+	shrw	ax,7						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,_DT_FVWLocation[bc]				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0971						;[INF] 2, 4
+??bb13_Massage_Move_Control:
+; line  2010
+$DGL	0,52
+	mov	a,!_BD_RxWideRearFvVal				;[INF] 3, 1
+	cmp	a,!_D_RxWideRearFvVal				;[INF] 3, 1
+	bnc	$?L0969						;[INF] 2, 4
+??bb14_Massage_Move_Control:
+; line  2011
+$DGL	0,53
+	inc	!_BD_RxWideRearFvVal				;[INF] 3, 2
+; line  2012
+$DGL	0,54
+	mov	!_T_FvMoveTimer,#046H	; 70 			;[INF] 4, 1
+; line  2013
+$DGL	0,55
+	clr1	!_F_FV_Directionflag.0				;[INF] 4, 2
+; line  2014
+$DGL	0,56
+	set1	!_F_FV_Directionflag.1				;[INF] 4, 2
+??eb14_Massage_Move_Control:
+; line  2015
+$DGL	0,57
+	br	$?L0979						;[INF] 2, 3
+?L0969:
+	mov	a,!_D_RxWideRearFvVal				;[INF] 3, 1
+	cmp	a,!_BD_RxWideRearFvVal				;[INF] 3, 1
+	bnc	$?L0979						;[INF] 2, 4
+??bb15_Massage_Move_Control:
+; line  2016
+$DGL	0,58
+	dec	!_BD_RxWideRearFvVal				;[INF] 3, 2
+; line  2017
+$DGL	0,59
+	mov	!_T_FvMoveTimer,#046H	; 70 			;[INF] 4, 1
+; line  2018
+$DGL	0,60
+	clr1	!_F_FV_Directionflag.1				;[INF] 4, 2
+; line  2019
+$DGL	0,61
+	set1	!_F_FV_Directionflag.0				;[INF] 4, 2
+??eb15_Massage_Move_Control:
+; line  2020
+?L0971:
+??eb13_Massage_Move_Control:
+; line  2021
+??eb12_Massage_Move_Control:
+; line  2022
+$DGL	0,64
+	br	$?L0979						;[INF] 2, 3
+?L0965:
+	mov	a,[hl+2]	; Mode 				;[INF] 2, 1
+	cmp	a,#03H	; 3 					;[INF] 2, 1
+	bnz	$?L0979						;[INF] 2, 4
+??bb16_Massage_Move_Control:
+; line  2023
+$DGL	0,65
+	onew	ax						;[INF] 1, 1
+	incw	ax						;[INF] 1, 1
+	push	ax						;[INF] 1, 1
+	mov	a,!_BD_RxFrontFvVal				;[INF] 3, 1
+	inc	a						;[INF] 1, 1
+	clrb	x						;[INF] 1, 1
+	shrw	ax,7						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+	movw	ax,_DT_FVFLocation[bc]				;[INF] 3, 1
+	call	!!_FlowValve_Set				;[INF] 4, 3
+	pop	ax						;[INF] 1, 1
+	dec	c						;[INF] 1, 1
+	bnz	$?L0979						;[INF] 2, 4
+??bb17_Massage_Move_Control:
+; line  2024
+$DGL	0,66
+	mov	a,!_BD_RxFrontFvVal				;[INF] 3, 1
+	cmp	a,!_D_RxFrontFvVal				;[INF] 3, 1
+	bnc	$?L0977						;[INF] 2, 4
+??bb18_Massage_Move_Control:
+; line  2025
+$DGL	0,67
+	inc	!_BD_RxFrontFvVal				;[INF] 3, 2
+; line  2026
+$DGL	0,68
+	mov	!_T_FvMoveTimer,#046H	; 70 			;[INF] 4, 1
+; line  2027
+$DGL	0,69
+	clr1	!_F_FV_Directionflag.0				;[INF] 4, 2
+; line  2028
+$DGL	0,70
+	set1	!_F_FV_Directionflag.1				;[INF] 4, 2
+??eb18_Massage_Move_Control:
+; line  2029
+$DGL	0,71
+	br	$?L0979						;[INF] 2, 3
+?L0977:
+	mov	a,!_D_RxFrontFvVal				;[INF] 3, 1
+	cmp	a,!_BD_RxFrontFvVal				;[INF] 3, 1
+	bnc	$?L0979						;[INF] 2, 4
+??bb19_Massage_Move_Control:
+; line  2030
+$DGL	0,72
+	dec	!_BD_RxFrontFvVal				;[INF] 3, 2
+; line  2031
+$DGL	0,73
+	mov	!_T_FvMoveTimer,#046H	; 70 			;[INF] 4, 1
+; line  2032
+$DGL	0,74
+	clr1	!_F_FV_Directionflag.1				;[INF] 4, 2
+; line  2033
+$DGL	0,75
+	set1	!_F_FV_Directionflag.0				;[INF] 4, 2
+??eb19_Massage_Move_Control:
+; line  2034
+?L0979:
+??eb17_Massage_Move_Control:
+; line  2035
+??eb16_Massage_Move_Control:
+; line  2036
+??bb1A_Massage_Move_Control:
+??eb1A_Massage_Move_Control:
+??eb09_Massage_Move_Control:
+; line  2037
+??eb08_Massage_Move_Control:
+; line  2038
+; line  2040
+$DGL	0,82
+	mov	a,[hl+1]	; ret 				;[INF] 2, 1
+	shrw	ax,8						;[INF] 2, 1
+	movw	bc,ax						;[INF] 1, 1
+; line  2041
+; line  2041
+$DGL	0,83
+??ef_Massage_Move_Control:
+	addw	sp,#04H						;[INF] 2, 1
+	pop	hl						;[INF] 1, 1
+	ret							;[INF] 1, 6
+??ee_Massage_Move_Control:
+
+@@CODE	CSEG	BASE
+
+@@BASE	CSEG	BASE
+	END
+
+
+; *** Code Information ***
+;
+; $FILE D:\THEinus_CK\1. ING\3. MCU CHANGE\3. IS-11D_RENESAS\PROGRAM\IS-11D_REN
+;	ESAS\Source\60_operation.c
+;
+; $FUNC OperationInit(27)
+;	void=(void)
+;	CODE SIZE= 17 bytes, CLOCK_SIZE= 25 clocks, STACK_SIZE= 0 bytes
+;
+; $FUNC Operation_Control(49)
+;	void=(void)
+;	CODE SIZE= 17 bytes, CLOCK_SIZE= 11 clocks, STACK_SIZE= 0 bytes
+;
+; $CALL (68)
+;	void=(void)
+;
+; $FUNC KeyScanService(78)
+;	bc=(void)
+;	CODE SIZE= 139 bytes, CLOCK_SIZE= 111 clocks, STACK_SIZE= 2 bytes
+;
+; $FUNC SelfCleanning_Before(118)
+;	bc=(void)
+;	CODE SIZE= 6735 bytes, CLOCK_SIZE= 4165 clocks, STACK_SIZE= 16 bytes
+;
+; $CALL PIDControl_OFF(127)
+;	void=(void)
+;
+; $CALL Nozzle_Set(146)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL Nozzle_Set(151)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL DryArm_Set(156)
+;	bc=(unsigned int:ax)
+;
+; $CALL FlowValve_Set(172)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(176)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(182)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(187)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(191)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(197)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(205)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(209)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(215)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(220)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(224)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(230)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(237)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(241)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(245)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(249)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(257)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(261)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(265)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(269)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL PIDControl_OFF(398)
+;	void=(void)
+;
+; $CALL PIDControl_OFF(443)
+;	void=(void)
+;
+; $CALL PIDControl_OFF(490)
+;	void=(void)
+;
+; $CALL PIDControl_OFF(519)
+;	void=(void)
+;
+; $CALL PIDControl_OFF(545)
+;	void=(void)
+;
+; $CALL PIDControl_OFF(571)
+;	void=(void)
+;
+; $CALL PIDControl_OFF(638)
+;	void=(void)
+;
+; $CALL PIDControl_OFF(684)
+;	void=(void)
+;
+; $CALL PIDControl_OFF(730)
+;	void=(void)
+;
+; $CALL PIDControl_OFF(745)
+;	void=(void)
+;
+; $CALL PIDControl_OFF(758)
+;	void=(void)
+;
+; $CALL FlowValve_Set(779)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(808)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL Nozzle_Set(824)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL Nozzle_Set(829)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL Nozzle_Set(834)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL Nozzle_Set(839)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(876)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(881)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(886)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $FUNC AfterSelfCln(924)
+;	bc=(void)
+;	CODE SIZE= 994 bytes, CLOCK_SIZE= 699 clocks, STACK_SIZE= 8 bytes
+;
+; $CALL PIDControl_OFF(929)
+;	void=(void)
+;
+; $CALL DryFan_Oper(960)
+;	void=(int:ax)
+;
+; $CALL DryFan_Oper(962)
+;	void=(int:ax)
+;
+; $CALL Nozzle_Set(995)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(1026)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(1032)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(1038)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(1046)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(1053)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(1062)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL Nozzle_Set(1068)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL Nozzle_Set(1074)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL Nozzle_Set(1104)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FV_Reset(1118)
+;	bc=(void)
+;
+; $CALL DryArm_Set(1133)
+;	bc=(unsigned int:ax)
+;
+; $CALL FlowValve_Set(1146)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $FUNC SC_MainOperStep00(1194)
+;	void=(void)
+;	CODE SIZE= 124 bytes, CLOCK_SIZE= 97 clocks, STACK_SIZE= 4 bytes
+;
+; $CALL KeyScanService(1197)
+;	bc=(void)
+;
+; $CALL WtOutputoper(1223)
+;	void=(void)
+;
+; $FUNC SC_MainOperStep10(1233)
+;	void=(void)
+;	CODE SIZE= 217 bytes, CLOCK_SIZE= 183 clocks, STACK_SIZE= 8 bytes
+;
+; $CALL KeyScanService(1235)
+;	bc=(void)
+;
+; $CALL SelfCleanning_Before(1239)
+;	bc=(void)
+;
+; $CALL Massage_Move_Control(1250)
+;	bc=(int:ax, int:[sp+4], unsigned int:[sp+6])
+;
+; $CALL AfterSelfCln(1262)
+;	bc=(void)
+;
+; $FUNC SC_MainOperStep20(1312)
+;	void=(void)
+;	CODE SIZE= 194 bytes, CLOCK_SIZE= 167 clocks, STACK_SIZE= 8 bytes
+;
+; $CALL KeyScanService(1314)
+;	bc=(void)
+;
+; $CALL SelfCleanning_Before(1318)
+;	bc=(void)
+;
+; $CALL Massage_Move_Control(1328)
+;	bc=(int:ax, int:[sp+4], unsigned int:[sp+6])
+;
+; $CALL AfterSelfCln(1339)
+;	bc=(void)
+;
+; $FUNC SC_MainOperStep30(1381)
+;	void=(void)
+;	CODE SIZE= 219 bytes, CLOCK_SIZE= 177 clocks, STACK_SIZE= 8 bytes
+;
+; $CALL KeyScanService(1383)
+;	bc=(void)
+;
+; $CALL SelfCleanning_Before(1387)
+;	bc=(void)
+;
+; $CALL Massage_Move_Control(1397)
+;	bc=(int:ax, int:[sp+4], unsigned int:[sp+6])
+;
+; $CALL AfterSelfCln(1408)
+;	bc=(void)
+;
+; $FUNC SC_MainOperStep40(1456)
+;	void=(void)
+;	CODE SIZE= 428 bytes, CLOCK_SIZE= 345 clocks, STACK_SIZE= 4 bytes
+;
+; $CALL KeyScanService(1458)
+;	bc=(void)
+;
+; $CALL Auto_NozzleControl(1465)
+;	void=(void)
+;
+; $CALL Auto_FlowValveControl(1466)
+;	void=(void)
+;
+; $CALL Auto_NozzleControl(1474)
+;	void=(void)
+;
+; $CALL Auto_FlowValveControl(1475)
+;	void=(void)
+;
+; $CALL Auto_NozzleControl(1484)
+;	void=(void)
+;
+; $CALL Auto_FlowValveControl(1485)
+;	void=(void)
+;
+; $CALL AfterSelfCln(1504)
+;	bc=(void)
+;
+; $CALL DryArm_Set(1516)
+;	bc=(unsigned int:ax)
+;
+; $CALL DryFan_Oper(1533)
+;	void=(int:ax)
+;
+; $CALL AfterSelfCln(1544)
+;	bc=(void)
+;
+; $FUNC SC_MainOperStep50(1605)
+;	void=(void)
+;	CODE SIZE= 183 bytes, CLOCK_SIZE= 141 clocks, STACK_SIZE= 10 bytes
+;
+; $CALL KeyScanService(1608)
+;	bc=(void)
+;
+; $CALL SelfCleanning_Before(1612)
+;	bc=(void)
+;
+; $CALL Massage_Move_Control(1621)
+;	bc=(int:ax, int:[sp+4], unsigned int:[sp+6])
+;
+; $CALL AfterSelfCln(1634)
+;	bc=(void)
+;
+; $FUNC SC_MainOperStep60(1672)
+;	void=(void)
+;	CODE SIZE= 192 bytes, CLOCK_SIZE= 154 clocks, STACK_SIZE= 6 bytes
+;
+; $CALL KeyScanService(1675)
+;	bc=(void)
+;
+; $CALL DryFan_Oper(1693)
+;	void=(int:ax)
+;
+; $CALL DryArm_Set(1698)
+;	bc=(unsigned int:ax)
+;
+; $CALL DryFan_Oper(1713)
+;	void=(int:ax)
+;
+; $CALL AfterSelfCln(1722)
+;	bc=(void)
+;
+; $CALL DryFan_Oper(1734)
+;	void=(int:ax)
+;
+; $FUNC SC_MainOperStep80(1749)
+;	void=(void)
+;	CODE SIZE= 345 bytes, CLOCK_SIZE= 286 clocks, STACK_SIZE= 6 bytes
+;
+; $CALL KeyScanService(1752)
+;	bc=(void)
+;
+; $CALL FlowValve_Set(1793)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL Nozzle_Set(1801)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL Nozzle_Set(1808)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL AfterSelfCln(1817)
+;	bc=(void)
+;
+; $CALL Nozzle_Set(1836)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(1839)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $FUNC SC_MainOperStep90(1860)
+;	void=(void)
+;	CODE SIZE= 190 bytes, CLOCK_SIZE= 176 clocks, STACK_SIZE= 6 bytes
+;
+; $CALL KeyScanService(1862)
+;	bc=(void)
+;
+; $CALL Nozzle_Set(1906)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL AfterSelfCln(1929)
+;	bc=(void)
+;
+; $CALL Nozzle_Set(1944)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $FUNC Massage_Move_Control(1959)
+;	bc=(unsigned char Mode:x, unsigned char Nozzle:[sp+4], 
+;	    unsigned int Timer:[sp+6])
+;	CODE SIZE= 490 bytes, CLOCK_SIZE= 364 clocks, STACK_SIZE= 12 bytes
+;
+; $CALL NZMoveFun(1963)
+;	void=(int:ax)
+;
+; $CALL Nozzle_Set(1966)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL Nozzle_Set(1968)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL Nozzle_Set(1970)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL Nozzle_Set(1972)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL MassageFun(1977)
+;	void=(int:ax)
+;
+; $CALL FlowValve_Set(1981)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(1995)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(2009)
+;	bc=(unsigned int:ax, int:[sp+4])
+;
+; $CALL FlowValve_Set(2023)
+;	bc=(unsigned int:ax, int:[sp+4])
+
+; Target chip : R5F100LE
+; Device file : V1.14 

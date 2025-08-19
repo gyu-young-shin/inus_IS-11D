@@ -1,0 +1,2443 @@
+
+
+
+78K0R Assembler V1.91                                                                                    Date: 7 Apr 2022 Page:   1
+
+
+
+Command:  -cf100le -yC:\Program Files (x86)\Renesas Electronics\CS+\CACX\Device\RL78\Devicefile DefaultBuild\05_nozzle.asm -_msgoff
+          -iSource -pDefaultBuild -oDefaultBuild -zs
+Para-file:
+In-file:  DefaultBuild\05_nozzle.asm
+Obj-file: DefaultBuild\05_nozzle.rel
+Prn-file: DefaultBuild\05_nozzle.prn
+
+      Assemble list
+
+ ALNO  STNO ADRS   OBJECT   M I  SOURCE STATEMENT
+
+    1     1                      ; 78K0R C Compiler V2.71 Assembler Source        Date: 7 Apr 2022 Time:15:34:30
+    2     2                      
+    3     3                      ; Command   : -cf100le -yC:\Program Files (x86)\Renesas Electronics\CS+\CACX\De
+    4     4                      ;             vice\RL78\Devicefile Source\05_nozzle.c -oDefaultBuild -_msgoff -
+    5     5                      ;             qx2 -iSource -iSource\smprl78\C -iSource\incrl78 -iSource -iSourc
+    6     6                      ;             e\smprl78 -zpn -mm -mi0 -aDefaultBuild -no -xDefaultBuild -g2
+    7     7                      ; In-file   : Source\05_nozzle.c
+    8     8                      ; Asm-file  : DefaultBuild\05_nozzle.asm
+    9     9                      ; Para-file : 
+   10    10                      
+   11    11                      $PROCESSOR(F100LE)
+   12    12                      $DEBUG
+   13    13                      $NODEBUGA
+   14    14                      $KANJICODE NONE
+   15    15                      $TOL_INF        03FH, 0271H, 00H, 04000H, 00H, 00H, 00H
+   16    16                      
+   17    17                      $DGS    FIL_NAM, .file,         019AH,  0FFFEH, 03FH,   067H,   01H,    00H
+   18    18                      $DGS    AUX_FIL, 05_nozzle.c
+   19    19                      $DGS    MOD_NAM, 05_nozzle,     00H,    0FFFEH, 00H,    077H,   00H,    00H
+   20    20                      $DGS    SEC_NAM, @@BITS,        U,      U,      00H,    078H,   00H,    00H
+   21    21                      $DGS    SEC_NAM, @@CNST,        U,      U,      00H,    078H,   00H,    00H
+   22    22                      $DGS    SEC_NAM, @@R_INIT,      U,      U,      00H,    078H,   00H,    00H
+   23    23                      $DGS    SEC_NAM, @@INIT,        U,      U,      00H,    078H,   00H,    00H
+   24    24                      $DGS    SEC_NAM, @@DATA,        U,      U,      00H,    078H,   00H,    00H
+   25    25                      $DGS    SEC_NAM, @@R_INIS,      U,      U,      00H,    078H,   00H,    00H
+   26    26                      $DGS    SEC_NAM, @@INIS,        U,      U,      00H,    078H,   00H,    00H
+   27    27                      $DGS    SEC_NAM, @@DATS,        U,      U,      00H,    078H,   00H,    00H
+   28    28                      $DGS    SEC_NAM, @@CNSTL,       U,      U,      00H,    078H,   00H,    00H
+   29    29                      $DGS    SEC_NAM, @@RLINIT,      U,      U,      00H,    078H,   00H,    00H
+   30    30                      $DGS    SEC_NAM, @@INITL,       U,      U,      00H,    078H,   00H,    00H
+   31    31                      $DGS    SEC_NAM, @@DATAL,       U,      U,      00H,    078H,   00H,    00H
+   32    32                      $DGS    SEC_NAM, @@CALT,        U,      U,      00H,    078H,   00H,    00H
+   33    33                      $DGS    SEC_NAM, @@CODE,        U,      U,      00H,    078H,   00H,    00H
+   34    34                      $DGS    SEC_NAM, subCODEL,      U,      U,      00H,    078H,   00H,    00H
+   35    35                      $DGS    SEC_NAM, @@BASE,        U,      U,      00H,    078H,   00H,    00H
+   36    36                      $DGS    STR_STR, .0fake,        00H,    0FFFEH, 08H,    0AH,    01H,    00H
+   37    37                      $DGS    AUX_TAG, 01H,           027H
+   38    38                      $DGS    BIT_FLD, _b0,           00H,    0FFFFH, 0CH,    012H,   01H,    00H
+   39    39                      $DGS    AUX_BIT, 00H,           01H
+   40    40                      $DGS    BIT_FLD, _b1,           01H,    0FFFFH, 0CH,    012H,   01H,    00H
+   41    41                      $DGS    AUX_BIT, 00H,           01H
+   42    42                      $DGS    BIT_FLD, _b2,           02H,    0FFFFH, 0CH,    012H,   01H,    00H
+   43    43                      $DGS    AUX_BIT, 00H,           01H
+   44    44                      $DGS    BIT_FLD, _b3,           03H,    0FFFFH, 0CH,    012H,   01H,    00H
+   45    45                      $DGS    AUX_BIT, 00H,           01H
+   46    46                      $DGS    BIT_FLD, _b4,           04H,    0FFFFH, 0CH,    012H,   01H,    00H
+   47    47                      $DGS    AUX_BIT, 00H,           01H
+   48    48                      $DGS    BIT_FLD, _b5,           05H,    0FFFFH, 0CH,    012H,   01H,    00H
+   49    49                      $DGS    AUX_BIT, 00H,           01H
+   50    50                      $DGS    BIT_FLD, _b6,           06H,    0FFFFH, 0CH,    012H,   01H,    00H
+   51    51                      $DGS    AUX_BIT, 00H,           01H
+   52    52                      $DGS    BIT_FLD, _b7,           07H,    0FFFFH, 0CH,    012H,   01H,    00H
+   53    53                      $DGS    AUX_BIT, 00H,           01H
+   54    54                      $DGS    END_STR, .eos,          01H,    0FFFFH, 00H,    066H,   01H,    00H
+   55    55                      $DGS    AUX_EOS, 013H,          01H
+   56    56                      $DGS    STR_STR, .1fake,        00H,    0FFFEH, 08H,    0AH,    01H,    00H
+   57    57                      $DGS    AUX_TAG, 01H,           02FH
+   58    58                      $DGS    BIT_FLD, _lo,           00H,    0FFFFH, 0CH,    012H,   01H,    00H
+   59    59                      $DGS    AUX_BIT, 00H,           04H
+   60    60                      $DGS    BIT_FLD, _hi,           04H,    0FFFFH, 0CH,    012H,   01H,    00H
+   61    61                      $DGS    AUX_BIT, 00H,           04H
+   62    62                      $DGS    END_STR, .eos,          01H,    0FFFFH, 00H,    066H,   01H,    00H
+   63    63                      $DGS    AUX_EOS, 027H,          01H
+   64    64                      $DGS    UNI_TAG, .2fake,        00H,    0FFFEH, 09H,    0CH,    01H,    00H
+   65    65                      $DGS    AUX_TAG, 01H,           038H
+   66    66                      $DGS    MEB_UNI, _byte,         00H,    0FFFFH, 0CH,    0BH,    00H,    00H
+   67    67                      $DGS    MEB_UNI, _Bit,          00H,    0FFFFH, 08H,    0BH,    01H,    00H
+   68    68                      $DGS    AUX_STR, 013H,          00H,    01H,    00H,    00H,    00H,    00H,    00H
+   69    69                      $DGS    MEB_UNI, _nibble,       00H,    0FFFFH, 08H,    0BH,    01H,    00H
+   70    70                      $DGS    AUX_STR, 027H,          00H,    01H,    00H,    00H,    00H,    00H,    00H
+   71    71                      $DGS    END_STR, .eos,          01H,    0FFFFH, 00H,    066H,   01H,    00H
+   72    72                      $DGS    AUX_EOS, 02FH,          01H
+   73    73                      $DGS    STA_SYM, _D_Stack,      U,      U,      0CH,    03H,    00H,    00H
+   74    74                      $DGS    STA_SYM, _NZPhaseDB,    U,      U,      0500CH, 03H,    01H,    03H
+   75    75                      $DGS    AUX_STR, 00H,           00H,    04H,    04H,    00H,    00H,    00H,    00H
+   76    76                      $DGS    STA_SYM, _RearLocation, U,      U,      0500EH, 03H,    01H,    03H
+   77    77                      $DGS    AUX_STR, 00H,           00H,    0EH,    07H,    00H,    00H,    00H,    00H
+   78    78                      $DGS    STA_SYM, _FrontLocation,        U,      U,      0500EH, 03H,    01H,    03H
+   79    79                      $DGS    AUX_STR, 00H,           00H,    0EH,    07H,    00H,    00H,    00H,    00H
+   80    80                      $DGS    STA_SYM, _WidRearLocation,      U,      U,      0500EH, 03H,    01H,    03H
+   81    81                      $DGS    AUX_STR, 00H,           00H,    0EH,    07H,    00H,    00H,    00H,    00H
+   82    82                      $DGS    STA_SYM, _RearMLocation,        U,      U,      0500EH, 03H,    01H,    03H
+   83    83                      $DGS    AUX_STR, 00H,           00H,    014H,   0AH,    00H,    00H,    00H,    00H
+   84    84                      $DGS    STA_SYM, _FrontMLocation,       U,      U,      0500EH, 03H,    01H,    03H
+   85    85                      $DGS    AUX_STR, 00H,           00H,    014H,   0AH,    00H,    00H,    00H,    00H
+   86    86                      $DGS    STA_SYM, _WidRearMLocation,     U,      U,      0500EH, 03H,    01H,    03H
+   87    87                      $DGS    AUX_STR, 00H,           00H,    014H,   0AH,    00H,    00H,    00H,    00H
+   88    88                      $DGS    STA_SYM, _FVPhaseDB,    U,      U,      0500CH, 03H,    01H,    03H
+   89    89                      $DGS    AUX_STR, 00H,           00H,    04H,    04H,    00H,    00H,    00H,    00H
+   90    90                      $DGS    STA_SYM, _DT_FVRLocation,       U,      U,      0500EH, 03H,    01H,    03H
+   91    91                      $DGS    AUX_STR, 00H,           00H,    0EH,    07H,    00H,    00H,    00H,    00H
+   92    92                      $DGS    STA_SYM, _DT_FVFLocation,       U,      U,      0500EH, 03H,    01H,    03H
+   93    93                      $DGS    AUX_STR, 00H,           00H,    0CH,    06H,    00H,    00H,    00H,    00H
+   94    94                      $DGS    STA_SYM, _DT_FVWLocation,       U,      U,      0500EH, 03H,    01H,    03H
+   95    95                      $DGS    AUX_STR, 00H,           00H,    0CH,    06H,    00H,    00H,    00H,    00H
+   96    96                      $DGS    STA_SYM, _DT_AdcChannel,        U,      U,      0500CH, 03H,    01H,    03H
+   97    97                      $DGS    AUX_STR, 00H,           00H,    03H,    03H,    00H,    00H,    00H,    00H
+   98    98                      $DGS    STA_SYM, _DT_WtParametor,       U,      U,      0500EH, 03H,    01H,    03H
+   99    99                      $DGS    AUX_STR, 00H,           00H,    0DCH,   06EH,   00H,    00H,    00H,    00H
+  100   100                      $DGS    STA_SYM, _DT_WtSetTemp, U,      U,      0500EH, 03H,    01H,    03H
+  101   101                      $DGS    AUX_STR, 00H,           00H,    0AH,    05H,    00H,    00H,    00H,    00H
+  102   102                      $DGS    STA_SYM, _DT_SsSetTemp, U,      U,      0500EH, 03H,    01H,    03H
+  103   103                      $DGS    AUX_STR, 00H,           00H,    0AH,    05H,    00H,    00H,    00H,    00H
+  104   104                      $DGS    STA_SYM, _DT_DYFan,     U,      U,      0500CH, 03H,    01H,    03H
+  105   105                      $DGS    AUX_STR, 00H,           00H,    02H,    02H,    00H,    00H,    00H,    00H
+  106   106                      $DGS    STA_SYM, _DT_DYHeat_Turbo,      U,      U,      0500CH, 03H,    01H,    03H
+  107   107                      $DGS    AUX_STR, 00H,           00H,    06H,    06H,    00H,    00H,    00H,    00H
+  108   108                      $DGS    STA_SYM, _DT_DYHeat_Soft,       U,      U,      0500CH, 03H,    01H,    03H
+  109   109                      $DGS    AUX_STR, 00H,           00H,    06H,    06H,    00H,    00H,    00H,    00H
+  110   110                      $DGS    STA_SYM, _DRYPhaseDB,   U,      U,      0500CH, 03H,    01H,    03H
+  111   111                      $DGS    AUX_STR, 00H,           00H,    04H,    04H,    00H,    00H,    00H,    00H
+  112   112                      $DGS    STA_SYM, _DryLocation,  U,      U,      0500EH, 03H,    01H,    03H
+  113   113                      $DGS    AUX_STR, 00H,           00H,    0AH,    05H,    00H,    00H,    00H,    00H
+  114   114                      $DGS    STA_SYM, _DT_EepBlockInit,      U,      U,      0500CH, 03H,    01H,    03H
+  115   115                      $DGS    AUX_STR, 00H,           00H,    011H,   011H,   00H,    00H,    00H,    00H
+  116   116                      $DGS    GLV_SYM, _Nozzle_Init,  U,      U,      01H,    026H,   01H,    02H
+  117   117                      $DGS    AUX_FUN, 00H,           U,      U,      06DH,   01H,    00H
+  118   118                      $DGS    BEG_FUN, ??bf_Nozzle_Init,      U,      U,      00H,    065H,   01H,    00H
+  119   119                      $DGS    AUX_BEG, 01BH,          00H,    067H
+  120   120                      $DGS    BEG_BLK, ??bb00_Nozzle_Init,    U,      U,      00H,    064H,   01H,    00H
+  121   121                      $DGS    AUX_BEG, 03H,           00H,    00H
+  122   122                      $DGS    END_BLK, ??eb00_Nozzle_Init,    U,      U,      00H,    064H,   01H,    00H
+  123   123                      $DGS    AUX_END, 011H
+  124   124                      $DGS    END_FUN, ??ef_Nozzle_Init,      U,      U,      00H,    065H,   01H,    00H
+  125   125                      $DGS    AUX_END, 012H
+  126   126                      $DGS    GLV_SYM, _Nozzle_Reset, U,      U,      0CH,    026H,   01H,    02H
+  127   127                      $DGS    AUX_FUN, 00H,           U,      U,      098H,   01H,    00H
+  128   128                      $DGS    BEG_FUN, ??bf_Nozzle_Reset,     U,      U,      00H,    065H,   01H,    00H
+  129   129                      $DGS    AUX_BEG, 035H,          02H,    072H
+  130   130                      $DGS    REG_VAR, _ret,          06H,    0FFFFH, 010CH,  04H,    00H,    00H
+  131   131                      $DGS    BEG_BLK, ??bb00_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  132   132                      $DGS    AUX_BEG, 04H,           00H,    074H
+  133   133                      $DGS    BEG_BLK, ??bb01_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  134   134                      $DGS    AUX_BEG, 0AH,           00H,    078H
+  135   135                      $DGS    END_BLK, ??eb01_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  136   136                      $DGS    AUX_END, 0CH
+  137   137                      $DGS    BEG_BLK, ??bb02_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  138   138                      $DGS    AUX_BEG, 0FH,           00H,    07CH
+  139   139                      $DGS    END_BLK, ??eb02_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  140   140                      $DGS    AUX_END, 014H
+  141   141                      $DGS    BEG_BLK, ??bb03_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  142   142                      $DGS    AUX_BEG, 017H,          00H,    080H
+  143   143                      $DGS    END_BLK, ??eb03_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  144   144                      $DGS    AUX_END, 01AH
+  145   145                      $DGS    BEG_BLK, ??bb04_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  146   146                      $DGS    AUX_BEG, 01EH,          00H,    082H
+  147   147                      $DGS    BEG_BLK, ??bb05_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  148   148                      $DGS    AUX_BEG, 01FH,          00H,    088H
+  149   149                      $DGS    END_BLK, ??eb05_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  150   150                      $DGS    AUX_END, 023H
+  151   151                      $DGS    END_BLK, ??eb04_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  152   152                      $DGS    AUX_END, 024H
+  153   153                      $DGS    BEG_BLK, ??bb06_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  154   154                      $DGS    AUX_BEG, 025H,          00H,    08CH
+  155   155                      $DGS    END_BLK, ??eb06_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  156   156                      $DGS    AUX_END, 027H
+  157   157                      $DGS    BEG_BLK, ??bb07_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  158   158                      $DGS    AUX_BEG, 02BH,          00H,    08EH
+  159   159                      $DGS    BEG_BLK, ??bb08_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  160   160                      $DGS    AUX_BEG, 02CH,          00H,    00H
+  161   161                      $DGS    END_BLK, ??eb08_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  162   162                      $DGS    AUX_END, 032H
+  163   163                      $DGS    END_BLK, ??eb07_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  164   164                      $DGS    AUX_END, 033H
+  165   165                      $DGS    END_BLK, ??eb00_Nozzle_Reset,   U,      U,      00H,    064H,   01H,    00H
+  166   166                      $DGS    AUX_END, 03CH
+  167   167                      $DGS    END_FUN, ??ef_Nozzle_Reset,     U,      U,      00H,    065H,   01H,    00H
+  168   168                      $DGS    AUX_END, 03FH
+  169   169                      $DGS    GLV_SYM, _Nozzle_Set,   U,      U,      0CH,    026H,   01H,    02H
+  170   170                      $DGS    AUX_FUN, 00H,           U,      U,      0B1H,   01H,    00H
+  171   171                      $DGS    BEG_FUN, ??bf_Nozzle_Set,       U,      U,      00H,    065H,   01H,    00H
+  172   172                      $DGS    AUX_BEG, 07DH,          04H,    09FH
+  173   173                      $DGS    FUN_ARG, _cnt,          02H,    0FFFFH, 0EH,    09H,    00H,    00H
+  174   174                      $DGS    FUN_ARG, _speed,        0AH,    0FFFFH, 0CH,    09H,    00H,    00H
+  175   175                      $DGS    AUT_VAR, _ret,          01H,    0FFFFH, 0CH,    01H,    00H,    00H
+  176   176                      $DGS    BEG_BLK, ??bb00_Nozzle_Set,     U,      U,      00H,    064H,   01H,    00H
+  177   177                      $DGS    AUX_BEG, 06H,           00H,    0A1H
+  178   178                      $DGS    BEG_BLK, ??bb01_Nozzle_Set,     U,      U,      00H,    064H,   01H,    00H
+  179   179                      $DGS    AUX_BEG, 07H,           00H,    0A7H
+  180   180                      $DGS    END_BLK, ??eb01_Nozzle_Set,     U,      U,      00H,    064H,   01H,    00H
+  181   181                      $DGS    AUX_END, 09H
+  182   182                      $DGS    END_BLK, ??eb00_Nozzle_Set,     U,      U,      00H,    064H,   01H,    00H
+  183   183                      $DGS    AUX_END, 0AH
+  184   184                      $DGS    BEG_BLK, ??bb02_Nozzle_Set,     U,      U,      00H,    064H,   01H,    00H
+  185   185                      $DGS    AUX_BEG, 0AH,           00H,    0A9H
+  186   186                      $DGS    BEG_BLK, ??bb03_Nozzle_Set,     U,      U,      00H,    064H,   01H,    00H
+  187   187                      $DGS    AUX_BEG, 0BH,           00H,    00H
+  188   188                      $DGS    END_BLK, ??eb03_Nozzle_Set,     U,      U,      00H,    064H,   01H,    00H
+  189   189                      $DGS    AUX_END, 0DH
+  190   190                      $DGS    END_BLK, ??eb02_Nozzle_Set,     U,      U,      00H,    064H,   01H,    00H
+  191   191                      $DGS    AUX_END, 0EH
+  192   192                      $DGS    END_FUN, ??ef_Nozzle_Set,       U,      U,      00H,    065H,   01H,    00H
+  193   193                      $DGS    AUX_END, 011H
+  194   194                      $DGS    GLV_SYM, _Nozzle_Move,  U,      U,      0CH,    026H,   01H,    02H
+  195   195                      $DGS    AUX_FUN, 00H,           U,      U,      0125H,  01H,    00H
+  196   196                      $DGS    BEG_FUN, ??bf_Nozzle_Move,      U,      U,      00H,    065H,   01H,    00H
+  197   197                      $DGS    AUX_BEG, 098H,          02H,    0B7H
+  198   198                      $DGS    REG_PAR, _speed,        06H,    0FFFFH, 010CH,  011H,   00H,    00H
+  199   199                      $DGS    REG_VAR, _ret,          07H,    0FFFFH, 010CH,  04H,    00H,    00H
+  200   200                      $DGS    BEG_BLK, ??bb00_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  201   201                      $DGS    AUX_BEG, 04H,           00H,    0BBH
+  202   202                      $DGS    END_BLK, ??eb00_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  203   203                      $DGS    AUX_END, 06H
+  204   204                      $DGS    BEG_BLK, ??bb01_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  205   205                      $DGS    AUX_BEG, 08H,           00H,    0BDH
+  206   206                      $DGS    BEG_BLK, ??bb02_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  207   207                      $DGS    AUX_BEG, 0BH,           00H,    0C1H
+  208   208                      $DGS    END_BLK, ??eb02_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  209   209                      $DGS    AUX_END, 0DH
+  210   210                      $DGS    BEG_BLK, ??bb03_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  211   211                      $DGS    AUX_BEG, 0DH,           00H,    0C5H
+  212   212                      $DGS    END_BLK, ??eb03_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  213   213                      $DGS    AUX_END, 010H
+  214   214                      $DGS    BEG_BLK, ??bb04_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  215   215                      $DGS    AUX_BEG, 015H,          00H,    0C9H
+  216   216                      $DGS    END_BLK, ??eb04_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  217   217                      $DGS    AUX_END, 017H
+  218   218                      $DGS    BEG_BLK, ??bb05_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  219   219                      $DGS    AUX_BEG, 017H,          00H,    0CFH
+  220   220                      $DGS    END_BLK, ??eb05_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  221   221                      $DGS    AUX_END, 01AH
+  222   222                      $DGS    END_BLK, ??eb01_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  223   223                      $DGS    AUX_END, 022H
+  224   224                      $DGS    BEG_BLK, ??bb06_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  225   225                      $DGS    AUX_BEG, 025H,          00H,    0D3H
+  226   226                      $DGS    END_BLK, ??eb06_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  227   227                      $DGS    AUX_END, 029H
+  228   228                      $DGS    BEG_BLK, ??bb07_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  229   229                      $DGS    AUX_BEG, 029H,          00H,    0D7H
+  230   230                      $DGS    END_BLK, ??eb07_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  231   231                      $DGS    AUX_END, 02DH
+  232   232                      $DGS    BEG_BLK, ??bb08_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  233   233                      $DGS    AUX_BEG, 02DH,          00H,    0D9H
+  234   234                      $DGS    BEG_BLK, ??bb09_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  235   235                      $DGS    AUX_BEG, 02EH,          00H,    0DBH
+  236   236                      $DGS    BEG_BLK, ??bb0A_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  237   237                      $DGS    AUX_BEG, 030H,          00H,    0DDH
+  238   238                      $DGS    BEG_BLK, ??bb0B_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  239   239                      $DGS    AUX_BEG, 031H,          00H,    0DFH
+  240   240                      $DGS    BEG_BLK, ??bb0C_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  241   241                      $DGS    AUX_BEG, 032H,          00H,    0E3H
+  242   242                      $DGS    END_BLK, ??eb0C_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  243   243                      $DGS    AUX_END, 034H
+  244   244                      $DGS    BEG_BLK, ??bb0D_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  245   245                      $DGS    AUX_BEG, 034H,          00H,    0E9H
+  246   246                      $DGS    END_BLK, ??eb0D_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  247   247                      $DGS    AUX_END, 036H
+  248   248                      $DGS    END_BLK, ??eb0B_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  249   249                      $DGS    AUX_END, 037H
+  250   250                      $DGS    BEG_BLK, ??bb0E_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  251   251                      $DGS    AUX_BEG, 037H,          00H,    0EBH
+  252   252                      $DGS    BEG_BLK, ??bb0F_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  253   253                      $DGS    AUX_BEG, 038H,          00H,    0EFH
+  254   254                      $DGS    END_BLK, ??eb0F_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  255   255                      $DGS    AUX_END, 03AH
+  256   256                      $DGS    BEG_BLK, ??bb10_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  257   257                      $DGS    AUX_BEG, 03AH,          00H,    0F7H
+  258   258                      $DGS    END_BLK, ??eb10_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  259   259                      $DGS    AUX_END, 03CH
+  260   260                      $DGS    END_BLK, ??eb0E_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  261   261                      $DGS    AUX_END, 03DH
+  262   262                      $DGS    END_BLK, ??eb0A_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  263   263                      $DGS    AUX_END, 03EH
+  264   264                      $DGS    BEG_BLK, ??bb11_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  265   265                      $DGS    AUX_BEG, 03EH,          00H,    0FBH
+  266   266                      $DGS    END_BLK, ??eb11_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  267   267                      $DGS    AUX_END, 040H
+  268   268                      $DGS    BEG_BLK, ??bb12_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  269   269                      $DGS    AUX_BEG, 043H,          00H,    0FDH
+  270   270                      $DGS    BEG_BLK, ??bb13_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  271   271                      $DGS    AUX_BEG, 044H,          00H,    0101H
+  272   272                      $DGS    END_BLK, ??eb13_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  273   273                      $DGS    AUX_END, 046H
+  274   274                      $DGS    BEG_BLK, ??bb14_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  275   275                      $DGS    AUX_BEG, 046H,          00H,    0107H
+  276   276                      $DGS    END_BLK, ??eb14_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  277   277                      $DGS    AUX_END, 048H
+  278   278                      $DGS    END_BLK, ??eb12_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  279   279                      $DGS    AUX_END, 049H
+  280   280                      $DGS    BEG_BLK, ??bb15_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  281   281                      $DGS    AUX_BEG, 04DH,          00H,    0109H
+  282   282                      $DGS    BEG_BLK, ??bb16_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  283   283                      $DGS    AUX_BEG, 04EH,          00H,    010FH
+  284   284                      $DGS    END_BLK, ??eb16_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  285   285                      $DGS    AUX_END, 054H
+  286   286                      $DGS    END_BLK, ??eb15_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  287   287                      $DGS    AUX_END, 055H
+  288   288                      $DGS    BEG_BLK, ??bb17_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  289   289                      $DGS    AUX_BEG, 055H,          00H,    0117H
+  290   290                      $DGS    END_BLK, ??eb17_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  291   291                      $DGS    AUX_END, 057H
+  292   292                      $DGS    END_BLK, ??eb09_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  293   293                      $DGS    AUX_END, 05CH
+  294   294                      $DGS    END_BLK, ??eb08_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  295   295                      $DGS    AUX_END, 05DH
+  296   296                      $DGS    BEG_BLK, ??bb18_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  297   297                      $DGS    AUX_BEG, 05DH,          00H,    011BH
+  298   298                      $DGS    END_BLK, ??eb18_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  299   299                      $DGS    AUX_END, 05DH
+  300   300                      $DGS    BEG_BLK, ??bb19_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  301   301                      $DGS    AUX_BEG, 060H,          00H,    011FH
+  302   302                      $DGS    END_BLK, ??eb19_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  303   303                      $DGS    AUX_END, 063H
+  304   304                      $DGS    BEG_BLK, ??bb1A_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  305   305                      $DGS    AUX_BEG, 065H,          00H,    00H
+  306   306                      $DGS    END_BLK, ??eb1A_Nozzle_Move,    U,      U,      00H,    064H,   01H,    00H
+  307   307                      $DGS    AUX_END, 067H
+  308   308                      $DGS    END_FUN, ??ef_Nozzle_Move,      U,      U,      00H,    065H,   01H,    00H
+  309   309                      $DGS    AUX_END, 069H
+  310   310                      $DGS    GLV_SYM, _NZMoveFun,    U,      U,      01H,    026H,   01H,    02H
+  311   311                      $DGS    AUX_FUN, 00H,           U,      U,      0180H,  01H,    00H
+  312   312                      $DGS    BEG_FUN, ??bf_NZMoveFun,        U,      U,      00H,    065H,   01H,    00H
+  313   313                      $DGS    AUX_BEG, 010AH,         02H,    012AH
+  314   314                      $DGS    REG_PAR, _type,         06H,    0FFFFH, 010CH,  011H,   00H,    00H
+  315   315                      $DGS    BEG_BLK, ??bb00_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  316   316                      $DGS    AUX_BEG, 03H,           00H,    012CH
+  317   317                      $DGS    BEG_BLK, ??bb01_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  318   318                      $DGS    AUX_BEG, 04H,           00H,    012EH
+  319   319                      $DGS    BEG_BLK, ??bb02_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  320   320                      $DGS    AUX_BEG, 05H,           00H,    0134H
+  321   321                      $DGS    END_BLK, ??eb02_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  322   322                      $DGS    AUX_END, 07H
+  323   323                      $DGS    END_BLK, ??eb01_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  324   324                      $DGS    AUX_END, 08H
+  325   325                      $DGS    BEG_BLK, ??bb03_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  326   326                      $DGS    AUX_BEG, 08H,           00H,    0136H
+  327   327                      $DGS    BEG_BLK, ??bb04_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  328   328                      $DGS    AUX_BEG, 09H,           00H,    013EH
+  329   329                      $DGS    END_BLK, ??eb04_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  330   330                      $DGS    AUX_END, 0BH
+  331   331                      $DGS    END_BLK, ??eb03_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  332   332                      $DGS    AUX_END, 0CH
+  333   333                      $DGS    END_BLK, ??eb00_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  334   334                      $DGS    AUX_END, 0DH
+  335   335                      $DGS    BEG_BLK, ??bb05_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  336   336                      $DGS    AUX_BEG, 0DH,           00H,    0140H
+  337   337                      $DGS    BEG_BLK, ??bb06_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  338   338                      $DGS    AUX_BEG, 0EH,           00H,    0142H
+  339   339                      $DGS    BEG_BLK, ??bb07_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  340   340                      $DGS    AUX_BEG, 0FH,           00H,    0148H
+  341   341                      $DGS    END_BLK, ??eb07_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  342   342                      $DGS    AUX_END, 011H
+  343   343                      $DGS    END_BLK, ??eb06_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  344   344                      $DGS    AUX_END, 012H
+  345   345                      $DGS    BEG_BLK, ??bb08_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  346   346                      $DGS    AUX_BEG, 012H,          00H,    014AH
+  347   347                      $DGS    BEG_BLK, ??bb09_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  348   348                      $DGS    AUX_BEG, 013H,          00H,    0152H
+  349   349                      $DGS    END_BLK, ??eb09_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  350   350                      $DGS    AUX_END, 015H
+  351   351                      $DGS    END_BLK, ??eb08_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  352   352                      $DGS    AUX_END, 016H
+  353   353                      $DGS    END_BLK, ??eb05_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  354   354                      $DGS    AUX_END, 017H
+  355   355                      $DGS    BEG_BLK, ??bb0A_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  356   356                      $DGS    AUX_BEG, 017H,          00H,    0154H
+  357   357                      $DGS    BEG_BLK, ??bb0B_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  358   358                      $DGS    AUX_BEG, 018H,          00H,    0156H
+  359   359                      $DGS    BEG_BLK, ??bb0C_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  360   360                      $DGS    AUX_BEG, 019H,          00H,    015CH
+  361   361                      $DGS    END_BLK, ??eb0C_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  362   362                      $DGS    AUX_END, 01BH
+  363   363                      $DGS    END_BLK, ??eb0B_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  364   364                      $DGS    AUX_END, 01CH
+  365   365                      $DGS    BEG_BLK, ??bb0D_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  366   366                      $DGS    AUX_BEG, 01CH,          00H,    015EH
+  367   367                      $DGS    BEG_BLK, ??bb0E_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  368   368                      $DGS    AUX_BEG, 01DH,          00H,    0166H
+  369   369                      $DGS    END_BLK, ??eb0E_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  370   370                      $DGS    AUX_END, 01FH
+  371   371                      $DGS    END_BLK, ??eb0D_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  372   372                      $DGS    AUX_END, 020H
+  373   373                      $DGS    END_BLK, ??eb0A_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  374   374                      $DGS    AUX_END, 021H
+  375   375                      $DGS    BEG_BLK, ??bb0F_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  376   376                      $DGS    AUX_BEG, 021H,          00H,    0168H
+  377   377                      $DGS    BEG_BLK, ??bb10_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  378   378                      $DGS    AUX_BEG, 022H,          00H,    016AH
+  379   379                      $DGS    BEG_BLK, ??bb11_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  380   380                      $DGS    AUX_BEG, 023H,          00H,    0170H
+  381   381                      $DGS    END_BLK, ??eb11_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  382   382                      $DGS    AUX_END, 025H
+  383   383                      $DGS    END_BLK, ??eb10_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  384   384                      $DGS    AUX_END, 026H
+  385   385                      $DGS    BEG_BLK, ??bb12_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  386   386                      $DGS    AUX_BEG, 026H,          00H,    0172H
+  387   387                      $DGS    BEG_BLK, ??bb13_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  388   388                      $DGS    AUX_BEG, 027H,          00H,    017AH
+  389   389                      $DGS    END_BLK, ??eb13_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  390   390                      $DGS    AUX_END, 029H
+  391   391                      $DGS    END_BLK, ??eb12_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  392   392                      $DGS    AUX_END, 02AH
+  393   393                      $DGS    END_BLK, ??eb0F_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  394   394                      $DGS    AUX_END, 02BH
+  395   395                      $DGS    BEG_BLK, ??bb14_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  396   396                      $DGS    AUX_BEG, 02BH,          00H,    00H
+  397   397                      $DGS    END_BLK, ??eb14_NZMoveFun,      U,      U,      00H,    064H,   01H,    00H
+  398   398                      $DGS    AUX_END, 02DH
+  399   399                      $DGS    END_FUN, ??ef_NZMoveFun,        U,      U,      00H,    065H,   01H,    00H
+  400   400                      $DGS    AUX_END, 02EH
+  401   401                      $DGS    GLV_SYM, _Auto_NozzleControl,   U,      U,      01H,    026H,   01H,    02H
+  402   402                      $DGS    AUX_FUN, 00H,           U,      U,      019AH,  01H,    00H
+  403   403                      $DGS    BEG_FUN, ??bf_Auto_NozzleControl,       U,      U,      00H,    065H,   01H,    00H
+  404   404                      $DGS    AUX_BEG, 0140H,         00H,    0184H
+  405   405                      $DGS    BEG_BLK, ??bb00_Auto_NozzleControl,     U,      U,      00H,    064H,   01H,    00H
+  406   406                      $DGS    AUX_BEG, 03H,           00H,    0188H
+  407   407                      $DGS    END_BLK, ??eb00_Auto_NozzleControl,     U,      U,      00H,    064H,   01H,    00H
+  408   408                      $DGS    AUX_END, 05H
+  409   409                      $DGS    BEG_BLK, ??bb01_Auto_NozzleControl,     U,      U,      00H,    064H,   01H,    00H
+  410   410                      $DGS    AUX_BEG, 05H,           00H,    018AH
+  411   411                      $DGS    BEG_BLK, ??bb02_Auto_NozzleControl,     U,      U,      00H,    064H,   01H,    00H
+  412   412                      $DGS    AUX_BEG, 06H,           00H,    018EH
+  413   413                      $DGS    END_BLK, ??eb02_Auto_NozzleControl,     U,      U,      00H,    064H,   01H,    00H
+  414   414                      $DGS    AUX_END, 08H
+  415   415                      $DGS    BEG_BLK, ??bb03_Auto_NozzleControl,     U,      U,      00H,    064H,   01H,    00H
+  416   416                      $DGS    AUX_BEG, 08H,           00H,    0192H
+  417   417                      $DGS    END_BLK, ??eb03_Auto_NozzleControl,     U,      U,      00H,    064H,   01H,    00H
+  418   418                      $DGS    AUX_END, 0AH
+  419   419                      $DGS    BEG_BLK, ??bb04_Auto_NozzleControl,     U,      U,      00H,    064H,   01H,    00H
+  420   420                      $DGS    AUX_BEG, 0AH,           00H,    00H
+  421   421                      $DGS    END_BLK, ??eb04_Auto_NozzleControl,     U,      U,      00H,    064H,   01H,    00H
+  422   422                      $DGS    AUX_END, 0AH
+  423   423                      $DGS    END_BLK, ??eb01_Auto_NozzleControl,     U,      U,      00H,    064H,   01H,    00H
+  424   424                      $DGS    AUX_END, 0BH
+  425   425                      $DGS    END_FUN, ??ef_Auto_NozzleControl,       U,      U,      00H,    065H,   01H,    00H
+  426   426                      $DGS    AUX_END, 0CH
+  427   427                      $DGS    GLV_SYM, _M_NZInitStep, U,      U,      0CH,    026H,   00H,    00H
+  428   428                      $DGS    GLV_SYM, _T_NZSpeed,    U,      U,      0CH,    026H,   00H,    00H
+  429   429                      $DGS    GLV_SYM, _C_NZMove,     U,      U,      0EH,    026H,   00H,    00H
+  430   430                      $DGS    GLV_SYM, _C_NZPosition, U,      U,      0EH,    026H,   00H,    00H
+  431   431                      $DGS    GLV_SYM, _T_NZBrake,    U,      U,      0CH,    026H,   00H,    00H
+  432   432                      $DGS    GLV_SYM, _M_NZBrakeStep,        U,      U,      0CH,    026H,   00H,    00H
+  433   433                      $DGS    GLV_SYM, _M_NzRpmStep,  U,      U,      0CH,    026H,   00H,    00H
+  434   434                      $DGS    GLV_SYM, _C_NzRpmCounter,       U,      U,      0CH,    026H,   00H,    00H
+  435   435                      $DGS    GLV_SYM, _C_NzBackLash, U,      U,      0CH,    026H,   00H,    00H
+  436   436                      $DGS    GLV_SYM, _f_NzBackLashOper,     U,      U,      0CH,    026H,   00H,    00H
+  437   437                      $DGS    GLV_SYM, _B_NozzleBuff, U,      U,      0CH,    026H,   00H,    00H
+  438   438                      $DGS    GLV_SYM, _T_NozzleResetWait,    U,      U,      0CH,    026H,   00H,    00H
+  439   439                      $DGS    GLV_SYM, _M_NozzleBusy, U,      U,      0CH,    026H,   00H,    00H
+  440   440                      $DGS    GLV_SYM, _M_Program,    U,      U,      0CH,    02H,    00H,    00H
+  441   441                      $DGS    GLV_SYM, _OperFlag,     U,      U,      09H,    02H,    01H,    00H
+  442   442                      $DGS    AUX_STR, 02FH,          00H,    01H,    00H,    00H,    00H,    00H,    00H
+  443   443                      $DGS    GLV_SYM, _F_InitFlag,   U,      U,      09H,    02H,    01H,    00H
+  444   444                      $DGS    AUX_STR, 02FH,          00H,    01H,    00H,    00H,    00H,    00H,    00H
+  445   445                      $DGS    GLV_SYM, _M_FVBrakeStep,        U,      U,      0CH,    02H,    00H,    00H
+  446   446                      $DGS    GLV_SYM, _D_RxRearNzVal,        U,      U,      0CH,    02H,    00H,    00H
+  447   447                      $DGS    GLV_SYM, _D_RxKidsNzVal,        U,      U,      0CH,    02H,    00H,    00H
+  448   448                      $DGS    GLV_SYM, _D_RxFrontNzVal,       U,      U,      0CH,    02H,    00H,    00H
+  449   449                      $DGS    GLV_SYM, _D_RxWideRearNzVal,    U,      U,      0CH,    02H,    00H,    00H
+  450   450                      $DGS    GLV_SYM, _M_AutoOperMode,       U,      U,      0CH,    02H,    00H,    00H
+  451   451                      
+  452   452                              EXTRN   _M_Program
+  453   453                              EXTRN   _OperFlag
+  454   454                              EXTRN   _F_InitFlag
+  455   455                              EXTRN   _M_FVBrakeStep
+  456   456                              EXTRN   _D_RxRearNzVal
+  457   457                              EXTRN   _D_RxKidsNzVal
+  458   458                              EXTRN   _D_RxFrontNzVal
+  459   459                              EXTRN   _D_RxWideRearNzVal
+  460   460                              EXTRN   _M_AutoOperMode
+  461   461                              PUBLIC  _M_NZInitStep
+  462   462                              PUBLIC  _T_NZSpeed
+  463   463                              PUBLIC  _C_NZMove
+  464   464                              PUBLIC  _C_NZPosition
+  465   465                              PUBLIC  _T_NZBrake
+  466   466                              PUBLIC  _M_NZBrakeStep
+  467   467                              PUBLIC  _M_NzRpmStep
+  468   468                              PUBLIC  _C_NzRpmCounter
+  469   469                              PUBLIC  _C_NzBackLash
+  470   470                              PUBLIC  _f_NzBackLashOper
+  471   471                              PUBLIC  _B_NozzleBuff
+  472   472                              PUBLIC  _T_NozzleResetWait
+  473   473                              PUBLIC  _M_NozzleBusy
+  474   474                              PUBLIC  _Nozzle_Init
+  475   475                              PUBLIC  _Nozzle_Reset
+  476   476                              PUBLIC  _Nozzle_Set
+  477   477                              PUBLIC  _Nozzle_Move
+  478   478                              PUBLIC  _NZMoveFun
+  479   479                              PUBLIC  _Auto_NozzleControl
+  480   480        (FEF00)       _D_Stack        EQU     0FEF00H
+  481   481                      
+  482   482 -----                @@BITS  BSEG
+  483   483                      
+  484   484 -----                @@CNST  CSEG    MIRRORP
+  485   485 00000  0A            _NZPhaseDB:     DB      0AH     ; 10
+  486   486 00001  0C                    DB      0CH     ; 12
+  487   487 00002  05                    DB      05H     ; 5
+  488   488 00003  03                    DB      03H     ; 3
+  489   489 00004  E803          _RearLocation:  DW      03E8H   ; 1000
+  490   490 00006  E605                  DW      05E6H   ; 1510
+  491   491 00008  3606                  DW      0636H   ; 1590
+  492   492 0000A  8606                  DW      0686H   ; 1670
+  493   493 0000C  D606                  DW      06D6H   ; 1750
+  494   494 0000E  2607                  DW      0726H   ; 1830
+  495   495 00010  3408                  DW      0834H   ; 2100
+  496   496 00012  E803          _FrontLocation: DW      03E8H   ; 1000
+  497   497 00014  E605                  DW      05E6H   ; 1510
+  498   498 00016  3606                  DW      0636H   ; 1590
+  499   499 00018  8606                  DW      0686H   ; 1670
+  500   500 0001A  D606                  DW      06D6H   ; 1750
+  501   501 0001C  2607                  DW      0726H   ; 1830
+  502   502 0001E  3408                  DW      0834H   ; 2100
+  503   503 00020  E803          _WidRearLocation:       DW      03E8H   ; 1000
+  504   504 00022  E605                  DW      05E6H   ; 1510
+  505   505 00024  3606                  DW      0636H   ; 1590
+  506   506 00026  8606                  DW      0686H   ; 1670
+  507   507 00028  D606                  DW      06D6H   ; 1750
+  508   508 0002A  2607                  DW      0726H   ; 1830
+  509   509 0002C  3408                  DW      0834H   ; 2100
+  510   510 0002E  DC05          _RearMLocation: DW      05DCH   ; 1500
+  511   511 00030  5E06                  DW      065EH   ; 1630
+  512   512 00032  F005                  DW      05F0H   ; 1520
+  513   513 00034  7C06                  DW      067CH   ; 1660
+  514   514 00036  4006                  DW      0640H   ; 1600
+  515   515 00038  CC06                  DW      06CCH   ; 1740
+  516   516 0003A  9006                  DW      0690H   ; 1680
+  517   517 0003C  1C07                  DW      071CH   ; 1820
+  518   518 0003E  E006                  DW      06E0H   ; 1760
+  519   519 00040  6C07                  DW      076CH   ; 1900
+  520   520 00042  A005          _FrontMLocation:        DW      05A0H   ; 1440
+  521   521 00044  2C06                  DW      062CH   ; 1580
+  522   522 00046  F005                  DW      05F0H   ; 1520
+  523   523 00048  7C06                  DW      067CH   ; 1660
+  524   524 0004A  4006                  DW      0640H   ; 1600
+  525   525 0004C  CC06                  DW      06CCH   ; 1740
+  526   526 0004E  9006                  DW      0690H   ; 1680
+  527   527 00050  1C07                  DW      071CH   ; 1820
+  528   528 00052  E006                  DW      06E0H   ; 1760
+  529   529 00054  6C07                  DW      076CH   ; 1900
+  530   530 00056  A005          _WidRearMLocation:      DW      05A0H   ; 1440
+  531   531 00058  2C06                  DW      062CH   ; 1580
+  532   532 0005A  F005                  DW      05F0H   ; 1520
+  533   533 0005C  7C06                  DW      067CH   ; 1660
+  534   534 0005E  4006                  DW      0640H   ; 1600
+  535   535 00060  CC06                  DW      06CCH   ; 1740
+  536   536 00062  9006                  DW      0690H   ; 1680
+  537   537 00064  1C07                  DW      071CH   ; 1820
+  538   538 00066  E006                  DW      06E0H   ; 1760
+  539   539 00068  6C07                  DW      076CH   ; 1900
+  540   540 0006A  90            _FVPhaseDB:     DB      090H    ; 144
+  541   541 0006B  C0                    DB      0C0H    ; 192
+  542   542 0006C  60                    DB      060H    ; 96
+  543   543 0006D  30                    DB      030H    ; 48
+  544   544 0006E  5406          _DT_FVRLocation:        DW      0654H   ; 1620
+  545   545 00070  4E07                  DW      074EH   ; 1870
+  546   546 00072  8007                  DW      0780H   ; 1920
+  547   547 00074  BC07                  DW      07BCH   ; 1980
+  548   548 00076  F807                  DW      07F8H   ; 2040
+  549   549 00078  4808                  DW      0848H   ; 2120
+  550   550 0007A  8E08                  DW      088EH   ; 2190
+  551   551 0007C  5406          _DT_FVFLocation:        DW      0654H   ; 1620
+  552   552 0007E  6405                  DW      0564H   ; 1380
+  553   553 00080  5005                  DW      0550H   ; 1360
+  554   554 00082  3205                  DW      0532H   ; 1330
+  555   555 00084  F604                  DW      04F6H   ; 1270
+  556   556 00086  CE04                  DW      04CEH   ; 1230
+  557   557 00088  5406          _DT_FVWLocation:        DW      0654H   ; 1620
+  558   558 0008A  BA09                  DW      09BAH   ; 2490
+  559   559 0008C  EC09                  DW      09ECH   ; 2540
+  560   560 0008E  500A                  DW      0A50H   ; 2640
+  561   561 00090  820A                  DW      0A82H   ; 2690
+  562   562 00092  040B                  DW      0B04H   ; 2820
+  563   563 00094  00            _DT_AdcChannel: DB      00H     ; 0
+  564   564 00095  01                    DB      01H     ; 1
+  565   565 00096  02                    DB      02H     ; 2
+  566   566 00097  00                    DB      (1)
+  567   567 00098  0000          _DT_WtParametor:        DW      00H     ; 0
+  568   568 0009A  0000                  DW      00H     ; 0
+  569   569 0009C  0000                  DW      00H     ; 0
+  570   570 0009E  0000                  DW      00H     ; 0
+  571   571 000A0  0000                  DW      00H     ; 0
+  572   572 000A2  0000                  DW      00H     ; 0
+  573   573 000A4  0000                  DW      00H     ; 0
+  574   574 000A6  0000                  DW      00H     ; 0
+  575   575 000A8  0000                  DW      00H     ; 0
+  576   576 000AA  0000                  DW      00H     ; 0
+  577   577 000AC  0000                  DW      00H     ; 0
+  578   578 000AE  0000                  DW      00H     ; 0
+  579   579 000B0  0000                  DW      00H     ; 0
+  580   580 000B2  0000                  DW      00H     ; 0
+  581   581 000B4  0000                  DW      00H     ; 0
+  582   582 000B6  0000                  DW      00H     ; 0
+  583   583 000B8  0000                  DW      00H     ; 0
+  584   584 000BA  0000                  DW      00H     ; 0
+  585   585 000BC  0000                  DW      00H     ; 0
+  586   586 000BE  0000                  DW      00H     ; 0
+  587   587 000C0  C800                  DW      0C8H    ; 200
+  588   588 000C2  CD00                  DW      0CDH    ; 205
+  589   589 000C4  DC00                  DW      0DCH    ; 220
+  590   590 000C6  E100                  DW      0E1H    ; 225
+  591   591 000C8  EB00                  DW      0EBH    ; 235
+  592   592 000CA  F000                  DW      0F0H    ; 240
+  593   593 000CC  FA00                  DW      0FAH    ; 250
+  594   594 000CE  FF00                  DW      0FFH    ; 255
+  595   595 000D0  0901                  DW      0109H   ; 265
+  596   596 000D2  0E01                  DW      010EH   ; 270
+  597   597 000D4  1801                  DW      0118H   ; 280
+  598   598 000D6  1D01                  DW      011DH   ; 285
+  599   599 000D8  2201                  DW      0122H   ; 290
+  600   600 000DA  2701                  DW      0127H   ; 295
+  601   601 000DC  3101                  DW      0131H   ; 305
+  602   602 000DE  3601                  DW      0136H   ; 310
+  603   603 000E0  4001                  DW      0140H   ; 320
+  604   604 000E2  4501                  DW      0145H   ; 325
+  605   605 000E4  4A01                  DW      014AH   ; 330
+  606   606 000E6  5401                  DW      0154H   ; 340
+  607   607 000E8  5901                  DW      0159H   ; 345
+  608   608 000EA  5E01                  DW      015EH   ; 350
+  609   609 000EC  6301                  DW      0163H   ; 355
+  610   610 000EE  6801                  DW      0168H   ; 360
+  611   611 000F0  6D01                  DW      016DH   ; 365
+  612   612 000F2  7201                  DW      0172H   ; 370
+  613   613 000F4  7C01                  DW      017CH   ; 380
+  614   614 000F6  8601                  DW      0186H   ; 390
+  615   615 000F8  8B01                  DW      018BH   ; 395
+  616   616 000FA  9001                  DW      0190H   ; 400
+  617   617 000FC  9501                  DW      0195H   ; 405
+  618   618 000FE  9A01                  DW      019AH   ; 410
+  619   619 00100  A401                  DW      01A4H   ; 420
+  620   620 00102  A901                  DW      01A9H   ; 425
+  621   621 00104  AE01                  DW      01AEH   ; 430
+  622   622 00106  B801                  DW      01B8H   ; 440
+  623   623 00108  BD01                  DW      01BDH   ; 445
+  624   624 0010A  C701                  DW      01C7H   ; 455
+  625   625 0010C  CC01                  DW      01CCH   ; 460
+  626   626 0010E  D601                  DW      01D6H   ; 470
+  627   627 00110  DB01                  DW      01DBH   ; 475
+  628   628 00112  E001                  DW      01E0H   ; 480
+  629   629 00114  E501                  DW      01E5H   ; 485
+  630   630 00116  EA01                  DW      01EAH   ; 490
+  631   631 00118  EF01                  DW      01EFH   ; 495
+  632   632 0011A  F401                  DW      01F4H   ; 500
+  633   633 0011C  F901                  DW      01F9H   ; 505
+  634   634 0011E  FE01                  DW      01FEH   ; 510
+  635   635 00120  0802                  DW      0208H   ; 520
+  636   636 00122  0D02                  DW      020DH   ; 525
+  637   637 00124  1702                  DW      0217H   ; 535
+  638   638 00126  1C02                  DW      021CH   ; 540
+  639   639 00128  2602                  DW      0226H   ; 550
+  640   640 0012A  3002                  DW      0230H   ; 560
+  641   641 0012C  3A02                  DW      023AH   ; 570
+  642   642 0012E  3F02                  DW      023FH   ; 575
+  643   643 00130  4902                  DW      0249H   ; 585
+  644   644 00132  4E02                  DW      024EH   ; 590
+  645   645 00134  4E02                  DW      024EH   ; 590
+  646   646 00136  5302                  DW      0253H   ; 595
+  647   647 00138  5802                  DW      0258H   ; 600
+  648   648 0013A  5D02                  DW      025DH   ; 605
+  649   649 0013C  6202                  DW      0262H   ; 610
+  650   650 0013E  6702                  DW      0267H   ; 615
+  651   651 00140  6C02                  DW      026CH   ; 620
+  652   652 00142  7102                  DW      0271H   ; 625
+  653   653 00144  7602                  DW      0276H   ; 630
+  654   654 00146  7B02                  DW      027BH   ; 635
+  655   655 00148  8502                  DW      0285H   ; 645
+  656   656 0014A  8502                  DW      0285H   ; 645
+  657   657 0014C  8A02                  DW      028AH   ; 650
+  658   658 0014E  8A02                  DW      028AH   ; 650
+  659   659 00150  8A02                  DW      028AH   ; 650
+  660   660 00152  9402                  DW      0294H   ; 660
+  661   661 00154  9402                  DW      0294H   ; 660
+  662   662 00156  9402                  DW      0294H   ; 660
+  663   663 00158  9402                  DW      0294H   ; 660
+  664   664 0015A  9402                  DW      0294H   ; 660
+  665   665 0015C  9402                  DW      0294H   ; 660
+  666   666 0015E  9402                  DW      0294H   ; 660
+  667   667 00160  9E02                  DW      029EH   ; 670
+  668   668 00162  9E02                  DW      029EH   ; 670
+  669   669 00164  9E02                  DW      029EH   ; 670
+  670   670 00166  9E02                  DW      029EH   ; 670
+  671   671 00168  9E02                  DW      029EH   ; 670
+  672   672 0016A  9E02                  DW      029EH   ; 670
+  673   673 0016C  A802                  DW      02A8H   ; 680
+  674   674 0016E  A802                  DW      02A8H   ; 680
+  675   675 00170  A802                  DW      02A8H   ; 680
+  676   676 00172  A802                  DW      02A8H   ; 680
+  677   677 00174  0000          _DT_WtSetTemp:  DW      00H     ; 0
+  678   678 00176  4A01                  DW      014AH   ; 330
+  679   679 00178  6801                  DW      0168H   ; 360
+  680   680 0017A  8B01                  DW      018BH   ; 395
+  681   681 0017C  3200                  DW      032H    ; 50
+  682   682 0017E  0000          _DT_SsSetTemp:  DW      00H     ; 0
+  683   683 00180  6301                  DW      0163H   ; 355
+  684   684 00182  8101                  DW      0181H   ; 385
+  685   685 00184  A701                  DW      01A7H   ; 423
+  686   686 00186  2701                  DW      0127H   ; 295
+  687   687 00188  32            _DT_DYFan:      DB      032H    ; 50
+  688   688 00189  64                    DB      064H    ; 100
+  689   689 0018A  00            _DT_DYHeat_Turbo:       DB      00H     ; 0
+  690   690 0018B  04                    DB      04H     ; 4
+  691   691 0018C  06                    DB      06H     ; 6
+  692   692 0018D  07                    DB      07H     ; 7
+  693   693 0018E  09                    DB      09H     ; 9
+  694   694 0018F  0B                    DB      0BH     ; 11
+  695   695 00190  00            _DT_DYHeat_Soft:        DB      00H     ; 0
+  696   696 00191  03                    DB      03H     ; 3
+  697   697 00192  05                    DB      05H     ; 5
+  698   698 00193  06                    DB      06H     ; 6
+  699   699 00194  07                    DB      07H     ; 7
+  700   700 00195  08                    DB      08H     ; 8
+  701   701 00196  0C            _DRYPhaseDB:    DB      0CH     ; 12
+  702   702 00197  06                    DB      06H     ; 6
+  703   703 00198  03                    DB      03H     ; 3
+  704   704 00199  09                    DB      09H     ; 9
+  705   705 0019A  E803          _DryLocation:   DW      03E8H   ; 1000
+  706   706 0019C  B004                  DW      04B0H   ; 1200
+  707   707 0019E  7805                  DW      0578H   ; 1400
+  708   708 001A0  4006                  DW      0640H   ; 1600
+  709   709 001A2  9E07                  DW      079EH   ; 1950
+  710   710 001A4  00            _DT_EepBlockInit:       DB      00H     ; 0
+  711   711 001A5  00                    DB      00H     ; 0
+  712   712 001A6  80                    DB      080H    ; 128
+  713   713 001A7  22                    DB      022H    ; 34
+  714   714 001A8  22                    DB      022H    ; 34
+  715   715 001A9  22                    DB      022H    ; 34
+  716   716 001AA  80                    DB      080H    ; 128
+  717   717 001AB  35                    DB      035H    ; 53
+  718   718 001AC  40                    DB      040H    ; 64
+  719   719 001AD  80                    DB      080H    ; 128
+  720   720 001AE  00                    DB      00H     ; 0
+  721   721 001AF  20                    DB      020H    ; 32
+  722   722 001B0  10                    DB      010H    ; 16
+  723   723 001B1  08                    DB      08H     ; 8
+  724   724 001B2  04                    DB      04H     ; 4
+  725   725 001B3  02                    DB      02H     ; 2
+  726   726 001B4  02                    DB      02H     ; 2
+  727   727 001B5  00                    DB      (1)
+  728   728                      
+  729   729 -----                @@R_INIT        CSEG    UNIT64KP
+  730   730                      
+  731   731 -----                @@INIT  DSEG    BASEP
+  732   732                      
+  733   733 -----                @@DATA  DSEG    BASEP
+  734   734 00000                _M_NZInitStep:  DS      (1)
+  735   735 00001                _T_NZSpeed:     DS      (1)
+  736   736 00002                _C_NZMove:      DS      (2)
+  737   737 00004                _C_NZPosition:  DS      (2)
+  738   738 00006                _T_NZBrake:     DS      (1)
+  739   739 00007                _M_NZBrakeStep: DS      (1)
+  740   740 00008                _M_NzRpmStep:   DS      (1)
+  741   741 00009                _C_NzRpmCounter:        DS      (1)
+  742   742 0000A                _C_NzBackLash:  DS      (1)
+  743   743 0000B                _f_NzBackLashOper:      DS      (1)
+  744   744 0000C                _B_NozzleBuff:  DS      (1)
+  745   745 0000D                _T_NozzleResetWait:     DS      (1)
+  746   746 0000E                _M_NozzleBusy:  DS      (1)
+  747   747 0000F                        DS      (1)
+  748   748                      
+  749   749 -----                @@R_INIS        CSEG    UNIT64KP
+  750   750                      
+  751   751 -----                @@INIS  DSEG    SADDRP
+  752   752                      
+  753   753 -----                @@DATS  DSEG    SADDRP
+  754   754                      
+  755   755 -----                @@CNSTL CSEG    PAGE64KP
+  756   756                      
+  757   757 -----                @@RLINIT        CSEG    UNIT64KP
+  758   758                      
+  759   759 -----                @@INITL DSEG    UNIT64KP
+  760   760                      
+  761   761 -----                @@DATAL DSEG    UNIT64KP
+  762   762                      
+  763   763 -----                @@CALT  CSEG    CALLT0
+  764   764                      
+  765   765                      ; line    22
+  766   766                      ; line    23
+  767   767                      ; line    24
+  768   768                      ; line    25
+  769   769                      ; line    26
+  770   770                      ; line    27
+  771   771                      ; line    28
+  772   772                      ; line    39
+  773   773                      ; line    52
+  774   774                      ; line    59
+  775   775                      ; line    67
+  776   776                      ; line   101
+  777   777                      ; line   113
+  778   778                      ; line   122
+  779   779                      ; line   130
+  780   780                      ; line   135
+  781   781                      ; line   142
+  782   782                      ; line   143
+  783   783                      ; line    17
+  784   784                      ; line    27
+  785   785                      ; line    28
+  786   786                      ; line    29
+  787   787                      ; line    30
+  788   788                      ; line    31
+  789   789                      ; line    32
+  790   790                      ; line    37
+  791   791                      ; line    38
+  792   792                      ; line    39
+  793   793                      ; line    38
+  794   794                      ; line    39
+  795   795                      ; line    44
+  796   796                      ; line    45
+  797   797                      ; line    46
+  798   798                      ; line    47
+  799   799                      ; line    48
+  800   800                      ; line    49
+  801   801                      ; line    44
+  802   802                      ; line    51
+  803   803                      ; line    52
+  804   804                      ; line    53
+  805   805                      ; line    58
+  806   806                      ; line    59
+  807   807                      ; line    60
+  808   808                      ; line    64
+  809   809                      ; line    65
+  810   810                      ; line    66
+  811   811                      ; line    67
+  812   812                      ; line    68
+  813   813                      ; line    69
+  814   814                      ; line    70
+  815   815                      ; line    71
+  816   816                      ; line    72
+  817   817                      ; line    73
+  818   818                      ; line    74
+  819   819                      ; line    75
+  820   820                      ; line    76
+  821   821                      ; line   102
+  822   822                      ; line   103
+  823   823                      ; line   104
+  824   824                      ; line   105
+  825   825                      ; line   106
+  826   826                      ; line   107
+  827   827                      ; line   108
+  828   828                      ; line   112
+  829   829                      ; line   114
+  830   830                      ; line   115
+  831   831                      ; line   116
+  832   832                      ; line   118
+  833   833                      ; line   119
+  834   834                      ; line   120
+  835   835                      ; line   121
+  836   836                      ; line   122
+  837   837                      ; line   123
+  838   838                      ; line   124
+  839   839                      ; line   125
+  840   840                      ; line   126
+  841   841                      ; line   127
+  842   842                      ; line   128
+  843   843                      ; line   129
+  844   844                      ; line   130
+  845   845                      ; line   131
+  846   846                      ; line   132
+  847   847                      ; line   133
+  848   848                      ; line   134
+  849   849                      ; line   136
+  850   850                      ; line    32
+  851   851                      ; line    33
+  852   852                      ; line    38
+  853   853                      ; line    39
+  854   854                      ; line    40
+  855   855                      ; line    41
+  856   856                      ; line    44
+  857   857                      ; line    29
+  858   858                      ; line    30
+  859   859                      ; line    31
+  860   860                      ; line    32
+  861   861                      ; line    37
+  862   862                      ; line    38
+  863   863                      ; line    32
+  864   864                      ; line    33
+  865   865                      ; line    38
+  866   866                      ; line    39
+  867   867                      ; line    32
+  868   868                      ; line    33
+  869   869                      ; line    34
+  870   870                      ; line    35
+  871   871                      ; line    36
+  872   872                      ; line    37
+  873   873                      ; line    43
+  874   874                      ; line    44
+  875   875                      ; line    45
+  876   876                      ; line    46
+  877   877                      ; line    47
+  878   878                      ; line    48
+  879   879                      ; line    51
+  880   880                      ; line    56
+  881   881                      ; line    59
+  882   882                      ; line    84
+  883   883                      ; line    85
+  884   884                      ; line    86
+  885   885                      ; line    87
+  886   886                      ; line    88
+  887   887                      ; line    89
+  888   888                      ; line    90
+  889   889                      ; line    91
+  890   890                      ; line    92
+  891   891                      ; line    93
+  892   892                      ; line    98
+  893   893                      ; line    99
+  894   894                      ; line   100
+  895   895                      ; line   101
+  896   896                      ; line   102
+  897   897                      ; line   103
+  898   898                      ; line   104
+  899   899                      ; line   105
+  900   900                      ; line   106
+  901   901                      ; line   107
+  902   902                      ; line   108
+  903   903                      ; line   109
+  904   904                      ; line   110
+  905   905                      ; line   111
+  906   906                      ; line   112
+  907   907                      ; line   114
+  908   908                      ; line   115
+  909   909                      ; line   116
+  910   910                      ; line   117
+  911   911                      ; line   118
+  912   912                      ; line   119
+  913   913                      ; line   121
+  914   914                      ; line   127
+  915   915                      ; line   137
+  916   916                      ; line   138
+  917   917                      ; line    34
+  918   918                      ; line    35
+  919   919                      ; line    40
+  920   920                      ; line    41
+  921   921                      ; line    42
+  922   922                      ; line    43
+  923   923                      ; line    44
+  924   924                      ; line    51
+  925   925                      ; line    57
+  926   926                      ; line    58
+  927   927                      ; line    59
+  928   928                      ; line    60
+  929   929                      ; line    61
+  930   930                      ; line    62
+  931   931                      ; line    63
+  932   932                      ; line    93
+  933   933                      ; line    94
+  934   934                      ; line    95
+  935   935                      ; line    96
+  936   936                      ; line    97
+  937   937                      ; line    98
+  938   938                      ; line    99
+  939   939                      ; line   100
+  940   940                      ; line   101
+  941   941                      ; line   102
+  942   942                      ; line   104
+  943   943                      ; line   105
+  944   944                      ; line   112
+  945   945                      ; line   113
+  946   946                      ; line   114
+  947   947                      ; line   118
+  948   948                      ; line   119
+  949   949                      ; line   120
+  950   950                      ; line   121
+  951   951                      ; line   122
+  952   952                      ; line   123
+  953   953                      ; line   124
+  954   954                      ; line   125
+  955   955                      ; line   126
+  956   956                      ; line   127
+  957   957                      ; line   129
+  958   958                      ; line   130
+  959   959                      ; line   131
+  960   960                      ; line   132
+  961   961                      ; line   133
+  962   962                      ; line   136
+  963   963                      ; line   143
+  964   964                      ; line   148
+  965   965                      ; line   165
+  966   966                      ; line   176
+  967   967                      ; line   193
+  968   968                      ; line   210
+  969   969                      ; line   222
+  970   970                      ; line   227
+  971   971                      ; line   245
+  972   972                      ; line   246
+  973   973                      ; line   247
+  974   974                      ; line   248
+  975   975                      ; line   249
+  976   976                      ; line   250
+  977   977                      ; line   251
+  978   978                      ; line   252
+  979   979                      ; line   253
+  980   980                      ; line   254
+  981   981                      ; line   255
+  982   982                      ; line   256
+  983   983                      ; line   257
+  984   984                      ; line   258
+  985   985                      ; line   259
+  986   986                      ; line   260
+  987   987                      ; line   261
+  988   988                      ; line   262
+  989   989                      ; line    75
+  990   990                      ; line    76
+  991   991                      ; line    77
+  992   992                      ; line    78
+  993   993                      ; line    79
+  994   994                      ; line    80
+  995   995                      ; line    81
+  996   996                      ; line    82
+  997   997                      ; line    83
+  998   998                      ; line    84
+  999   999                      ; line    88
+ 1000  1000                      ; line    89
+ 1001  1001                      ; line    90
+ 1002  1002                      ; line    91
+ 1003  1003                      ; line    92
+ 1004  1004                      ; line    93
+ 1005  1005                      ; line    94
+ 1006  1006                      ; line    95
+ 1007  1007                      ; line    96
+ 1008  1008                      ; line    97
+ 1009  1009                      ; line   100
+ 1010  1010                      ; line   101
+ 1011  1011                      ; line   102
+ 1012  1012                      ; line   103
+ 1013  1013                      ; line   104
+ 1014  1014                      ; line   105
+ 1015  1015                      ; line   106
+ 1016  1016                      ; line   114
+ 1017  1017                      ; line   116
+ 1018  1018                      ; line   117
+ 1019  1019                      ; line   118
+ 1020  1020                      ; line   119
+ 1021  1021                      ; line   120
+ 1022  1022                      ; line   121
+ 1023  1023                      ; line   123
+ 1024  1024                      ; line   128
+ 1025  1025                      ; line   129
+ 1026  1026                      ; line   130
+ 1027  1027                      ; line   131
+ 1028  1028                      ; line   132
+ 1029  1029                      ; line   133
+ 1030  1030                      ; line   134
+ 1031  1031                      ; line   135
+ 1032  1032                      ; line   136
+ 1033  1033                      ; line   137
+ 1034  1034                      ; line   138
+ 1035  1035                      ; line   141
+ 1036  1036                      ; line   143
+ 1037  1037                      ; line   144
+ 1038  1038                      ; line   145
+ 1039  1039                      ; line   147
+ 1040  1040                      ; line   148
+ 1041  1041                      ; line   150
+ 1042  1042                      ; line   151
+ 1043  1043                      ; line   152
+ 1044  1044                      ; line   153
+ 1045  1045                      ; line   155
+ 1046  1046                      ; line   156
+ 1047  1047                      ; line   157
+ 1048  1048                      ; line   158
+ 1049  1049                      ; line    43
+ 1050  1050                      ; line    44
+ 1051  1051                      ; line    45
+ 1052  1052                      ; line    46
+ 1053  1053                      ; line    47
+ 1054  1054                      ; line    55
+ 1055  1055                      ; line    57
+ 1056  1056                      ; line    58
+ 1057  1057                      ; line    59
+ 1058  1058                      ; line    60
+ 1059  1059                      ; line    61
+ 1060  1060                      ; line    62
+ 1061  1061                      ; line    63
+ 1062  1062                      ; line    64
+ 1063  1063                      ; line    65
+ 1064  1064                      ; line    68
+ 1065  1065                      ; line    69
+ 1066  1066                      ; line    71
+ 1067  1067                      ; line    73
+ 1068  1068                      ; line    76
+ 1069  1069                      ; line    78
+ 1070  1070                      ; line    81
+ 1071  1071                      ; line    82
+ 1072  1072                      ; line    83
+ 1073  1073                      ; line    84
+ 1074  1074                      ; line    86
+ 1075  1075                      ; line    37
+ 1076  1076                      ; line    44
+ 1077  1077                      ; line    46
+ 1078  1078                      ; line    51
+ 1079  1079                      ; line    54
+ 1080  1080                      ; line    63
+ 1081  1081                      ; line    64
+ 1082  1082                      ; line    65
+ 1083  1083                      ; line    66
+ 1084  1084                      ; line    67
+ 1085  1085                      ; line    68
+ 1086  1086                      ; line    73
+ 1087  1087                      ; line    74
+ 1088  1088                      ; line    75
+ 1089  1089                      ; line    76
+ 1090  1090                      ; line    79
+ 1091  1091                      ; line    80
+ 1092  1092                      ; line    81
+ 1093  1093                      ; line    82
+ 1094  1094                      ; line    84
+ 1095  1095                      ; line    85
+ 1096  1096                      ; line    87
+ 1097  1097                      ; line    88
+ 1098  1098                      ; line    89
+ 1099  1099                      ; line    90
+ 1100  1100                      ; line    92
+ 1101  1101                      ; line    94
+ 1102  1102                      ; line    45
+ 1103  1103                      ; line    46
+ 1104  1104                      ; line    47
+ 1105  1105                      ; line    48
+ 1106  1106                      ; line    49
+ 1107  1107                      ; line    50
+ 1108  1108                      ; line    51
+ 1109  1109                      ; line    52
+ 1110  1110                      ; line    53
+ 1111  1111                      ; line    56
+ 1112  1112                      ; line    57
+ 1113  1113                      ; line    58
+ 1114  1114                      ; line    59
+ 1115  1115                      ; line    60
+ 1116  1116                      ; line    61
+ 1117  1117                      ; line    62
+ 1118  1118                      ; line    63
+ 1119  1119                      ; line    64
+ 1120  1120                      ; line    65
+ 1121  1121                      ; line    66
+ 1122  1122                      ; line    75
+ 1123  1123                      ; line    79
+ 1124  1124                      ; line    80
+ 1125  1125                      ; line    81
+ 1126  1126                      ; line    82
+ 1127  1127                      ; line    83
+ 1128  1128                      ; line    84
+ 1129  1129                      ; line    85
+ 1130  1130                      ; line    86
+ 1131  1131                      ; line    87
+ 1132  1132                      ; line    88
+ 1133  1133                      ; line    89
+ 1134  1134                      ; line    90
+ 1135  1135                      ; line    91
+ 1136  1136                      ; line    92
+ 1137  1137                      ; line    93
+ 1138  1138                      ; line    94
+ 1139  1139                      ; line    95
+ 1140  1140                      ; line    96
+ 1141  1141                      ; line    97
+ 1142  1142                      ; line    99
+ 1143  1143                      ; line   100
+ 1144  1144                      ; line   101
+ 1145  1145                      ; line   102
+ 1146  1146                      ; line   103
+ 1147  1147                      ; line   104
+ 1148  1148                      ; line   144
+ 1149  1149                      ; line    34
+ 1150  1150                      ; line    35
+ 1151  1151                      ; line    36
+ 1152  1152                      ; line    37
+ 1153  1153                      ; line    38
+ 1154  1154                      ; line    39
+ 1155  1155                      ; line    40
+ 1156  1156                      ; line    41
+ 1157  1157                      ; line    42
+ 1158  1158                      ; line    43
+ 1159  1159                      ; line    44
+ 1160  1160                      ; line    45
+ 1161  1161                      ; line    47
+ 1162  1162                      ; line    48
+ 1163  1163                      ; line    49
+ 1164  1164                      ; line    50
+ 1165  1165                      ; line    51
+ 1166  1166                      ; line    52
+ 1167  1167                      ; line    53
+ 1168  1168                      ; line    54
+ 1169  1169                      ; line    21
+ 1170  1170                      ; line    22
+ 1171  1171                      ; line    23
+ 1172  1172                      ; line    39
+ 1173  1173                      ; line    46
+ 1174  1174                      ; line    63
+ 1175  1175                      ; line    71
+ 1176  1176                      ; line    76
+ 1177  1177                      ; line    77
+ 1178  1178                      ; line    78
+ 1179  1179                      ; line   100
+ 1180  1180                      ; line   121
+ 1181  1181                      ; line   132
+ 1182  1182                      ; line   147
+ 1183  1183                      ; line   177
+ 1184  1184                      ; line   178
+ 1185  1185                      ; line   189
+ 1186  1186                      ; line   198
+ 1187  1187                      ; line   208
+ 1188  1188                      ; line   219
+ 1189  1189                      ; line   229
+ 1190  1190                      ; line   240
+ 1191  1191                      ; line   252
+ 1192  1192                      ; line   263
+ 1193  1193                      ; line   283
+ 1194  1194                      ; line   295
+ 1195  1195                      ; line   309
+ 1196  1196                      ; line   328
+ 1197  1197                      ; line   339
+ 1198  1198                      ; line   352
+ 1199  1199                      ; line   366
+ 1200  1200                      ; line   380
+ 1201  1201                      ; line   391
+ 1202  1202                      ; line   443
+ 1203  1203                      ; line   444
+ 1204  1204                      ; line   445
+ 1205  1205                      ; line   446
+ 1206  1206                      ; line   447
+ 1207  1207                      ; line   448
+ 1208  1208                      ; line   449
+ 1209  1209                      ; line   450
+ 1210  1210                      ; line   451
+ 1211  1211                      ; line   452
+ 1212  1212                      ; line   453
+ 1213  1213                      ; line   454
+ 1214  1214                      ; line   455
+ 1215  1215                      ; line   456
+ 1216  1216                      ; line   457
+ 1217  1217                      ; line   458
+ 1218  1218                      ; line   473
+ 1219  1219                      ; line   476
+ 1220  1220                      ; line   477
+ 1221  1221                      ; line   478
+ 1222  1222                      ; line   479
+ 1223  1223                      ; line   480
+ 1224  1224                      ; line   482
+ 1225  1225                      ; line   483
+ 1226  1226                      ; line   484
+ 1227  1227                      ; line   485
+ 1228  1228                      ; line   486
+ 1229  1229                      ; line   487
+ 1230  1230                      ; line   488
+ 1231  1231                      ; line   489
+ 1232  1232                      ; line   490
+ 1233  1233                      ; line   496
+ 1234  1234                      ; line   498
+ 1235  1235                      ; line   499
+ 1236  1236                      ; line   500
+ 1237  1237                      ; line   501
+ 1238  1238                      ; line   504
+ 1239  1239                      ; line   505
+ 1240  1240                      ; line   506
+ 1241  1241                      ; line   507
+ 1242  1242                      ; line   508
+ 1243  1243                      ; line   509
+ 1244  1244                      ; line   510
+ 1245  1245                      ; line    27
+ 1246  1246                      
+ 1247  1247 -----                subCODEL        CSEG
+ 1248  1248 00000                _Nozzle_Init:
+ 1249  1249                      $DGL    1,99
+ 1250  1250 00000                ??bf_Nozzle_Init:
+ 1251  1251                      ; line    29
+ 1252  1252                      $DGL    0,3
+ 1253  1253 00000 R8F0000                mov     a,!_M_Program                                   ;[INF] 3, 1
+ 1254  1254 00003  D1                    cmp0    a                                               ;[INF] 1, 1
+ 1255  1255 00004  DD07                  bz      $?L0004                                         ;[INF] 2, 4
+ 1256  1256 00006  2C11                  sub     a,#011H ; 17                                    ;[INF] 2, 1
+ 1257  1257 00008  DD14                  bz      $?L0003                                         ;[INF] 2, 4
+ 1258  1258 0000A  2C11                  sub     a,#011H ; 17                                    ;[INF] 2, 1
+ 1259  1259 0000C  D7                    ret                                                     ;[INF] 1, 6
+ 1260  1260 0000D                ??bb00_Nozzle_Init:
+ 1261  1261                      ; line    30
+ 1262  1262 0000D                ?L0004:
+ 1263  1263                      ; line    31
+ 1264  1264                      $DGL    0,5
+ 1265  1265 0000D RF50000                clrb    !_M_NZInitStep                                  ;[INF] 3, 1
+ 1266  1266                      ; line    32
+ 1267  1267                      $DGL    0,6
+ 1268  1268 00010  F6                    clrw    ax                                              ;[INF] 1, 1
+ 1269  1269 00011 RBF0200                movw    !_C_NZMove,ax                                   ;[INF] 3, 1
+ 1270  1270                      ; line    33
+ 1271  1271                      $DGL    0,7
+ 1272  1272 00014 RBF0400                movw    !_C_NZPosition,ax                               ;[INF] 3, 1
+ 1273  1273                      ; line    34
+ 1274  1274                      $DGL    0,8
+ 1275  1275 00017 R71080000              clr1    !_OperFlag.0                                    ;[INF] 4, 2
+ 1276  1276                      ; line    35
+ 1277  1277                      $DGL    0,9
+ 1278  1278 0001B RF50700                clrb    !_M_NZBrakeStep                                 ;[INF] 3, 1
+ 1279  1279                      ; line    36
+ 1280  1280                      ; line    37
+ 1281  1281                      ; line    38
+ 1282  1282                      ; line    39
+ 1283  1283                      ; line    40
+ 1284  1284                      ; line    41
+ 1285  1285                      ; line    42
+ 1286  1286 0001E                ??eb00_Nozzle_Init:
+ 1287  1287                      ; line    43
+ 1288  1288 0001E                ?L0003:
+ 1289  1289                      ; line    44
+ 1290  1290                      $DGL    0,18
+ 1291  1291 0001E                ??ef_Nozzle_Init:
+ 1292  1292 0001E  D7                    ret                                                     ;[INF] 1, 6
+ 1293  1293 0001F                ??ee_Nozzle_Init:
+ 1294  1294                      ; line    53
+ 1295  1295 0001F                _Nozzle_Reset:
+ 1296  1296                      $DGL    1,109
+ 1297  1297 0001F  C7                    push    hl                                              ;[INF] 1, 1
+ 1298  1298 00020                ??bf_Nozzle_Reset:
+ 1299  1299                      ; line    54
+ 1300  1300                      $DGL    0,2
+ 1301  1301 00020  5600                  mov     l,#00H  ; 0                                     ;[INF] 2, 1
+ 1302  1302                      ; line    56
+ 1303  1303                      $DGL    0,4
+ 1304  1304 00022 R8F0000                mov     a,!_M_NZInitStep                                ;[INF] 3, 1
+ 1305  1305 00025  D1                    cmp0    a                                               ;[INF] 1, 1
+ 1306  1306 00026  DD20                  bz      $?L0013                                         ;[INF] 2, 4
+ 1307  1307 00028  2C10                  sub     a,#010H ; 16                                    ;[INF] 2, 1
+ 1308  1308 0002A  DD29                  bz      $?L0014                                         ;[INF] 2, 4
+ 1309  1309 0002C  2C10                  sub     a,#010H ; 16                                    ;[INF] 2, 1
+ 1310  1310 0002E  DD3A                  bz      $?L0015                                         ;[INF] 2, 4
+ 1311  1311 00030  2C10                  sub     a,#010H ; 16                                    ;[INF] 2, 1
+ 1312  1312 00032  DD57                  bz      $?L0016                                         ;[INF] 2, 4
+ 1313  1313 00034  91                    dec     a                                               ;[INF] 1, 1
+ 1314  1314 00035  DD5F                  bz      $?L0017                                         ;[INF] 2, 4
+ 1315  1315 00037  2C0F                  sub     a,#0FH  ; 15                                    ;[INF] 2, 1
+ 1316  1316 00039  61F8                  sknz                                                    ;[INF] 2, 1
+ 1317  1317 0003B  EE8400                br      $!?L0018                                        ;[INF] 3, 3
+ 1318  1318 0003E  2CBE                  sub     a,#0BEH ; 190                                   ;[INF] 2, 1
+ 1319  1319 00040  61F8                  sknz                                                    ;[INF] 2, 1
+ 1320  1320 00042  EEA400                br      $!?L0019                                        ;[INF] 3, 3
+ 1321  1321 00045  EEA500                br      $!?L0020                                        ;[INF] 3, 3
+ 1322  1322 00048                ??bb00_Nozzle_Reset:
+ 1323  1323                      ; line    57
+ 1324  1324 00048                ?L0013:
+ 1325  1325                      ; line    58
+ 1326  1326                      $DGL    0,6
+ 1327  1327 00048  30E803                movw    ax,#03E8H       ; 1000                          ;[INF] 3, 1
+ 1328  1328 0004B RBF0200                movw    !_C_NZMove,ax                                   ;[INF] 3, 1
+ 1329  1329                      ; line    59
+ 1330  1330                      $DGL    0,7
+ 1331  1331 0004E RCF000010              mov     !_M_NZInitStep,#010H    ; 16                    ;[INF] 4, 1
+ 1332  1332                      ; line    60
+ 1333  1333                      $DGL    0,8
+ 1334  1334 00052  EE9B00                br      $!?L0012                                        ;[INF] 3, 3
+ 1335  1335                      ; line    61
+ 1336  1336 00055                ?L0014:
+ 1337  1337                      ; line    62
+ 1338  1338                      $DGL    0,10
+ 1339  1339 00055  E6                    onew    ax                                              ;[INF] 1, 1
+ 1340  1340 00056  A1                    incw    ax                                              ;[INF] 1, 1
+ 1341  1341 00057  C1                    push    ax                                              ;[INF] 1, 1
+ 1342  1342 00058  30D007                movw    ax,#07D0H       ; 2000                          ;[INF] 3, 1
+ 1343  1343 0005B RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 1344  1344 0005F  C0                    pop     ax                                              ;[INF] 1, 1
+ 1345  1345 00060  92                    dec     c                                               ;[INF] 1, 1
+ 1346  1346 00061  61F8                  sknz                                                    ;[INF] 2, 1
+ 1347  1347 00063                ??bb01_Nozzle_Reset:
+ 1348  1348                      ; line    63
+ 1349  1349                      $DGL    0,11
+ 1350  1350 00063 RCF000020              mov     !_M_NZInitStep,#020H    ; 32                    ;[INF] 4, 1
+ 1351  1351 00067                ??eb01_Nozzle_Reset:
+ 1352  1352                      ; line    64
+ 1353  1353 00067                ?L0023:
+ 1354  1354                      ; line    65
+ 1355  1355                      $DGL    0,13
+ 1356  1356 00067  EE8600                br      $!?L0012                                        ;[INF] 3, 3
+ 1357  1357                      ; line    66
+ 1358  1358 0006A                ?L0015:
+ 1359  1359                      ; line    67
+ 1360  1360                      $DGL    0,15
+ 1361  1361 0006A  E6                    onew    ax                                              ;[INF] 1, 1
+ 1362  1362 0006B  A1                    incw    ax                                              ;[INF] 1, 1
+ 1363  1363 0006C  C1                    push    ax                                              ;[INF] 1, 1
+ 1364  1364 0006D  305802                movw    ax,#0258H       ; 600                           ;[INF] 3, 1
+ 1365  1365 00070 RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 1366  1366 00074  C0                    pop     ax                                              ;[INF] 1, 1
+ 1367  1367 00075  92                    dec     c                                               ;[INF] 1, 1
+ 1368  1368 00076  DF11                  bnz     $?L0025                                         ;[INF] 2, 4
+ 1369  1369 00078                ??bb02_Nozzle_Reset:
+ 1370  1370                      ; line    68
+ 1371  1371                      $DGL    0,16
+ 1372  1372 00078  30E803                movw    ax,#03E8H       ; 1000                          ;[INF] 3, 1
+ 1373  1373 0007B RBF0400                movw    !_C_NZPosition,ax                               ;[INF] 3, 1
+ 1374  1374                      ; line    69
+ 1375  1375                      $DGL    0,17
+ 1376  1376 0007E RBF0200                movw    !_C_NZMove,ax                                   ;[INF] 3, 1
+ 1377  1377                      ; line    70
+ 1378  1378                      $DGL    0,18
+ 1379  1379 00081 RCF000030              mov     !_M_NZInitStep,#030H    ; 48                    ;[INF] 4, 1
+ 1380  1380                      ; line    71
+ 1381  1381                      $DGL    0,19
+ 1382  1382 00085 RCF0D000A              mov     !_T_NozzleResetWait,#0AH        ; 10            ;[INF] 4, 1
+ 1383  1383 00089                ??eb02_Nozzle_Reset:
+ 1384  1384                      ; line    72
+ 1385  1385 00089                ?L0025:
+ 1386  1386                      ; line    73
+ 1387  1387                      $DGL    0,21
+ 1388  1388 00089  EF65                  br      $?L0012                                         ;[INF] 2, 3
+ 1389  1389                      ; line    74
+ 1390  1390 0008B                ?L0016:
+ 1391  1391                      ; line    75
+ 1392  1392                      $DGL    0,23
+ 1393  1393 0008B RD50D00                cmp0    !_T_NozzleResetWait                             ;[INF] 3, 1
+ 1394  1394 0008E  DF60                  bnz     $?L0012                                         ;[INF] 2, 4
+ 1395  1395 00090                ??bb03_Nozzle_Reset:
+ 1396  1396                      ; line    77
+ 1397  1397                      $DGL    0,25
+ 1398  1398 00090 RCF000031              mov     !_M_NZInitStep,#031H    ; 49                    ;[INF] 4, 1
+ 1399  1399 00094                ??eb03_Nozzle_Reset:
+ 1400  1400                      ; line    78
+ 1401  1401                      ; line    79
+ 1402  1402                      $DGL    0,27
+ 1403  1403 00094  EF5A                  br      $?L0012                                         ;[INF] 2, 3
+ 1404  1404                      ; line    81
+ 1405  1405 00096                ?L0017:
+ 1406  1406                      ; line    82
+ 1407  1407                      $DGL    0,30
+ 1408  1408 00096 R8F0000                mov     a,!_F_InitFlag                                  ;[INF] 3, 1
+ 1409  1409 00099  31551A                bf      a.5,$?L0031                                     ;[INF] 3, 5
+ 1410  1410 0009C                ??bb04_Nozzle_Reset:
+ 1411  1411                      ; line    83
+ 1412  1412                      $DGL    0,31
+ 1413  1413 0009C  E6                    onew    ax                                              ;[INF] 1, 1
+ 1414  1414 0009D  A1                    incw    ax                                              ;[INF] 1, 1
+ 1415  1415 0009E  C1                    push    ax                                              ;[INF] 1, 1
+ 1416  1416 0009F  30A005                movw    ax,#05A0H       ; 1440                          ;[INF] 3, 1
+ 1417  1417 000A2 RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 1418  1418 000A6  C0                    pop     ax                                              ;[INF] 1, 1
+ 1419  1419 000A7  92                    dec     c                                               ;[INF] 1, 1
+ 1420  1420 000A8  DF0C                  bnz     $?L0031                                         ;[INF] 2, 4
+ 1421  1421 000AA                ??bb05_Nozzle_Reset:
+ 1422  1422                      ; line    84
+ 1423  1423                      $DGL    0,32
+ 1424  1424 000AA R71000000              set1    !_F_InitFlag.0                                  ;[INF] 4, 2
+ 1425  1425                      ; line    85
+ 1426  1426                      $DGL    0,33
+ 1427  1427 000AE R71580000              clr1    !_F_InitFlag.5                                  ;[INF] 4, 2
+ 1428  1428                      ; line    86
+ 1429  1429                      $DGL    0,34
+ 1430  1430 000B2 RCF000040              mov     !_M_NZInitStep,#040H    ; 64                    ;[INF] 4, 1
+ 1431  1431 000B6                ??eb05_Nozzle_Reset:
+ 1432  1432                      ; line    87
+ 1433  1433 000B6                ?L0031:
+ 1434  1434 000B6                ??eb04_Nozzle_Reset:
+ 1435  1435                      ; line    88
+ 1436  1436                      ; line    89
+ 1437  1437                      $DGL    0,37
+ 1438  1438 000B6 R8F0000                mov     a,!_F_InitFlag                                  ;[INF] 3, 1
+ 1439  1439 000B9  311534                bf      a.1,$?L0012                                     ;[INF] 3, 5
+ 1440  1440 000BC                ??bb06_Nozzle_Reset:
+ 1441  1441                      ; line    90
+ 1442  1442                      $DGL    0,38
+ 1443  1443 000BC RCF000040              mov     !_M_NZInitStep,#040H    ; 64                    ;[INF] 4, 1
+ 1444  1444 000C0                ??eb06_Nozzle_Reset:
+ 1445  1445                      ; line    91
+ 1446  1446                      ; line    92
+ 1447  1447                      $DGL    0,40
+ 1448  1448 000C0  EF2E                  br      $?L0012                                         ;[INF] 2, 3
+ 1449  1449                      ; line    94
+ 1450  1450 000C2                ?L0018:
+ 1451  1451                      ; line    95
+ 1452  1452                      $DGL    0,43
+ 1453  1453 000C2 R8F0000                mov     a,!_F_InitFlag                                  ;[INF] 3, 1
+ 1454  1454 000C5  314528                bf      a.4,$?L0012                                     ;[INF] 3, 5
+ 1455  1455 000C8                ??bb07_Nozzle_Reset:
+ 1456  1456                      ; line    96
+ 1457  1457                      $DGL    0,44
+ 1458  1458 000C8  E6                    onew    ax                                              ;[INF] 1, 1
+ 1459  1459 000C9  A1                    incw    ax                                              ;[INF] 1, 1
+ 1460  1460 000CA  C1                    push    ax                                              ;[INF] 1, 1
+ 1461  1461 000CB  300604                movw    ax,#0406H       ; 1030                          ;[INF] 3, 1
+ 1462  1462 000CE RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 1463  1463 000D2  C0                    pop     ax                                              ;[INF] 1, 1
+ 1464  1464 000D3  92                    dec     c                                               ;[INF] 1, 1
+ 1465  1465 000D4  DF1A                  bnz     $?L0012                                         ;[INF] 2, 4
+ 1466  1466 000D6                ??bb08_Nozzle_Reset:
+ 1467  1467                      ; line    97
+ 1468  1468                      $DGL    0,45
+ 1469  1469 000D6  30E803                movw    ax,#03E8H       ; 1000                          ;[INF] 3, 1
+ 1470  1470 000D9 RBF0400                movw    !_C_NZPosition,ax                               ;[INF] 3, 1
+ 1471  1471                      ; line    98
+ 1472  1472                      $DGL    0,46
+ 1473  1473 000DC RBF0200                movw    !_C_NZMove,ax                                   ;[INF] 3, 1
+ 1474  1474                      ; line    99
+ 1475  1475                      $DGL    0,47
+ 1476  1476 000DF R71480000              clr1    !_F_InitFlag.4                                  ;[INF] 4, 2
+ 1477  1477                      ; line   101
+ 1478  1478                      $DGL    0,49
+ 1479  1479 000E3 RCF0000FE              mov     !_M_NZInitStep,#0FEH    ; 254                   ;[INF] 4, 1
+ 1480  1480 000E7                ??eb08_Nozzle_Reset:
+ 1481  1481                      ; line   102
+ 1482  1482 000E7                ??eb07_Nozzle_Reset:
+ 1483  1483                      ; line   103
+ 1484  1484                      ; line   104
+ 1485  1485                      $DGL    0,52
+ 1486  1486 000E7  EF07                  br      $?L0012                                         ;[INF] 2, 3
+ 1487  1487                      ; line   106
+ 1488  1488 000E9                ?L0019:
+ 1489  1489                      ; line   107
+ 1490  1490                      $DGL    0,55
+ 1491  1491 000E9  5601                  mov     l,#01H  ; 1                                     ;[INF] 2, 1
+ 1492  1492                      ; line   108
+ 1493  1493                      $DGL    0,56
+ 1494  1494 000EB  EF03                  br      $?L0012                                         ;[INF] 2, 3
+ 1495  1495                      ; line   109
+ 1496  1496 000ED                ?L0020:
+ 1497  1497                      ; line   110
+ 1498  1498                      $DGL    0,58
+ 1499  1499 000ED RF50000                clrb    !_M_NZInitStep                                  ;[INF] 3, 1
+ 1500  1500                      ; line   111
+ 1501  1501 000F0                ??eb00_Nozzle_Reset:
+ 1502  1502                      ; line   112
+ 1503  1503 000F0                ?L0012:
+ 1504  1504                      ; line   114
+ 1505  1505                      $DGL    0,62
+ 1506  1506 000F0  17                    movw    ax,hl                                           ;[INF] 1, 1
+ 1507  1507 000F1  F1                    clrb    a                                               ;[INF] 1, 1
+ 1508  1508 000F2  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 1509  1509                      ; line   115
+ 1510  1510                      ; line   115
+ 1511  1511                      $DGL    0,63
+ 1512  1512 000F3                ??ef_Nozzle_Reset:
+ 1513  1513 000F3  C6                    pop     hl                                              ;[INF] 1, 1
+ 1514  1514 000F4  D7                    ret                                                     ;[INF] 1, 6
+ 1515  1515 000F5                ??ee_Nozzle_Reset:
+ 1516  1516                      ; line   125
+ 1517  1517 000F5                _Nozzle_Set:
+ 1518  1518                      $DGL    1,152
+ 1519  1519 000F5  C7                    push    hl                                              ;[INF] 1, 1
+ 1520  1520 000F6  C1                    push    ax                                              ;[INF] 1, 1
+ 1521  1521 000F7  C1                    push    ax                                              ;[INF] 1, 1
+ 1522  1522 000F8  FBF8FF                movw    hl,sp                                           ;[INF] 3, 1
+ 1523  1523 000FB                ??bf_Nozzle_Set:
+ 1524  1524                      ; line   126
+ 1525  1525                      $DGL    0,2
+ 1526  1526 000FB  CC0100                mov     [hl+1],#00H     ; ret,0                         ;[INF] 3, 1
+ 1527  1527                      ; line   128
+ 1528  1528                      $DGL    0,4
+ 1529  1529 000FE  AC02                  movw    ax,[hl+2]       ; cnt                           ;[INF] 2, 1
+ 1530  1530 00100 RBF0400                movw    !_C_NZPosition,ax                               ;[INF] 3, 1
+ 1531  1531                      ; line   130
+ 1532  1532                      $DGL    0,6
+ 1533  1533 00103 R8F0000                mov     a,!_OperFlag                                    ;[INF] 3, 1
+ 1534  1534 00106  310310                bt      a.0,$?L0041                                     ;[INF] 3, 5
+ 1535  1535 00109                ??bb00_Nozzle_Set:
+ 1536  1536                      ; line   131
+ 1537  1537                      $DGL    0,7
+ 1538  1538 00109  8C0A                  mov     a,[hl+10]       ; speed                         ;[INF] 2, 1
+ 1539  1539 0010B  318E                  shrw    ax,8                                            ;[INF] 2, 1
+ 1540  1540 0010D RFC300100              call    !!_Nozzle_Move                                  ;[INF] 4, 3
+ 1541  1541 00111  92                    dec     c                                               ;[INF] 1, 1
+ 1542  1542 00112  DF13                  bnz     $?L0045                                         ;[INF] 2, 4
+ 1543  1543 00114                ??bb01_Nozzle_Set:
+ 1544  1544                      ; line   132
+ 1545  1545                      $DGL    0,8
+ 1546  1546 00114  CC0101                mov     [hl+1],#01H     ; ret,1                         ;[INF] 3, 1
+ 1547  1547 00117                ??eb01_Nozzle_Set:
+ 1548  1548                      ; line   133
+ 1549  1549 00117                ??eb00_Nozzle_Set:
+ 1550  1550                      ; line   134
+ 1551  1551                      $DGL    0,10
+ 1552  1552 00117  EF0E                  br      $?L0045                                         ;[INF] 2, 3
+ 1553  1553 00119                ?L0041:
+ 1554  1554 00119                ??bb02_Nozzle_Set:
+ 1555  1555                      ; line   135
+ 1556  1556                      $DGL    0,11
+ 1557  1557 00119  8C0A                  mov     a,[hl+10]       ; speed                         ;[INF] 2, 1
+ 1558  1558 0011B  318E                  shrw    ax,8                                            ;[INF] 2, 1
+ 1559  1559 0011D RFC300100              call    !!_Nozzle_Move                                  ;[INF] 4, 3
+ 1560  1560 00121  92                    dec     c                                               ;[INF] 1, 1
+ 1561  1561 00122  61F8                  sknz                                                    ;[INF] 2, 1
+ 1562  1562 00124                ??bb03_Nozzle_Set:
+ 1563  1563                      ; line   136
+ 1564  1564                      $DGL    0,12
+ 1565  1565 00124  CC0101                mov     [hl+1],#01H     ; ret,1                         ;[INF] 3, 1
+ 1566  1566 00127                ??eb03_Nozzle_Set:
+ 1567  1567                      ; line   137
+ 1568  1568 00127                ?L0045:
+ 1569  1569 00127                ??eb02_Nozzle_Set:
+ 1570  1570                      ; line   138
+ 1571  1571                      ; line   140
+ 1572  1572                      $DGL    0,16
+ 1573  1573 00127  8C01                  mov     a,[hl+1]        ; ret                           ;[INF] 2, 1
+ 1574  1574 00129  318E                  shrw    ax,8                                            ;[INF] 2, 1
+ 1575  1575 0012B  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 1576  1576                      ; line   141
+ 1577  1577                      ; line   141
+ 1578  1578                      $DGL    0,17
+ 1579  1579 0012C                ??ef_Nozzle_Set:
+ 1580  1580 0012C  1004                  addw    sp,#04H                                         ;[INF] 2, 1
+ 1581  1581 0012E  C6                    pop     hl                                              ;[INF] 1, 1
+ 1582  1582 0012F  D7                    ret                                                     ;[INF] 1, 6
+ 1583  1583 00130                ??ee_Nozzle_Set:
+ 1584  1584                      ; line   152
+ 1585  1585 00130                _Nozzle_Move:
+ 1586  1586                      $DGL    1,177
+ 1587  1587 00130  C7                    push    hl                                              ;[INF] 1, 1
+ 1588  1588 00131  16                    movw    hl,ax                                           ;[INF] 1, 1
+ 1589  1589 00132                ??bf_Nozzle_Move:
+ 1590  1590                      ; line   153
+ 1591  1591                      $DGL    0,2
+ 1592  1592 00132  5700                  mov     h,#00H  ; 0                                     ;[INF] 2, 1
+ 1593  1593                      ; line   155
+ 1594  1594                      $DGL    0,4
+ 1595  1595 00134 RD50100                cmp0    !_T_NZSpeed                                     ;[INF] 3, 1
+ 1596  1596 00137  DD07                  bz      $?L0049                                         ;[INF] 2, 4
+ 1597  1597 00139                ??bb00_Nozzle_Move:
+ 1598  1598                      ; line   156
+ 1599  1599                      $DGL    0,5
+ 1600  1600 00139  67                    mov     a,h                                             ;[INF] 1, 1
+ 1601  1601 0013A  318E                  shrw    ax,8                                            ;[INF] 2, 1
+ 1602  1602 0013C  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 1603  1603 0013D  EE2001                br      $!?L0048                                        ;[INF] 3, 3
+ 1604  1604 00140                ??eb00_Nozzle_Move:
+ 1605  1605                      ; line   157
+ 1606  1606 00140                ?L0049:
+ 1607  1607                      ; line   159
+ 1608  1608                      $DGL    0,8
+ 1609  1609 00140 R8F0800                mov     a,!_M_NzRpmStep                                 ;[INF] 3, 1
+ 1610  1610 00143  D1                    cmp0    a                                               ;[INF] 1, 1
+ 1611  1611 00144  DD08                  bz      $?L0052                                         ;[INF] 2, 4
+ 1612  1612 00146  91                    dec     a                                               ;[INF] 1, 1
+ 1613  1613 00147  DD1C                  bz      $?L0053                                         ;[INF] 2, 4
+ 1614  1614 00149  91                    dec     a                                               ;[INF] 1, 1
+ 1615  1615 0014A  DD31                  bz      $?L0054                                         ;[INF] 2, 4
+ 1616  1616 0014C  EF35                  br      $?L0055                                         ;[INF] 2, 3
+ 1617  1617 0014E                ??bb01_Nozzle_Move:
+ 1618  1618                      ; line   160
+ 1619  1619 0014E                ?L0052:
+ 1620  1620                      ; line   161
+ 1621  1621                      $DGL    0,10
+ 1622  1622 0014E RCF010003              mov     !_T_NZSpeed,#03H        ; 3                     ;[INF] 4, 1
+ 1623  1623                      ; line   162
+ 1624  1624                      $DGL    0,11
+ 1625  1625 00152 R4009000A              cmp     !_C_NzRpmCounter,#0AH   ; 10                    ;[INF] 4, 1
+ 1626  1626 00156  DE05                  bnc     $?L0058                                         ;[INF] 2, 4
+ 1627  1627 00158                ??bb02_Nozzle_Move:
+ 1628  1628                      ; line   163
+ 1629  1629                      $DGL    0,12
+ 1630  1630 00158 RA00900                inc     !_C_NzRpmCounter                                ;[INF] 3, 2
+ 1631  1631 0015B                ??eb02_Nozzle_Move:
+ 1632  1632                      ; line   164
+ 1633  1633                      $DGL    0,13
+ 1634  1634 0015B  EF2A                  br      $?L0051                                         ;[INF] 2, 3
+ 1635  1635 0015D                ?L0058:
+ 1636  1636 0015D                ??bb03_Nozzle_Move:
+ 1637  1637                      ; line   165
+ 1638  1638                      $DGL    0,14
+ 1639  1639 0015D RF50900                clrb    !_C_NzRpmCounter                                ;[INF] 3, 1
+ 1640  1640                      ; line   166
+ 1641  1641                      $DGL    0,15
+ 1642  1642 00160 RE50800                oneb    !_M_NzRpmStep                                   ;[INF] 3, 1
+ 1643  1643 00163                ??eb03_Nozzle_Move:
+ 1644  1644                      ; line   167
+ 1645  1645                      ; line   169
+ 1646  1646                      $DGL    0,18
+ 1647  1647 00163  EF22                  br      $?L0051                                         ;[INF] 2, 3
+ 1648  1648                      ; line   170
+ 1649  1649 00165                ?L0053:
+ 1650  1650                      ; line   171
+ 1651  1651                      $DGL    0,20
+ 1652  1652 00165 RCF010003              mov     !_T_NZSpeed,#03H        ; 3                     ;[INF] 4, 1
+ 1653  1653                      ; line   172
+ 1654  1654                      $DGL    0,21
+ 1655  1655 00169 R4009000A              cmp     !_C_NzRpmCounter,#0AH   ; 10                    ;[INF] 4, 1
+ 1656  1656 0016D  DE05                  bnc     $?L0060                                         ;[INF] 2, 4
+ 1657  1657 0016F                ??bb04_Nozzle_Move:
+ 1658  1658                      ; line   173
+ 1659  1659                      $DGL    0,22
+ 1660  1660 0016F RA00900                inc     !_C_NzRpmCounter                                ;[INF] 3, 2
+ 1661  1661 00172                ??eb04_Nozzle_Move:
+ 1662  1662                      ; line   174
+ 1663  1663                      $DGL    0,23
+ 1664  1664 00172  EF13                  br      $?L0051                                         ;[INF] 2, 3
+ 1665  1665 00174                ?L0060:
+ 1666  1666 00174                ??bb05_Nozzle_Move:
+ 1667  1667                      ; line   175
+ 1668  1668                      $DGL    0,24
+ 1669  1669 00174 RF50900                clrb    !_C_NzRpmCounter                                ;[INF] 3, 1
+ 1670  1670                      ; line   176
+ 1671  1671                      $DGL    0,25
+ 1672  1672 00177 RCF080002              mov     !_M_NzRpmStep,#02H      ; 2                     ;[INF] 4, 1
+ 1673  1673 0017B                ??eb05_Nozzle_Move:
+ 1674  1674                      ; line   177
+ 1675  1675                      ; line   178
+ 1676  1676                      $DGL    0,27
+ 1677  1677 0017B  EF0A                  br      $?L0051                                         ;[INF] 2, 3
+ 1678  1678                      ; line   179
+ 1679  1679 0017D                ?L0054:
+ 1680  1680                      ; line   180
+ 1681  1681                      $DGL    0,29
+ 1682  1682 0017D  66                    mov     a,l                                             ;[INF] 1, 1
+ 1683  1683 0017E R9F0100                mov     !_T_NZSpeed,a                                   ;[INF] 3, 1
+ 1684  1684                      ; line   181
+ 1685  1685                      $DGL    0,30
+ 1686  1686 00181  EF04                  br      $?L0051                                         ;[INF] 2, 3
+ 1687  1687                      ; line   182
+ 1688  1688 00183                ?L0055:
+ 1689  1689                      ; line   183
+ 1690  1690                      $DGL    0,32
+ 1691  1691 00183  66                    mov     a,l                                             ;[INF] 1, 1
+ 1692  1692 00184 R9F0100                mov     !_T_NZSpeed,a                                   ;[INF] 3, 1
+ 1693  1693                      ; line   184
+ 1694  1694 00187                ??eb01_Nozzle_Move:
+ 1695  1695                      ; line   185
+ 1696  1696 00187                ?L0051:
+ 1697  1697                      ; line   188
+ 1698  1698                      $DGL    0,37
+ 1699  1699 00187 RAF0200                movw    ax,!_C_NZMove                                   ;[INF] 3, 1
+ 1700  1700 0018A R420400                cmpw    ax,!_C_NZPosition                               ;[INF] 3, 1
+ 1701  1701 0018D  DE0C                  bnc     $?L0062                                         ;[INF] 2, 4
+ 1702  1702 0018F                ??bb06_Nozzle_Move:
+ 1703  1703                      ; line   189
+ 1704  1704                      $DGL    0,38
+ 1705  1705 0018F RA20200                incw    !_C_NZMove                                      ;[INF] 3, 2
+ 1706  1706                      ; line   190
+ 1707  1707                      $DGL    0,39
+ 1708  1708 00192 RE50B00                oneb    !_f_NzBackLashOper                              ;[INF] 3, 1
+ 1709  1709                      ; line   191
+ 1710  1710                      $DGL    0,40
+ 1711  1711 00195 RE50E00                oneb    !_M_NozzleBusy                                  ;[INF] 3, 1
+ 1712  1712 00198                ??eb06_Nozzle_Move:
+ 1713  1713                      ; line   192
+ 1714  1714                      $DGL    0,41
+ 1715  1715 00198  EEA100                br      $!?L0068                                        ;[INF] 3, 3
+ 1716  1716 0019B                ?L0062:
+ 1717  1717 0019B RAF0400                movw    ax,!_C_NZPosition                               ;[INF] 3, 1
+ 1718  1718 0019E R420200                cmpw    ax,!_C_NZMove                                   ;[INF] 3, 1
+ 1719  1719 001A1  DE0D                  bnc     $?L0064                                         ;[INF] 2, 4
+ 1720  1720 001A3                ??bb07_Nozzle_Move:
+ 1721  1721                      ; line   193
+ 1722  1722                      $DGL    0,42
+ 1723  1723 001A3 RB20200                decw    !_C_NZMove                                      ;[INF] 3, 2
+ 1724  1724                      ; line   194
+ 1725  1725                      $DGL    0,43
+ 1726  1726 001A6 RCF0B0002              mov     !_f_NzBackLashOper,#02H ; 2                     ;[INF] 4, 1
+ 1727  1727                      ; line   195
+ 1728  1728                      $DGL    0,44
+ 1729  1729 001AA RE50E00                oneb    !_M_NozzleBusy                                  ;[INF] 3, 1
+ 1730  1730 001AD                ??eb07_Nozzle_Move:
+ 1731  1731                      ; line   196
+ 1732  1732                      $DGL    0,45
+ 1733  1733 001AD  EE8C00                br      $!?L0068                                        ;[INF] 3, 3
+ 1734  1734 001B0                ?L0064:
+ 1735  1735 001B0 RAF0400                movw    ax,!_C_NZPosition                               ;[INF] 3, 1
+ 1736  1736 001B3 R420200                cmpw    ax,!_C_NZMove                                   ;[INF] 3, 1
+ 1737  1737 001B6  61E8                  skz                                                     ;[INF] 2, 1
+ 1738  1738 001B8  EE8100                br      $!?L0068                                        ;[INF] 3, 3
+ 1739  1739 001BB                ??bb08_Nozzle_Move:
+ 1740  1740                      ; line   197
+ 1741  1741                      $DGL    0,46
+ 1742  1742 001BB R8F0700                mov     a,!_M_NZBrakeStep                               ;[INF] 3, 1
+ 1743  1743 001BE  D1                    cmp0    a                                               ;[INF] 1, 1
+ 1744  1744 001BF  DD08                  bz      $?L0069                                         ;[INF] 2, 4
+ 1745  1745 001C1  91                    dec     a                                               ;[INF] 1, 1
+ 1746  1746 001C2  DD3A                  bz      $?L0070                                         ;[INF] 2, 4
+ 1747  1747 001C4  91                    dec     a                                               ;[INF] 1, 1
+ 1748  1748 001C5  DD52                  bz      $?L0071                                         ;[INF] 2, 4
+ 1749  1749 001C7  EF70                  br      $?L0072                                         ;[INF] 2, 3
+ 1750  1750 001C9                ??bb09_Nozzle_Move:
+ 1751  1751                      ; line   198
+ 1752  1752 001C9                ?L0069:
+ 1753  1753                      ; line   199
+ 1754  1754                      $DGL    0,48
+ 1755  1755 001C9 RD50E00                cmp0    !_M_NozzleBusy                                  ;[INF] 3, 1
+ 1756  1756 001CC  DD2B                  bz      $?L0075                                         ;[INF] 2, 4
+ 1757  1757 001CE                ??bb0A_Nozzle_Move:
+ 1758  1758                      ; line   200
+ 1759  1759                      $DGL    0,49
+ 1760  1760 001CE R400B0001              cmp     !_f_NzBackLashOper,#01H ; 1                     ;[INF] 4, 1
+ 1761  1761 001D2  DF10                  bnz     $?L0077                                         ;[INF] 2, 4
+ 1762  1762 001D4                ??bb0B_Nozzle_Move:
+ 1763  1763                      ; line   201
+ 1764  1764                      $DGL    0,50
+ 1765  1765 001D4 R400A000A              cmp     !_C_NzBackLash,#0AH     ; 10                    ;[INF] 4, 1
+ 1766  1766 001D8  DE05                  bnc     $?L0079                                         ;[INF] 2, 4
+ 1767  1767 001DA                ??bb0C_Nozzle_Move:
+ 1768  1768                      ; line   202
+ 1769  1769                      $DGL    0,51
+ 1770  1770 001DA RA00A00                inc     !_C_NzBackLash                                  ;[INF] 3, 2
+ 1771  1771 001DD                ??eb0C_Nozzle_Move:
+ 1772  1772                      ; line   203
+ 1773  1773                      $DGL    0,52
+ 1774  1774 001DD  EF1D                  br      $?L0076                                         ;[INF] 2, 3
+ 1775  1775 001DF                ?L0079:
+ 1776  1776 001DF                ??bb0D_Nozzle_Move:
+ 1777  1777                      ; line   204
+ 1778  1778                      $DGL    0,53
+ 1779  1779 001DF RE50700                oneb    !_M_NZBrakeStep                                 ;[INF] 3, 1
+ 1780  1780 001E2                ??eb0D_Nozzle_Move:
+ 1781  1781                      ; line   205
+ 1782  1782 001E2                ??eb0B_Nozzle_Move:
+ 1783  1783                      ; line   206
+ 1784  1784                      $DGL    0,55
+ 1785  1785 001E2  EF58                  br      $?L0068                                         ;[INF] 2, 3
+ 1786  1786 001E4                ?L0077:
+ 1787  1787 001E4 R400B0002              cmp     !_f_NzBackLashOper,#02H ; 2                     ;[INF] 4, 1
+ 1788  1788 001E8  DF52                  bnz     $?L0068                                         ;[INF] 2, 4
+ 1789  1789 001EA                ??bb0E_Nozzle_Move:
+ 1790  1790                      ; line   207
+ 1791  1791                      $DGL    0,56
+ 1792  1792 001EA RD50A00                cmp0    !_C_NzBackLash                                  ;[INF] 3, 1
+ 1793  1793 001ED  DD05                  bz      $?L0083                                         ;[INF] 2, 4
+ 1794  1794 001EF                ??bb0F_Nozzle_Move:
+ 1795  1795                      ; line   208
+ 1796  1796                      $DGL    0,57
+ 1797  1797 001EF RB00A00                dec     !_C_NzBackLash                                  ;[INF] 3, 2
+ 1798  1798 001F2                ??eb0F_Nozzle_Move:
+ 1799  1799                      ; line   209
+ 1800  1800                      $DGL    0,58
+ 1801  1801 001F2  EF48                  br      $?L0068                                         ;[INF] 2, 3
+ 1802  1802 001F4                ?L0083:
+ 1803  1803 001F4                ??bb10_Nozzle_Move:
+ 1804  1804                      ; line   210
+ 1805  1805                      $DGL    0,59
+ 1806  1806 001F4 RE50700                oneb    !_M_NZBrakeStep                                 ;[INF] 3, 1
+ 1807  1807 001F7                ??eb10_Nozzle_Move:
+ 1808  1808                      ; line   211
+ 1809  1809 001F7                ??eb0E_Nozzle_Move:
+ 1810  1810                      ; line   212
+ 1811  1811 001F7                ??eb0A_Nozzle_Move:
+ 1812  1812                      ; line   213
+ 1813  1813                      $DGL    0,62
+ 1814  1814 001F7  EF43                  br      $?L0068                                         ;[INF] 2, 3
+ 1815  1815 001F9                ?L0075:
+ 1816  1816 001F9                ??bb11_Nozzle_Move:
+ 1817  1817                      ; line   214
+ 1818  1818                      $DGL    0,63
+ 1819  1819 001F9 RF50700                clrb    !_M_NZBrakeStep                                 ;[INF] 3, 1
+ 1820  1820 001FC                ??eb11_Nozzle_Move:
+ 1821  1821                      ; line   215
+ 1822  1822 001FC                ?L0076:
+ 1823  1823                      ; line   216
+ 1824  1824                      $DGL    0,65
+ 1825  1825 001FC  EF3E                  br      $?L0068                                         ;[INF] 2, 3
+ 1826  1826                      ; line   217
+ 1827  1827 001FE                ?L0070:
+ 1828  1828                      ; line   218
+ 1829  1829                      $DGL    0,67
+ 1830  1830 001FE RD50E00                cmp0    !_M_NozzleBusy                                  ;[INF] 3, 1
+ 1831  1831 00201  DD10                  bz      $?L0088                                         ;[INF] 2, 4
+ 1832  1832 00203                ??bb12_Nozzle_Move:
+ 1833  1833                      ; line   219
+ 1834  1834                      $DGL    0,68
+ 1835  1835 00203 R8F0000                mov     a,!_OperFlag                                    ;[INF] 3, 1
+ 1836  1836 00206  310306                bt      a.0,$?L0087                                     ;[INF] 3, 5
+ 1837  1837 00209                ??bb13_Nozzle_Move:
+ 1838  1838                      ; line   220
+ 1839  1839                      $DGL    0,69
+ 1840  1840 00209 RCF06000A              mov     !_T_NZBrake,#0AH        ; 10                    ;[INF] 4, 1
+ 1841  1841 0020D                ??eb13_Nozzle_Move:
+ 1842  1842                      ; line   221
+ 1843  1843                      $DGL    0,70
+ 1844  1844 0020D  EF04                  br      $?L0088                                         ;[INF] 2, 3
+ 1845  1845 0020F                ?L0087:
+ 1846  1846 0020F                ??bb14_Nozzle_Move:
+ 1847  1847                      ; line   222
+ 1848  1848                      $DGL    0,71
+ 1849  1849 0020F RCF060005              mov     !_T_NZBrake,#05H        ; 5                     ;[INF] 4, 1
+ 1850  1850 00213                ??eb14_Nozzle_Move:
+ 1851  1851                      ; line   223
+ 1852  1852 00213                ?L0088:
+ 1853  1853 00213                ??eb12_Nozzle_Move:
+ 1854  1854                      ; line   224
+ 1855  1855                      ; line   225
+ 1856  1856                      $DGL    0,74
+ 1857  1857 00213 RCF070002              mov     !_M_NZBrakeStep,#02H    ; 2                     ;[INF] 4, 1
+ 1858  1858                      ; line   226
+ 1859  1859                      $DGL    0,75
+ 1860  1860 00217  EF23                  br      $?L0068                                         ;[INF] 2, 3
+ 1861  1861                      ; line   227
+ 1862  1862 00219                ?L0071:
+ 1863  1863                      ; line   228
+ 1864  1864                      $DGL    0,77
+ 1865  1865 00219 RD50E00                cmp0    !_M_NozzleBusy                                  ;[INF] 3, 1
+ 1866  1866 0021C  DD16                  bz      $?L0089                                         ;[INF] 2, 4
+ 1867  1867 0021E                ??bb15_Nozzle_Move:
+ 1868  1868                      ; line   229
+ 1869  1869                      $DGL    0,78
+ 1870  1870 0021E RD50600                cmp0    !_T_NZBrake                                     ;[INF] 3, 1
+ 1871  1871 00221  DF19                  bnz     $?L0068                                         ;[INF] 2, 4
+ 1872  1872 00223                ??bb16_Nozzle_Move:
+ 1873  1873                      ; line   230
+ 1874  1874                      $DGL    0,79
+ 1875  1875 00223 RF50800                clrb    !_M_NzRpmStep                                   ;[INF] 3, 1
+ 1876  1876                      ; line   231
+ 1877  1877                      $DGL    0,80
+ 1878  1878 00226 RF50700                clrb    !_M_NZBrakeStep                                 ;[INF] 3, 1
+ 1879  1879                      ; line   232
+ 1880  1880                      $DGL    0,81
+ 1881  1881 00229  5A07F0                and     P7,#0F0H        ; 240                           ;[INF] 3, 2
+ 1882  1882                      ; line   233
+ 1883  1883                      $DGL    0,82
+ 1884  1884 0022C RF50B00                clrb    !_f_NzBackLashOper                              ;[INF] 3, 1
+ 1885  1885                      ; line   234
+ 1886  1886                      $DGL    0,83
+ 1887  1887 0022F RF50E00                clrb    !_M_NozzleBusy                                  ;[INF] 3, 1
+ 1888  1888 00232                ??eb16_Nozzle_Move:
+ 1889  1889                      ; line   235
+ 1890  1890 00232                ??eb15_Nozzle_Move:
+ 1891  1891                      ; line   236
+ 1892  1892                      $DGL    0,85
+ 1893  1893 00232  EF08                  br      $?L0068                                         ;[INF] 2, 3
+ 1894  1894 00234                ?L0089:
+ 1895  1895 00234                ??bb17_Nozzle_Move:
+ 1896  1896                      ; line   237
+ 1897  1897                      $DGL    0,86
+ 1898  1898 00234 RF50000                clrb    !_M_FVBrakeStep                                 ;[INF] 3, 1
+ 1899  1899 00237                ??eb17_Nozzle_Move:
+ 1900  1900                      ; line   238
+ 1901  1901                      ; line   239
+ 1902  1902                      $DGL    0,88
+ 1903  1903 00237  EF03                  br      $?L0068                                         ;[INF] 2, 3
+ 1904  1904                      ; line   240
+ 1905  1905 00239                ?L0072:
+ 1906  1906                      ; line   241
+ 1907  1907                      $DGL    0,90
+ 1908  1908 00239 RF50000                clrb    !_M_FVBrakeStep                                 ;[INF] 3, 1
+ 1909  1909                      ; line   242
+ 1910  1910 0023C                ??eb09_Nozzle_Move:
+ 1911  1911                      ; line   243
+ 1912  1912 0023C                ?L0068:
+ 1913  1913 0023C                ??eb08_Nozzle_Move:
+ 1914  1914                      ; line   244
+ 1915  1915 0023C                ??bb18_Nozzle_Move:
+ 1916  1916 0023C                ??eb18_Nozzle_Move:
+ 1917  1917                      ; line   247
+ 1918  1918                      $DGL    0,96
+ 1919  1919 0023C RD50B00                cmp0    !_f_NzBackLashOper                              ;[INF] 3, 1
+ 1920  1920 0023F  DD14                  bz      $?L0093                                         ;[INF] 2, 4
+ 1921  1921 00241                ??bb19_Nozzle_Move:
+ 1922  1922                      ; line   248
+ 1923  1923                      $DGL    0,97
+ 1924  1924 00241  8D07                  mov     a,P7                                            ;[INF] 2, 1
+ 1925  1925 00243  5CF0                  and     a,#0F0H ; 240                                   ;[INF] 2, 1
+ 1926  1926 00245  72                    mov     c,a                                             ;[INF] 1, 1
+ 1927  1927 00246  5103                  mov     a,#03H  ; 3                                     ;[INF] 2, 1
+ 1928  1928 00248 R5F0200                and     a,!_C_NZMove                                    ;[INF] 3, 1
+ 1929  1929 0024B  73                    mov     b,a                                             ;[INF] 1, 1
+ 1930  1930 0024C R090000                mov     a,_NZPhaseDB[b]                                 ;[INF] 3, 1
+ 1931  1931 0024F  5C0F                  and     a,#0FH  ; 15                                    ;[INF] 2, 1
+ 1932  1932 00251  616A                  or      a,c                                             ;[INF] 2, 1
+ 1933  1933 00253  9D07                  mov     P7,a                                            ;[INF] 2, 1
+ 1934  1934 00255                ??eb19_Nozzle_Move:
+ 1935  1935                      ; line   250
+ 1936  1936 00255                ?L0093:
+ 1937  1937                      ; line   251
+ 1938  1938                      $DGL    0,100
+ 1939  1939 00255 RD50E00                cmp0    !_M_NozzleBusy                                  ;[INF] 3, 1
+ 1940  1940 00258  61F8                  sknz                                                    ;[INF] 2, 1
+ 1941  1941                      ; line   252
+ 1942  1942 0025A                ??bb1A_Nozzle_Move:
+ 1943  1943                      ; line   253
+ 1944  1944                      $DGL    0,102
+ 1945  1945 0025A  5701                  mov     h,#01H  ; 1                                     ;[INF] 2, 1
+ 1946  1946 0025C                ??eb1A_Nozzle_Move:
+ 1947  1947                      ; line   254
+ 1948  1948 0025C                ?L0095:
+ 1949  1949                      ; line   255
+ 1950  1950                      $DGL    0,104
+ 1951  1951 0025C  67                    mov     a,h                                             ;[INF] 1, 1
+ 1952  1952 0025D  318E                  shrw    ax,8                                            ;[INF] 2, 1
+ 1953  1953 0025F  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 1954  1954                      ; line   256
+ 1955  1955 00260                ?L0048:
+ 1956  1956                      ; line   256
+ 1957  1957                      $DGL    0,105
+ 1958  1958 00260                ??ef_Nozzle_Move:
+ 1959  1959 00260  C6                    pop     hl                                              ;[INF] 1, 1
+ 1960  1960 00261  D7                    ret                                                     ;[INF] 1, 6
+ 1961  1961 00262                ??ee_Nozzle_Move:
+ 1962  1962                      ; line   266
+ 1963  1963 00262                _NZMoveFun:
+ 1964  1964                      $DGL    1,293
+ 1965  1965 00262  C7                    push    hl                                              ;[INF] 1, 1
+ 1966  1966 00263  16                    movw    hl,ax                                           ;[INF] 1, 1
+ 1967  1967 00264                ??bf_NZMoveFun:
+ 1968  1968                      ; line   268
+ 1969  1969                      $DGL    0,3
+ 1970  1970 00264  66                    mov     a,l                                             ;[INF] 1, 1
+ 1971  1971 00265  91                    dec     a                                               ;[INF] 1, 1
+ 1972  1972 00266  DF42                  bnz     $?L0099                                         ;[INF] 2, 4
+ 1973  1973 00268                ??bb00_NZMoveFun:
+ 1974  1974                      ; line   269
+ 1975  1975                      $DGL    0,4
+ 1976  1976 00268 R8F0000                mov     a,!_OperFlag                                    ;[INF] 3, 1
+ 1977  1977 0026B  31231D                bt      a.2,$?L0101                                     ;[INF] 3, 5
+ 1978  1978 0026E                ??bb01_NZMoveFun:
+ 1979  1979                      ; line   270
+ 1980  1980                      $DGL    0,5
+ 1981  1981 0026E  E6                    onew    ax                                              ;[INF] 1, 1
+ 1982  1982 0026F  A1                    incw    ax                                              ;[INF] 1, 1
+ 1983  1983 00270  C1                    push    ax                                              ;[INF] 1, 1
+ 1984  1984 00271 R8F0000                mov     a,!_D_RxRearNzVal                               ;[INF] 3, 1
+ 1985  1985 00274  3119                  shl     a,1                                             ;[INF] 2, 1
+ 1986  1986 00276  F0                    clrb    x                                               ;[INF] 1, 1
+ 1987  1987 00277  317E                  shrw    ax,7                                            ;[INF] 2, 1
+ 1988  1988 00279  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 1989  1989 0027A R792E00                movw    ax,_RearMLocation[bc]                           ;[INF] 3, 1
+ 1990  1990 0027D RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 1991  1991 00281  C0                    pop     ax                                              ;[INF] 1, 1
+ 1992  1992 00282  92                    dec     c                                               ;[INF] 1, 1
+ 1993  1993 00283  DF22                  bnz     $?L0105                                         ;[INF] 2, 4
+ 1994  1994 00285                ??bb02_NZMoveFun:
+ 1995  1995                      ; line   271
+ 1996  1996                      $DGL    0,6
+ 1997  1997 00285 R71200000              set1    !_OperFlag.2                                    ;[INF] 4, 2
+ 1998  1998 00289                ??eb02_NZMoveFun:
+ 1999  1999                      ; line   272
+ 2000  2000 00289                ??eb01_NZMoveFun:
+ 2001  2001                      ; line   273
+ 2002  2002                      $DGL    0,8
+ 2003  2003 00289  EF1C                  br      $?L0105                                         ;[INF] 2, 3
+ 2004  2004 0028B                ?L0101:
+ 2005  2005 0028B                ??bb03_NZMoveFun:
+ 2006  2006                      ; line   274
+ 2007  2007                      $DGL    0,9
+ 2008  2008 0028B  E6                    onew    ax                                              ;[INF] 1, 1
+ 2009  2009 0028C  A1                    incw    ax                                              ;[INF] 1, 1
+ 2010  2010 0028D  C1                    push    ax                                              ;[INF] 1, 1
+ 2011  2011 0028E R8F0000                mov     a,!_D_RxRearNzVal                               ;[INF] 3, 1
+ 2012  2012 00291  3119                  shl     a,1                                             ;[INF] 2, 1
+ 2013  2013 00293  81                    inc     a                                               ;[INF] 1, 1
+ 2014  2014 00294  F0                    clrb    x                                               ;[INF] 1, 1
+ 2015  2015 00295  317E                  shrw    ax,7                                            ;[INF] 2, 1
+ 2016  2016 00297  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 2017  2017 00298 R792E00                movw    ax,_RearMLocation[bc]                           ;[INF] 3, 1
+ 2018  2018 0029B RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 2019  2019 0029F  C0                    pop     ax                                              ;[INF] 1, 1
+ 2020  2020 002A0  92                    dec     c                                               ;[INF] 1, 1
+ 2021  2021 002A1  61F8                  sknz                                                    ;[INF] 2, 1
+ 2022  2022 002A3                ??bb04_NZMoveFun:
+ 2023  2023                      ; line   275
+ 2024  2024                      $DGL    0,10
+ 2025  2025 002A3 R71280000              clr1    !_OperFlag.2                                    ;[INF] 4, 2
+ 2026  2026 002A7                ??eb04_NZMoveFun:
+ 2027  2027                      ; line   276
+ 2028  2028 002A7                ?L0105:
+ 2029  2029 002A7                ??eb03_NZMoveFun:
+ 2030  2030                      ; line   277
+ 2031  2031 002A7                ??eb00_NZMoveFun:
+ 2032  2032                      ; line   278
+ 2033  2033                      $DGL    0,13
+ 2034  2034 002A7  EED100                br      $!?L0129                                        ;[INF] 3, 3
+ 2035  2035 002AA                ?L0099:
+ 2036  2036 002AA  66                    mov     a,l                                             ;[INF] 1, 1
+ 2037  2037 002AB  4C05                  cmp     a,#05H  ; 5                                     ;[INF] 2, 1
+ 2038  2038 002AD  DF42                  bnz     $?L0107                                         ;[INF] 2, 4
+ 2039  2039 002AF                ??bb05_NZMoveFun:
+ 2040  2040                      ; line   279
+ 2041  2041                      $DGL    0,14
+ 2042  2042 002AF R8F0000                mov     a,!_OperFlag                                    ;[INF] 3, 1
+ 2043  2043 002B2  31231D                bt      a.2,$?L0109                                     ;[INF] 3, 5
+ 2044  2044 002B5                ??bb06_NZMoveFun:
+ 2045  2045                      ; line   280
+ 2046  2046                      $DGL    0,15
+ 2047  2047 002B5  E6                    onew    ax                                              ;[INF] 1, 1
+ 2048  2048 002B6  A1                    incw    ax                                              ;[INF] 1, 1
+ 2049  2049 002B7  C1                    push    ax                                              ;[INF] 1, 1
+ 2050  2050 002B8 R8F0000                mov     a,!_D_RxKidsNzVal                               ;[INF] 3, 1
+ 2051  2051 002BB  3119                  shl     a,1                                             ;[INF] 2, 1
+ 2052  2052 002BD  F0                    clrb    x                                               ;[INF] 1, 1
+ 2053  2053 002BE  317E                  shrw    ax,7                                            ;[INF] 2, 1
+ 2054  2054 002C0  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 2055  2055 002C1 R792E00                movw    ax,_RearMLocation[bc]                           ;[INF] 3, 1
+ 2056  2056 002C4 RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 2057  2057 002C8  C0                    pop     ax                                              ;[INF] 1, 1
+ 2058  2058 002C9  92                    dec     c                                               ;[INF] 1, 1
+ 2059  2059 002CA  DF22                  bnz     $?L0113                                         ;[INF] 2, 4
+ 2060  2060 002CC                ??bb07_NZMoveFun:
+ 2061  2061                      ; line   281
+ 2062  2062                      $DGL    0,16
+ 2063  2063 002CC R71200000              set1    !_OperFlag.2                                    ;[INF] 4, 2
+ 2064  2064 002D0                ??eb07_NZMoveFun:
+ 2065  2065                      ; line   282
+ 2066  2066 002D0                ??eb06_NZMoveFun:
+ 2067  2067                      ; line   283
+ 2068  2068                      $DGL    0,18
+ 2069  2069 002D0  EF1C                  br      $?L0113                                         ;[INF] 2, 3
+ 2070  2070 002D2                ?L0109:
+ 2071  2071 002D2                ??bb08_NZMoveFun:
+ 2072  2072                      ; line   284
+ 2073  2073                      $DGL    0,19
+ 2074  2074 002D2  E6                    onew    ax                                              ;[INF] 1, 1
+ 2075  2075 002D3  A1                    incw    ax                                              ;[INF] 1, 1
+ 2076  2076 002D4  C1                    push    ax                                              ;[INF] 1, 1
+ 2077  2077 002D5 R8F0000                mov     a,!_D_RxKidsNzVal                               ;[INF] 3, 1
+ 2078  2078 002D8  3119                  shl     a,1                                             ;[INF] 2, 1
+ 2079  2079 002DA  81                    inc     a                                               ;[INF] 1, 1
+ 2080  2080 002DB  F0                    clrb    x                                               ;[INF] 1, 1
+ 2081  2081 002DC  317E                  shrw    ax,7                                            ;[INF] 2, 1
+ 2082  2082 002DE  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 2083  2083 002DF R792E00                movw    ax,_RearMLocation[bc]                           ;[INF] 3, 1
+ 2084  2084 002E2 RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 2085  2085 002E6  C0                    pop     ax                                              ;[INF] 1, 1
+ 2086  2086 002E7  92                    dec     c                                               ;[INF] 1, 1
+ 2087  2087 002E8  61F8                  sknz                                                    ;[INF] 2, 1
+ 2088  2088 002EA                ??bb09_NZMoveFun:
+ 2089  2089                      ; line   285
+ 2090  2090                      $DGL    0,20
+ 2091  2091 002EA R71280000              clr1    !_OperFlag.2                                    ;[INF] 4, 2
+ 2092  2092 002EE                ??eb09_NZMoveFun:
+ 2093  2093                      ; line   286
+ 2094  2094 002EE                ?L0113:
+ 2095  2095 002EE                ??eb08_NZMoveFun:
+ 2096  2096                      ; line   287
+ 2097  2097 002EE                ??eb05_NZMoveFun:
+ 2098  2098                      ; line   288
+ 2099  2099                      $DGL    0,23
+ 2100  2100 002EE  EE8A00                br      $!?L0129                                        ;[INF] 3, 3
+ 2101  2101 002F1                ?L0107:
+ 2102  2102 002F1  66                    mov     a,l                                             ;[INF] 1, 1
+ 2103  2103 002F2  4C03                  cmp     a,#03H  ; 3                                     ;[INF] 2, 1
+ 2104  2104 002F4  DF41                  bnz     $?L0115                                         ;[INF] 2, 4
+ 2105  2105 002F6                ??bb0A_NZMoveFun:
+ 2106  2106                      ; line   289
+ 2107  2107                      $DGL    0,24
+ 2108  2108 002F6 R8F0000                mov     a,!_OperFlag                                    ;[INF] 3, 1
+ 2109  2109 002F9  31231D                bt      a.2,$?L0117                                     ;[INF] 3, 5
+ 2110  2110 002FC                ??bb0B_NZMoveFun:
+ 2111  2111                      ; line   290
+ 2112  2112                      $DGL    0,25
+ 2113  2113 002FC  E6                    onew    ax                                              ;[INF] 1, 1
+ 2114  2114 002FD  A1                    incw    ax                                              ;[INF] 1, 1
+ 2115  2115 002FE  C1                    push    ax                                              ;[INF] 1, 1
+ 2116  2116 002FF R8F0000                mov     a,!_D_RxFrontNzVal                              ;[INF] 3, 1
+ 2117  2117 00302  3119                  shl     a,1                                             ;[INF] 2, 1
+ 2118  2118 00304  F0                    clrb    x                                               ;[INF] 1, 1
+ 2119  2119 00305  317E                  shrw    ax,7                                            ;[INF] 2, 1
+ 2120  2120 00307  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 2121  2121 00308 R794200                movw    ax,_FrontMLocation[bc]                          ;[INF] 3, 1
+ 2122  2122 0030B RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 2123  2123 0030F  C0                    pop     ax                                              ;[INF] 1, 1
+ 2124  2124 00310  92                    dec     c                                               ;[INF] 1, 1
+ 2125  2125 00311  DF22                  bnz     $?L0121                                         ;[INF] 2, 4
+ 2126  2126 00313                ??bb0C_NZMoveFun:
+ 2127  2127                      ; line   291
+ 2128  2128                      $DGL    0,26
+ 2129  2129 00313 R71200000              set1    !_OperFlag.2                                    ;[INF] 4, 2
+ 2130  2130 00317                ??eb0C_NZMoveFun:
+ 2131  2131                      ; line   292
+ 2132  2132 00317                ??eb0B_NZMoveFun:
+ 2133  2133                      ; line   293
+ 2134  2134                      $DGL    0,28
+ 2135  2135 00317  EF62                  br      $?L0129                                         ;[INF] 2, 3
+ 2136  2136 00319                ?L0117:
+ 2137  2137 00319                ??bb0D_NZMoveFun:
+ 2138  2138                      ; line   294
+ 2139  2139                      $DGL    0,29
+ 2140  2140 00319  E6                    onew    ax                                              ;[INF] 1, 1
+ 2141  2141 0031A  A1                    incw    ax                                              ;[INF] 1, 1
+ 2142  2142 0031B  C1                    push    ax                                              ;[INF] 1, 1
+ 2143  2143 0031C R8F0000                mov     a,!_D_RxFrontNzVal                              ;[INF] 3, 1
+ 2144  2144 0031F  3119                  shl     a,1                                             ;[INF] 2, 1
+ 2145  2145 00321  81                    inc     a                                               ;[INF] 1, 1
+ 2146  2146 00322  F0                    clrb    x                                               ;[INF] 1, 1
+ 2147  2147 00323  317E                  shrw    ax,7                                            ;[INF] 2, 1
+ 2148  2148 00325  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 2149  2149 00326 R794200                movw    ax,_FrontMLocation[bc]                          ;[INF] 3, 1
+ 2150  2150 00329 RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 2151  2151 0032D  C0                    pop     ax                                              ;[INF] 1, 1
+ 2152  2152 0032E  92                    dec     c                                               ;[INF] 1, 1
+ 2153  2153 0032F  DF4A                  bnz     $?L0129                                         ;[INF] 2, 4
+ 2154  2154 00331                ??bb0E_NZMoveFun:
+ 2155  2155                      ; line   295
+ 2156  2156                      $DGL    0,30
+ 2157  2157 00331 R71280000              clr1    !_OperFlag.2                                    ;[INF] 4, 2
+ 2158  2158 00335                ??eb0E_NZMoveFun:
+ 2159  2159                      ; line   296
+ 2160  2160 00335                ?L0121:
+ 2161  2161 00335                ??eb0D_NZMoveFun:
+ 2162  2162                      ; line   297
+ 2163  2163 00335                ??eb0A_NZMoveFun:
+ 2164  2164                      ; line   298
+ 2165  2165                      $DGL    0,33
+ 2166  2166 00335  EF44                  br      $?L0129                                         ;[INF] 2, 3
+ 2167  2167 00337                ?L0115:
+ 2168  2168 00337  66                    mov     a,l                                             ;[INF] 1, 1
+ 2169  2169 00338  4C02                  cmp     a,#02H  ; 2                                     ;[INF] 2, 1
+ 2170  2170 0033A  DF3F                  bnz     $?L0129                                         ;[INF] 2, 4
+ 2171  2171 0033C                ??bb0F_NZMoveFun:
+ 2172  2172                      ; line   299
+ 2173  2173                      $DGL    0,34
+ 2174  2174 0033C R8F0000                mov     a,!_OperFlag                                    ;[INF] 3, 1
+ 2175  2175 0033F  31231D                bt      a.2,$?L0125                                     ;[INF] 3, 5
+ 2176  2176 00342                ??bb10_NZMoveFun:
+ 2177  2177                      ; line   300
+ 2178  2178                      $DGL    0,35
+ 2179  2179 00342  E6                    onew    ax                                              ;[INF] 1, 1
+ 2180  2180 00343  A1                    incw    ax                                              ;[INF] 1, 1
+ 2181  2181 00344  C1                    push    ax                                              ;[INF] 1, 1
+ 2182  2182 00345 R8F0000                mov     a,!_D_RxWideRearNzVal                           ;[INF] 3, 1
+ 2183  2183 00348  3119                  shl     a,1                                             ;[INF] 2, 1
+ 2184  2184 0034A  F0                    clrb    x                                               ;[INF] 1, 1
+ 2185  2185 0034B  317E                  shrw    ax,7                                            ;[INF] 2, 1
+ 2186  2186 0034D  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 2187  2187 0034E R795600                movw    ax,_WidRearMLocation[bc]                        ;[INF] 3, 1
+ 2188  2188 00351 RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 2189  2189 00355  C0                    pop     ax                                              ;[INF] 1, 1
+ 2190  2190 00356  92                    dec     c                                               ;[INF] 1, 1
+ 2191  2191 00357  DF22                  bnz     $?L0129                                         ;[INF] 2, 4
+ 2192  2192 00359                ??bb11_NZMoveFun:
+ 2193  2193                      ; line   301
+ 2194  2194                      $DGL    0,36
+ 2195  2195 00359 R71200000              set1    !_OperFlag.2                                    ;[INF] 4, 2
+ 2196  2196 0035D                ??eb11_NZMoveFun:
+ 2197  2197                      ; line   302
+ 2198  2198 0035D                ??eb10_NZMoveFun:
+ 2199  2199                      ; line   303
+ 2200  2200                      $DGL    0,38
+ 2201  2201 0035D  EF1C                  br      $?L0129                                         ;[INF] 2, 3
+ 2202  2202 0035F                ?L0125:
+ 2203  2203 0035F                ??bb12_NZMoveFun:
+ 2204  2204                      ; line   304
+ 2205  2205                      $DGL    0,39
+ 2206  2206 0035F  E6                    onew    ax                                              ;[INF] 1, 1
+ 2207  2207 00360  A1                    incw    ax                                              ;[INF] 1, 1
+ 2208  2208 00361  C1                    push    ax                                              ;[INF] 1, 1
+ 2209  2209 00362 R8F0000                mov     a,!_D_RxWideRearNzVal                           ;[INF] 3, 1
+ 2210  2210 00365  3119                  shl     a,1                                             ;[INF] 2, 1
+ 2211  2211 00367  81                    inc     a                                               ;[INF] 1, 1
+ 2212  2212 00368  F0                    clrb    x                                               ;[INF] 1, 1
+ 2213  2213 00369  317E                  shrw    ax,7                                            ;[INF] 2, 1
+ 2214  2214 0036B  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 2215  2215 0036C R795600                movw    ax,_WidRearMLocation[bc]                        ;[INF] 3, 1
+ 2216  2216 0036F RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 2217  2217 00373  C0                    pop     ax                                              ;[INF] 1, 1
+ 2218  2218 00374  92                    dec     c                                               ;[INF] 1, 1
+ 2219  2219 00375  61F8                  sknz                                                    ;[INF] 2, 1
+ 2220  2220 00377                ??bb13_NZMoveFun:
+ 2221  2221                      ; line   305
+ 2222  2222                      $DGL    0,40
+ 2223  2223 00377 R71280000              clr1    !_OperFlag.2                                    ;[INF] 4, 2
+ 2224  2224 0037B                ??eb13_NZMoveFun:
+ 2225  2225                      ; line   306
+ 2226  2226 0037B                ?L0129:
+ 2227  2227 0037B                ??eb12_NZMoveFun:
+ 2228  2228                      ; line   307
+ 2229  2229 0037B                ??eb0F_NZMoveFun:
+ 2230  2230                      ; line   308
+ 2231  2231 0037B                ??bb14_NZMoveFun:
+ 2232  2232 0037B                ??eb14_NZMoveFun:
+ 2233  2233                      ; line   310
+ 2234  2234                      ; line   311
+ 2235  2235                      $DGL    0,46
+ 2236  2236 0037B                ??ef_NZMoveFun:
+ 2237  2237 0037B  C6                    pop     hl                                              ;[INF] 1, 1
+ 2238  2238 0037C  D7                    ret                                                     ;[INF] 1, 6
+ 2239  2239 0037D                ??ee_NZMoveFun:
+ 2240  2240                      ; line   320
+ 2241  2241 0037D                _Auto_NozzleControl:
+ 2242  2242                      $DGL    1,384
+ 2243  2243 0037D                ??bf_Auto_NozzleControl:
+ 2244  2244                      ; line   322
+ 2245  2245                      $DGL    0,3
+ 2246  2246 0037D R8F0000                mov     a,!_OperFlag                                    ;[INF] 3, 1
+ 2247  2247 00380  310509                bf      a.0,$?L0133                                     ;[INF] 3, 5
+ 2248  2248 00383                ??bb00_Auto_NozzleControl:
+ 2249  2249                      ; line   323
+ 2250  2250                      $DGL    0,4
+ 2251  2251 00383 RD90000                mov     x,!_M_AutoOperMode                              ;[INF] 3, 1
+ 2252  2252 00386  F1                    clrb    a                                               ;[INF] 1, 1
+ 2253  2253 00387 RFC620200              call    !!_NZMoveFun                                    ;[INF] 4, 3
+ 2254  2254 0038B                ??eb00_Auto_NozzleControl:
+ 2255  2255                      ; line   324
+ 2256  2256                      $DGL    0,5
+ 2257  2257 0038B  D7                    ret                                                     ;[INF] 1, 6
+ 2258  2258 0038C                ?L0133:
+ 2259  2259 0038C                ??bb01_Auto_NozzleControl:
+ 2260  2260                      ; line   325
+ 2261  2261                      $DGL    0,6
+ 2262  2262 0038C R40000001              cmp     !_M_AutoOperMode,#01H   ; 1                     ;[INF] 4, 1
+ 2263  2263 00390  DF14                  bnz     $?L0135                                         ;[INF] 2, 4
+ 2264  2264 00392                ??bb02_Auto_NozzleControl:
+ 2265  2265                      ; line   326
+ 2266  2266                      $DGL    0,7
+ 2267  2267 00392  E6                    onew    ax                                              ;[INF] 1, 1
+ 2268  2268 00393  A1                    incw    ax                                              ;[INF] 1, 1
+ 2269  2269 00394  C1                    push    ax                                              ;[INF] 1, 1
+ 2270  2270 00395 R8F0000                mov     a,!_D_RxRearNzVal                               ;[INF] 3, 1
+ 2271  2271 00398  81                    inc     a                                               ;[INF] 1, 1
+ 2272  2272 00399  F0                    clrb    x                                               ;[INF] 1, 1
+ 2273  2273 0039A  317E                  shrw    ax,7                                            ;[INF] 2, 1
+ 2274  2274 0039C  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 2275  2275 0039D R790400                movw    ax,_RearLocation[bc]                            ;[INF] 3, 1
+ 2276  2276 003A0 RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 2277  2277 003A4  C0                    pop     ax                                              ;[INF] 1, 1
+ 2278  2278 003A5                ??eb02_Auto_NozzleControl:
+ 2279  2279                      ; line   327
+ 2280  2280                      $DGL    0,8
+ 2281  2281 003A5  D7                    ret                                                     ;[INF] 1, 6
+ 2282  2282 003A6                ?L0135:
+ 2283  2283 003A6 R40000003              cmp     !_M_AutoOperMode,#03H   ; 3                     ;[INF] 4, 1
+ 2284  2284 003AA  DF13                  bnz     $?L0137                                         ;[INF] 2, 4
+ 2285  2285 003AC                ??bb03_Auto_NozzleControl:
+ 2286  2286                      ; line   328
+ 2287  2287                      $DGL    0,9
+ 2288  2288 003AC  E6                    onew    ax                                              ;[INF] 1, 1
+ 2289  2289 003AD  A1                    incw    ax                                              ;[INF] 1, 1
+ 2290  2290 003AE  C1                    push    ax                                              ;[INF] 1, 1
+ 2291  2291 003AF R8F0000                mov     a,!_D_RxFrontNzVal                              ;[INF] 3, 1
+ 2292  2292 003B2  81                    inc     a                                               ;[INF] 1, 1
+ 2293  2293 003B3  F0                    clrb    x                                               ;[INF] 1, 1
+ 2294  2294 003B4  317E                  shrw    ax,7                                            ;[INF] 2, 1
+ 2295  2295 003B6  12                    movw    bc,ax                                           ;[INF] 1, 1
+ 2296  2296 003B7 R791200                movw    ax,_FrontLocation[bc]                           ;[INF] 3, 1
+ 2297  2297 003BA RFCF50000              call    !!_Nozzle_Set                                   ;[INF] 4, 3
+ 2298  2298 003BE  C0                    pop     ax                                              ;[INF] 1, 1
+ 2299  2299 003BF                ??eb03_Auto_NozzleControl:
+ 2300  2300                      ; line   329
+ 2301  2301 003BF                ?L0137:
+ 2302  2302 003BF                ??bb04_Auto_NozzleControl:
+ 2303  2303 003BF                ??eb04_Auto_NozzleControl:
+ 2304  2304 003BF                ??eb01_Auto_NozzleControl:
+ 2305  2305                      ; line   330
+ 2306  2306                      ; line   331
+ 2307  2307                      $DGL    0,12
+ 2308  2308 003BF                ??ef_Auto_NozzleControl:
+ 2309  2309 003BF  D7                    ret                                                     ;[INF] 1, 6
+ 2310  2310 003C0                ??ee_Auto_NozzleControl:
+ 2311  2311                      
+ 2312  2312 -----                @@CODE  CSEG    BASE
+ 2313  2313                      
+ 2314  2314 -----                @@BASE  CSEG    BASE
+ 2315  2315                              END
+ 2316  2316                      
+ 2317  2317                      
+ 2318  2318                      ; *** Code Information ***
+ 2319  2319                      ;
+ 2320  2320                      ; $FILE D:\THEinus_CK\1. ING\3. MCU CHANGE\3. IS-11D_RENESAS\PROGRAM\IS-11D_REN
+ 2321  2321                      ;       ESAS\Source\05_nozzle.c
+ 2322  2322                      ;
+ 2323  2323                      ; $FUNC Nozzle_Init(27)
+ 2324  2324                      ;       void=(void)
+ 2325  2325                      ;       CODE SIZE= 31 bytes, CLOCK_SIZE= 31 clocks, STACK_SIZE= 0 bytes
+ 2326  2326                      ;
+ 2327  2327                      ; $FUNC Nozzle_Reset(53)
+ 2328  2328                      ;       bc=(void)
+ 2329  2329                      ;       CODE SIZE= 214 bytes, CLOCK_SIZE= 168 clocks, STACK_SIZE= 8 bytes
+ 2330  2330                      ;
+ 2331  2331                      ; $CALL Nozzle_Set(62)
+ 2332  2332                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2333  2333                      ;
+ 2334  2334                      ; $CALL Nozzle_Set(67)
+ 2335  2335                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2336  2336                      ;
+ 2337  2337                      ; $CALL Nozzle_Set(83)
+ 2338  2338                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2339  2339                      ;
+ 2340  2340                      ; $CALL Nozzle_Set(96)
+ 2341  2341                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2342  2342                      ;
+ 2343  2343                      ; $FUNC Nozzle_Set(125)
+ 2344  2344                      ;       bc=(unsigned int cnt:ax, unsigned char speed:[sp+4])
+ 2345  2345                      ;       CODE SIZE= 59 bytes, CLOCK_SIZE= 46 clocks, STACK_SIZE= 10 bytes
+ 2346  2346                      ;
+ 2347  2347                      ; $CALL Nozzle_Move(131)
+ 2348  2348                      ;       bc=(int:ax)
+ 2349  2349                      ;
+ 2350  2350                      ; $CALL Nozzle_Move(135)
+ 2351  2351                      ;       bc=(int:ax)
+ 2352  2352                      ;
+ 2353  2353                      ; $FUNC Nozzle_Move(152)
+ 2354  2354                      ;       bc=(unsigned char speed:x)
+ 2355  2355                      ;       CODE SIZE= 306 bytes, CLOCK_SIZE= 242 clocks, STACK_SIZE= 2 bytes
+ 2356  2356                      ;
+ 2357  2357                      ; $FUNC NZMoveFun(266)
+ 2358  2358                      ;       void=(unsigned char type:x)
+ 2359  2359                      ;       CODE SIZE= 283 bytes, CLOCK_SIZE= 233 clocks, STACK_SIZE= 8 bytes
+ 2360  2360                      ;
+ 2361  2361                      ; $CALL Nozzle_Set(270)
+ 2362  2362                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2363  2363                      ;
+ 2364  2364                      ; $CALL Nozzle_Set(274)
+ 2365  2365                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2366  2366                      ;
+ 2367  2367                      ; $CALL Nozzle_Set(280)
+ 2368  2368                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2369  2369                      ;
+ 2370  2370                      ; $CALL Nozzle_Set(284)
+ 2371  2371                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2372  2372                      ;
+ 2373  2373                      ; $CALL Nozzle_Set(290)
+ 2374  2374                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2375  2375                      ;
+ 2376  2376                      ; $CALL Nozzle_Set(294)
+ 2377  2377                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2378  2378                      ;
+ 2379  2379                      ; $CALL Nozzle_Set(300)
+ 2380  2380                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2381  2381                      ;
+ 2382  2382                      ; $CALL Nozzle_Set(304)
+ 2383  2383                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2384  2384                      ;
+ 2385  2385                      ; $FUNC Auto_NozzleControl(320)
+ 2386  2386                      ;       void=(void)
+ 2387  2387                      ;       CODE SIZE= 67 bytes, CLOCK_SIZE= 65 clocks, STACK_SIZE= 6 bytes
+ 2388  2388                      ;
+ 2389  2389                      ; $CALL NZMoveFun(323)
+ 2390  2390                      ;       void=(int:ax)
+ 2391  2391                      ;
+ 2392  2392                      ; $CALL Nozzle_Set(326)
+ 2393  2393                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2394  2394                      ;
+ 2395  2395                      ; $CALL Nozzle_Set(328)
+ 2396  2396                      ;       bc=(unsigned int:ax, int:[sp+4])
+ 2397  2397                      
+ 2398  2398                      ; Target chip : R5F100LE
+ 2399  2399                      ; Device file : V1.14 
+
+Segment informations:
+
+ADRS  LEN      NAME
+
+00000 00000H.0 @@BITS
+00000 001B6H   @@CNST
+00000 00000H   @@R_INIT
+00000 00000H   @@INIT
+00000 00010H   @@DATA
+00000 00000H   @@R_INIS
+00000 00000H   @@INIS
+00000 00000H   @@DATS
+00000 00000H   @@CNSTL
+00000 00000H   @@RLINIT
+00000 00000H   @@INITL
+00000 00000H   @@DATAL
+00000 00000H   @@CALT
+00000 003C0H   subCODEL
+00000 00000H   @@CODE
+00000 00000H   @@BASE
+
+ Target chip : R5F100LE
+ Device file : V1.14
+Assembly complete,     0 error(s) and     0 warning(s) found. (    0)
+

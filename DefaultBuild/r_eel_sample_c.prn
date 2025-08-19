@@ -1,0 +1,1440 @@
+
+
+
+78K0R Assembler V1.91                                                                                    Date: 7 Apr 2022 Page:   1
+
+
+
+Command:  -cf100le -yC:\Program Files (x86)\Renesas Electronics\CS+\CACX\Device\RL78\Devicefile DefaultBuild\r_eel_sample_c.asm -_ms
+          goff -iSource -pDefaultBuild -oDefaultBuild -zs
+Para-file:
+In-file:  DefaultBuild\r_eel_sample_c.asm
+Obj-file: DefaultBuild\r_eel_sample_c.rel
+Prn-file: DefaultBuild\r_eel_sample_c.prn
+
+      Assemble list
+
+ ALNO  STNO ADRS   OBJECT   M I  SOURCE STATEMENT
+
+    1     1                      ; 78K0R C Compiler V2.71 Assembler Source        Date: 7 Apr 2022 Time:15:34:34
+    2     2                      
+    3     3                      ; Command   : -cf100le -yC:\Program Files (x86)\Renesas Electronics\CS+\CACX\De
+    4     4                      ;             vice\RL78\Devicefile Source\smprl78\C\r_eel_sample_c.c -oDefaultB
+    5     5                      ;             uild -_msgoff -qx2 -iSource -iSource\smprl78\C -iSource\incrl78 -
+    6     6                      ;             iSource -iSource\smprl78 -zpn -mm -mi0 -aDefaultBuild -no -xDefau
+    7     7                      ;             ltBuild -g2
+    8     8                      ; In-file   : Source\smprl78\C\r_eel_sample_c.c
+    9     9                      ; Asm-file  : DefaultBuild\r_eel_sample_c.asm
+   10    10                      ; Para-file : 
+   11    11                      
+   12    12                      $PROCESSOR(F100LE)
+   13    13                      $DEBUG
+   14    14                      $NODEBUGA
+   15    15                      $KANJICODE NONE
+   16    16                      $TOL_INF        03FH, 0271H, 00H, 04000H, 00H, 00H, 00H
+   17    17                      
+   18    18                      $DGS    FIL_NAM, .file,         0BDH,   0FFFEH, 03FH,   067H,   01H,    00H
+   19    19                      $DGS    AUX_FIL, r_eel_sample_c.c
+   20    20                      $DGS    MOD_NAM, r_eel_sample_c,        00H,    0FFFEH, 00H,    077H,   00H,    00H
+   21    21                      $DGS    SEC_NAM, @@BITS,        U,      U,      00H,    078H,   00H,    00H
+   22    22                      $DGS    SEC_NAM, @@CNST,        U,      U,      00H,    078H,   00H,    00H
+   23    23                      $DGS    SEC_NAM, @@R_INIT,      U,      U,      00H,    078H,   00H,    00H
+   24    24                      $DGS    SEC_NAM, @@INIT,        U,      U,      00H,    078H,   00H,    00H
+   25    25                      $DGS    SEC_NAM, @@DATA,        U,      U,      00H,    078H,   00H,    00H
+   26    26                      $DGS    SEC_NAM, @@R_INIS,      U,      U,      00H,    078H,   00H,    00H
+   27    27                      $DGS    SEC_NAM, @@INIS,        U,      U,      00H,    078H,   00H,    00H
+   28    28                      $DGS    SEC_NAM, @@DATS,        U,      U,      00H,    078H,   00H,    00H
+   29    29                      $DGS    SEC_NAM, @@CNSTL,       U,      U,      00H,    078H,   00H,    00H
+   30    30                      $DGS    SEC_NAM, @@RLINIT,      U,      U,      00H,    078H,   00H,    00H
+   31    31                      $DGS    SEC_NAM, @@INITL,       U,      U,      00H,    078H,   00H,    00H
+   32    32                      $DGS    SEC_NAM, @@DATAL,       U,      U,      00H,    078H,   00H,    00H
+   33    33                      $DGS    SEC_NAM, @@CALT,        U,      U,      00H,    078H,   00H,    00H
+   34    34                      $DGS    SEC_NAM, @@CODE,        U,      U,      00H,    078H,   00H,    00H
+   35    35                      $DGS    SEC_NAM, @@CODEL,       U,      U,      00H,    078H,   00H,    00H
+   36    36                      $DGS    SEC_NAM, @@BASE,        U,      U,      00H,    078H,   00H,    00H
+   37    37                      $DGS    ENM_TAG, .18fake,       00H,    0FFFEH, 0AH,    0FH,    01H,    00H
+   38    38                      $DGS    AUX_TAG, 01H,           024H
+   39    39                      $DGS    MEB_ENM, _EEL_OK,       00H,    0FFFFH, 04H,    010H,   00H,    00H
+   40    40                      $DGS    MEB_ENM, _EEL_BUSY,     01H,    0FFFFH, 04H,    010H,   00H,    00H
+   41    41                      $DGS    MEB_ENM, _EEL_ERR_CONFIGURATION,        082H,   0FFFFH, 04H,    010H,   00H,    00H
+   42    42                      $DGS    MEB_ENM, _EEL_ERR_INITIALIZATION,       083H,   0FFFFH, 04H,    010H,   00H,    00H
+   43    43                      $DGS    MEB_ENM, _EEL_ERR_ACCESS_LOCKED,        084H,   0FFFFH, 04H,    010H,   00H,    00H
+   44    44                      $DGS    MEB_ENM, _EEL_ERR_PARAMETER,    085H,   0FFFFH, 04H,    010H,   00H,    00H
+   45    45                      $DGS    MEB_ENM, _EEL_ERR_VERIFY,       086H,   0FFFFH, 04H,    010H,   00H,    00H
+   46    46                      $DGS    MEB_ENM, _EEL_ERR_REJECTED,     087H,   0FFFFH, 04H,    010H,   00H,    00H
+   47    47                      $DGS    MEB_ENM, _EEL_ERR_NO_INSTANCE,  088H,   0FFFFH, 04H,    010H,   00H,    00H
+   48    48                      $DGS    MEB_ENM, _EEL_ERR_POOL_FULL,    089H,   0FFFFH, 04H,    010H,   00H,    00H
+   49    49                      $DGS    MEB_ENM, _EEL_ERR_POOL_INCONSISTENT,    08AH,   0FFFFH, 04H,    010H,   00H,    00H
+   50    50                      $DGS    MEB_ENM, _EEL_ERR_POOL_EXHAUSTED,       08BH,   0FFFFH, 04H,    010H,   00H,    00H
+   51    51                      $DGS    MEB_ENM, _EEL_ERR_INTERNAL,     08CH,   0FFFFH, 04H,    010H,   00H,    00H
+   52    52                      $DGS    END_STR, .eos,          01H,    0FFFFH, 00H,    066H,   01H,    00H
+   53    53                      $DGS    AUX_EOS, 013H,          01H
+   54    54                      $DGS    ENM_TAG, .21fake,       00H,    0FFFEH, 0AH,    0FH,    01H,    00H
+   55    55                      $DGS    AUX_TAG, 01H,           033H
+   56    56                      $DGS    MEB_ENM, _FDL_OK,       00H,    0FFFFH, 04H,    010H,   00H,    00H
+   57    57                      $DGS    MEB_ENM, _FDL_BUSY,     0FFH,   0FFFFH, 04H,    010H,   00H,    00H
+   58    58                      $DGS    MEB_ENM, _FDL_ERR_INITIALIZATION,       02H,    0FFFFH, 04H,    010H,   00H,    00H
+   59    59                      $DGS    MEB_ENM, _FDL_ERR_REJECTED,     03H,    0FFFFH, 04H,    010H,   00H,    00H
+   60    60                      $DGS    MEB_ENM, _FDL_ERR_ABORTED,      04H,    0FFFFH, 04H,    010H,   00H,    00H
+   61    61                      $DGS    MEB_ENM, _FDL_ERR_PARAMETER,    05H,    0FFFFH, 04H,    010H,   00H,    00H
+   62    62                      $DGS    MEB_ENM, _FDL_ERR_STANDBY,      06H,    0FFFFH, 04H,    010H,   00H,    00H
+   63    63                      $DGS    MEB_ENM, _FDL_ERR_ERASE,        01AH,   0FFFFH, 04H,    010H,   00H,    00H
+   64    64                      $DGS    MEB_ENM, _FDL_ERR_BLANK_VERIFY, 01BH,   0FFFFH, 04H,    010H,   00H,    00H
+   65    65                      $DGS    MEB_ENM, _FDL_ERR_WRITE,        01CH,   0FFFFH, 04H,    010H,   00H,    00H
+   66    66                      $DGS    MEB_ENM, _FDL_ERR_CONFIGURATION,        01H,    0FFFFH, 04H,    010H,   00H,    00H
+   67    67                      $DGS    END_STR, .eos,          01H,    0FFFFH, 00H,    066H,   01H,    00H
+   68    68                      $DGS    AUX_EOS, 024H,          01H
+   69    69                      $DGS    STR_STR, .23fake,       00H,    0FFFEH, 08H,    0AH,    01H,    00H
+   70    70                      $DGS    AUX_TAG, 0AH,           03EH
+   71    71                      $DGS    MEB_STR, _eel_pool_bytes_u16,   00H,    0FFFFH, 0EH,    08H,    00H,    00H
+   72    72                      $DGS    MEB_STR, _fdl_pool_bytes_u16,   02H,    0FFFFH, 0EH,    08H,    00H,    00H
+   73    73                      $DGS    MEB_STR, _fdl_delay_u16,        04H,    0FFFFH, 0EH,    08H,    00H,    00H
+   74    74                      $DGS    MEB_STR, _eel_pool_blocks_u08,  06H,    0FFFFH, 0CH,    08H,    00H,    00H
+   75    75                      $DGS    MEB_STR, _fdl_pool_blocks_u08,  07H,    0FFFFH, 0CH,    08H,    00H,    00H
+   76    76                      $DGS    MEB_STR, _fx_MHz_u08,   08H,    0FFFFH, 0CH,    08H,    00H,    00H
+   77    77                      $DGS    MEB_STR, _wide_voltage_mode_u08,        09H,    0FFFFH, 0CH,    08H,    00H,    00H
+   78    78                      $DGS    END_STR, .eos,          0AH,    0FFFFH, 00H,    066H,   01H,    00H
+   79    79                      $DGS    AUX_EOS, 033H,          0AH
+   80    80                      $DGS    ENM_TAG, .16fake,       00H,    0FFFEH, 0AH,    0FH,    01H,    00H
+   81    81                      $DGS    AUX_TAG, 01H,           04AH
+   82    82                      $DGS    MEB_ENM, _EEL_CMD_UNDEFINED,    00H,    0FFFFH, 04H,    010H,   00H,    00H
+   83    83                      $DGS    MEB_ENM, _EEL_CMD_STARTUP,      01H,    0FFFFH, 04H,    010H,   00H,    00H
+   84    84                      $DGS    MEB_ENM, _EEL_CMD_WRITE,        02H,    0FFFFH, 04H,    010H,   00H,    00H
+   85    85                      $DGS    MEB_ENM, _EEL_CMD_READ, 03H,    0FFFFH, 04H,    010H,   00H,    00H
+   86    86                      $DGS    MEB_ENM, _EEL_CMD_REFRESH,      04H,    0FFFFH, 04H,    010H,   00H,    00H
+   87    87                      $DGS    MEB_ENM, _EEL_CMD_VERIFY,       05H,    0FFFFH, 04H,    010H,   00H,    00H
+   88    88                      $DGS    MEB_ENM, _EEL_CMD_FORMAT,       06H,    0FFFFH, 04H,    010H,   00H,    00H
+   89    89                      $DGS    MEB_ENM, _EEL_CMD_SHUTDOWN,     07H,    0FFFFH, 04H,    010H,   00H,    00H
+   90    90                      $DGS    END_STR, .eos,          01H,    0FFFFH, 00H,    066H,   01H,    00H
+   91    91                      $DGS    AUX_EOS, 03EH,          01H
+   92    92                      $DGS    STR_STR, .19fake,       00H,    0FFFEH, 08H,    0AH,    01H,    00H
+   93    93                      $DGS    AUX_TAG, 06H,           055H
+   94    94                      $DGS    MEB_STR, _address_pu08, 00H,    0FFFFH, 0CH,    08H,    01H,    01H
+   95    95                      $DGS    AUX_STR, 00H,           00H,    02H,    00H,    00H,    00H,    00H,    01H
+   96    96                      $DGS    MEB_STR, _identifier_u08,       02H,    0FFFFH, 0CH,    08H,    00H,    00H
+   97    97                      $DGS    MEB_STR, _command_enu,  03H,    0FFFFH, 0AH,    08H,    01H,    00H
+   98    98                      $DGS    AUX_STR, 03EH,          00H,    01H,    00H,    00H,    00H,    00H,    00H
+   99    99                      $DGS    MEB_STR, _status_enu,   04H,    0FFFFH, 0AH,    08H,    01H,    00H
+  100   100                      $DGS    AUX_STR, 013H,          00H,    01H,    00H,    00H,    00H,    00H,    00H
+  101   101                      $DGS    END_STR, .eos,          06H,    0FFFFH, 00H,    066H,   01H,    00H
+  102   102                      $DGS    AUX_EOS, 04AH,          06H
+  103   103                      $DGS    STA_SYM, _D_Stack,      U,      U,      0CH,    03H,    00H,    00H
+  104   104                      $DGS    STA_SYM, _NZPhaseDB,    U,      U,      0500CH, 03H,    01H,    03H
+  105   105                      $DGS    AUX_STR, 00H,           00H,    04H,    04H,    00H,    00H,    00H,    00H
+  106   106                      $DGS    STA_SYM, _RearLocation, U,      U,      0500EH, 03H,    01H,    03H
+  107   107                      $DGS    AUX_STR, 00H,           00H,    0EH,    07H,    00H,    00H,    00H,    00H
+  108   108                      $DGS    STA_SYM, _FrontLocation,        U,      U,      0500EH, 03H,    01H,    03H
+  109   109                      $DGS    AUX_STR, 00H,           00H,    0EH,    07H,    00H,    00H,    00H,    00H
+  110   110                      $DGS    STA_SYM, _WidRearLocation,      U,      U,      0500EH, 03H,    01H,    03H
+  111   111                      $DGS    AUX_STR, 00H,           00H,    0EH,    07H,    00H,    00H,    00H,    00H
+  112   112                      $DGS    STA_SYM, _RearMLocation,        U,      U,      0500EH, 03H,    01H,    03H
+  113   113                      $DGS    AUX_STR, 00H,           00H,    014H,   0AH,    00H,    00H,    00H,    00H
+  114   114                      $DGS    STA_SYM, _FrontMLocation,       U,      U,      0500EH, 03H,    01H,    03H
+  115   115                      $DGS    AUX_STR, 00H,           00H,    014H,   0AH,    00H,    00H,    00H,    00H
+  116   116                      $DGS    STA_SYM, _WidRearMLocation,     U,      U,      0500EH, 03H,    01H,    03H
+  117   117                      $DGS    AUX_STR, 00H,           00H,    014H,   0AH,    00H,    00H,    00H,    00H
+  118   118                      $DGS    STA_SYM, _FVPhaseDB,    U,      U,      0500CH, 03H,    01H,    03H
+  119   119                      $DGS    AUX_STR, 00H,           00H,    04H,    04H,    00H,    00H,    00H,    00H
+  120   120                      $DGS    STA_SYM, _DT_FVRLocation,       U,      U,      0500EH, 03H,    01H,    03H
+  121   121                      $DGS    AUX_STR, 00H,           00H,    0EH,    07H,    00H,    00H,    00H,    00H
+  122   122                      $DGS    STA_SYM, _DT_FVFLocation,       U,      U,      0500EH, 03H,    01H,    03H
+  123   123                      $DGS    AUX_STR, 00H,           00H,    0CH,    06H,    00H,    00H,    00H,    00H
+  124   124                      $DGS    STA_SYM, _DT_FVWLocation,       U,      U,      0500EH, 03H,    01H,    03H
+  125   125                      $DGS    AUX_STR, 00H,           00H,    0CH,    06H,    00H,    00H,    00H,    00H
+  126   126                      $DGS    STA_SYM, _DT_AdcChannel,        U,      U,      0500CH, 03H,    01H,    03H
+  127   127                      $DGS    AUX_STR, 00H,           00H,    03H,    03H,    00H,    00H,    00H,    00H
+  128   128                      $DGS    STA_SYM, _DT_WtParametor,       U,      U,      0500EH, 03H,    01H,    03H
+  129   129                      $DGS    AUX_STR, 00H,           00H,    0DCH,   06EH,   00H,    00H,    00H,    00H
+  130   130                      $DGS    STA_SYM, _DT_WtSetTemp, U,      U,      0500EH, 03H,    01H,    03H
+  131   131                      $DGS    AUX_STR, 00H,           00H,    0AH,    05H,    00H,    00H,    00H,    00H
+  132   132                      $DGS    STA_SYM, _DT_SsSetTemp, U,      U,      0500EH, 03H,    01H,    03H
+  133   133                      $DGS    AUX_STR, 00H,           00H,    0AH,    05H,    00H,    00H,    00H,    00H
+  134   134                      $DGS    STA_SYM, _DT_DYFan,     U,      U,      0500CH, 03H,    01H,    03H
+  135   135                      $DGS    AUX_STR, 00H,           00H,    02H,    02H,    00H,    00H,    00H,    00H
+  136   136                      $DGS    STA_SYM, _DT_DYHeat_Turbo,      U,      U,      0500CH, 03H,    01H,    03H
+  137   137                      $DGS    AUX_STR, 00H,           00H,    06H,    06H,    00H,    00H,    00H,    00H
+  138   138                      $DGS    STA_SYM, _DT_DYHeat_Soft,       U,      U,      0500CH, 03H,    01H,    03H
+  139   139                      $DGS    AUX_STR, 00H,           00H,    06H,    06H,    00H,    00H,    00H,    00H
+  140   140                      $DGS    STA_SYM, _DRYPhaseDB,   U,      U,      0500CH, 03H,    01H,    03H
+  141   141                      $DGS    AUX_STR, 00H,           00H,    04H,    04H,    00H,    00H,    00H,    00H
+  142   142                      $DGS    STA_SYM, _DryLocation,  U,      U,      0500EH, 03H,    01H,    03H
+  143   143                      $DGS    AUX_STR, 00H,           00H,    0AH,    05H,    00H,    00H,    00H,    00H
+  144   144                      $DGS    STA_SYM, _DT_EepBlockInit,      U,      U,      0500CH, 03H,    01H,    03H
+  145   145                      $DGS    AUX_STR, 00H,           00H,    011H,   011H,   00H,    00H,    00H,    00H
+  146   146                      $DGS    GLV_SYM, _EEL_BusyCheck,        U,      U,      01H,    026H,   01H,    02H
+  147   147                      $DGS    AUX_FUN, 00H,           U,      U,      08AH,   01H,    00H
+  148   148                      $DGS    BEG_FUN, ??bf_EEL_BusyCheck,    U,      U,      00H,    065H,   01H,    00H
+  149   149                      $DGS    AUX_BEG, 059H,          00H,    084H
+  150   150                      $DGS    BEG_BLK, ??bb00_EEL_BusyCheck,  U,      U,      00H,    064H,   01H,    00H
+  151   151                      $DGS    AUX_BEG, 06H,           00H,    00H
+  152   152                      $DGS    END_BLK, ??eb00_EEL_BusyCheck,  U,      U,      00H,    064H,   01H,    00H
+  153   153                      $DGS    AUX_END, 08H
+  154   154                      $DGS    END_FUN, ??ef_EEL_BusyCheck,    U,      U,      00H,    065H,   01H,    00H
+  155   155                      $DGS    AUX_END, 09H
+  156   156                      $DGS    GLV_SYM, _EEL_init,     U,      U,      01H,    026H,   01H,    02H
+  157   157                      $DGS    AUX_FUN, 00H,           U,      U,      0A0H,   01H,    00H
+  158   158                      $DGS    BEG_FUN, ??bf_EEL_init, U,      U,      00H,    065H,   01H,    00H
+  159   159                      $DGS    AUX_BEG, 065H,          00H,    08EH
+  160   160                      $DGS    BEG_BLK, ??bb00_EEL_init,       U,      U,      00H,    064H,   01H,    00H
+  161   161                      $DGS    AUX_BEG, 010H,          00H,    092H
+  162   162                      $DGS    END_BLK, ??eb00_EEL_init,       U,      U,      00H,    064H,   01H,    00H
+  163   163                      $DGS    AUX_END, 012H
+  164   164                      $DGS    BEG_BLK, ??bb01_EEL_init,       U,      U,      00H,    064H,   01H,    00H
+  165   165                      $DGS    AUX_BEG, 01AH,          00H,    096H
+  166   166                      $DGS    END_BLK, ??eb01_EEL_init,       U,      U,      00H,    064H,   01H,    00H
+  167   167                      $DGS    AUX_END, 01DH
+  168   168                      $DGS    BEG_BLK, ??bb02_EEL_init,       U,      U,      00H,    064H,   01H,    00H
+  169   169                      $DGS    AUX_BEG, 027H,          00H,    098H
+  170   170                      $DGS    BEG_BLK, ??bb03_EEL_init,       U,      U,      00H,    064H,   01H,    00H
+  171   171                      $DGS    AUX_BEG, 02FH,          00H,    00H
+  172   172                      $DGS    END_BLK, ??eb03_EEL_init,       U,      U,      00H,    064H,   01H,    00H
+  173   173                      $DGS    AUX_END, 033H
+  174   174                      $DGS    END_BLK, ??eb02_EEL_init,       U,      U,      00H,    064H,   01H,    00H
+  175   175                      $DGS    AUX_END, 038H
+  176   176                      $DGS    END_FUN, ??ef_EEL_init, U,      U,      00H,    065H,   01H,    00H
+  177   177                      $DGS    AUX_END, 03AH
+  178   178                      $DGS    GLV_SYM, _EEL_Write,    U,      U,      01H,    026H,   01H,    02H
+  179   179                      $DGS    AUX_FUN, 00H,           U,      U,      0B0H,   01H,    00H
+  180   180                      $DGS    BEG_FUN, ??bf_EEL_Write,        U,      U,      00H,    065H,   01H,    00H
+  181   181                      $DGS    AUX_BEG, 0A2H,          02H,    0A6H
+  182   182                      $DGS    REG_PAR, _ID,           06H,    0FFFFH, 0102H,  011H,   00H,    00H
+  183   183                      $DGS    REG_PAR, _Data,         07H,    0FFFFH, 0102H,  011H,   00H,    00H
+  184   184                      $DGS    BEG_BLK, ??bb00_EEL_Write,      U,      U,      00H,    064H,   01H,    00H
+  185   185                      $DGS    AUX_BEG, 02H,           00H,    0A8H
+  186   186                      $DGS    BEG_BLK, ??bb01_EEL_Write,      U,      U,      00H,    064H,   01H,    00H
+  187   187                      $DGS    AUX_BEG, 012H,          00H,    00H
+  188   188                      $DGS    END_BLK, ??eb01_EEL_Write,      U,      U,      00H,    064H,   01H,    00H
+  189   189                      $DGS    AUX_END, 016H
+  190   190                      $DGS    END_BLK, ??eb00_EEL_Write,      U,      U,      00H,    064H,   01H,    00H
+  191   191                      $DGS    AUX_END, 01AH
+  192   192                      $DGS    END_FUN, ??ef_EEL_Write,        U,      U,      00H,    065H,   01H,    00H
+  193   193                      $DGS    AUX_END, 01CH
+  194   194                      $DGS    GLV_SYM, _EEL_Read,     U,      U,      01H,    026H,   01H,    02H
+  195   195                      $DGS    AUX_FUN, 00H,           U,      U,      0B7H,   01H,    00H
+  196   196                      $DGS    BEG_FUN, ??bf_EEL_Read, U,      U,      00H,    065H,   01H,    00H
+  197   197                      $DGS    AUX_BEG, 0C0H,          02H,    0B7H
+  198   198                      $DGS    REG_PAR, _ID,           06H,    0FFFFH, 0102H,  011H,   00H,    00H
+  199   199                      $DGS    END_FUN, ??ef_EEL_Read, U,      U,      00H,    065H,   01H,    00H
+  200   200                      $DGS    AUX_END, 0EH
+  201   201                      $DGS    GLV_SYM, _EEL_Stop,     U,      U,      01H,    026H,   01H,    02H
+  202   202                      $DGS    AUX_FUN, 00H,           U,      U,      0BDH,   01H,    00H
+  203   203                      $DGS    BEG_FUN, ??bf_EEL_Stop, U,      U,      00H,    065H,   01H,    00H
+  204   204                      $DGS    AUX_BEG, 0D0H,          00H,    0BDH
+  205   205                      $DGS    END_FUN, ??ef_EEL_Stop, U,      U,      00H,    065H,   01H,    00H
+  206   206                      $DGS    AUX_END, 07H
+  207   207                      $DGS    GLV_SYM, _dtyEelReq,    U,      U,      08H,    026H,   01H,    00H
+  208   208                      $DGS    AUX_STR, 04AH,          00H,    06H,    00H,    00H,    00H,    00H,    00H
+  209   209                      $DGS    GLV_SYM, _dubWriteBuffer,       U,      U,      0CH,    026H,   01H,    03H
+  210   210                      $DGS    AUX_STR, 00H,           00H,    0AH,    0AH,    00H,    00H,    00H,    00H
+  211   211                      $DGS    GLV_SYM, _dubReadBuffer,        U,      U,      0CH,    026H,   01H,    03H
+  212   212                      $DGS    AUX_STR, 00H,           00H,    0AH,    0AH,    00H,    00H,    00H,    00H
+  213   213                      $DGS    GLV_SYM, _fdlStatus,    U,      U,      0AH,    026H,   01H,    00H
+  214   214                      $DGS    AUX_STR, 024H,          00H,    01H,    00H,    00H,    00H,    00H,    00H
+  215   215                      $DGS    GLV_SYM, _EEL_Execute,  U,      U,      01H,    02H,    01H,    02H
+  216   216                      $DGS    AUX_FUN, 00H,           U,      U,      00H,    01H,    00H
+  217   217                      $DGS    GLV_SYM, _EEL_Handler,  U,      U,      01H,    02H,    01H,    02H
+  218   218                      $DGS    AUX_FUN, 00H,           U,      U,      00H,    01H,    00H
+  219   219                      $DGS    GLV_SYM, _fdl_descriptor_str,   U,      U,      0D008H, 02H,    01H,    00H
+  220   220                      $DGS    AUX_STR, 033H,          00H,    0AH,    00H,    00H,    00H,    00H,    00H
+  221   221                      $DGS    GLV_SYM, _FDL_Init,     U,      U,      0AH,    02H,    01H,    02H
+  222   222                      $DGS    AUX_FUN, 024H,          U,      U,      00H,    01H,    00H
+  223   223                      $DGS    GLV_SYM, _FDL_Open,     U,      U,      01H,    02H,    01H,    02H
+  224   224                      $DGS    AUX_FUN, 00H,           U,      U,      00H,    01H,    00H
+  225   225                      $DGS    GLV_SYM, _EEL_Init,     U,      U,      0AH,    02H,    01H,    02H
+  226   226                      $DGS    AUX_FUN, 013H,          U,      U,      00H,    01H,    00H
+  227   227                      $DGS    GLV_SYM, _EEL_Open,     U,      U,      01H,    02H,    01H,    02H
+  228   228                      $DGS    AUX_FUN, 00H,           U,      U,      00H,    01H,    00H
+  229   229                      $DGS    GLV_SYM, _SetData,      U,      U,      0CH,    02H,    01H,    03H
+  230   230                      $DGS    AUX_STR, 00H,           00H,    010H,   010H,   00H,    00H,    00H,    00H
+  231   231                      $DGS    GLV_SYM, _EEL_Close,    U,      U,      01H,    02H,    01H,    02H
+  232   232                      $DGS    AUX_FUN, 00H,           U,      U,      00H,    01H,    00H
+  233   233                      $DGS    GLV_SYM, _FDL_Close,    U,      U,      01H,    02H,    01H,    02H
+  234   234                      $DGS    AUX_FUN, 00H,           U,      U,      00H,    01H,    00H
+  235   235                      
+  236   236                              EXTRN   _EEL_Execute
+  237   237                              EXTRN   _EEL_Handler
+  238   238                              EXTRN   _fdl_descriptor_str
+  239   239                              EXTRN   _FDL_Init
+  240   240                              EXTRN   _FDL_Open
+  241   241                              EXTRN   _EEL_Init
+  242   242                              EXTRN   _EEL_Open
+  243   243                              EXTRN   _SetData
+  244   244                              EXTRN   _EEL_Close
+  245   245                              EXTRN   _FDL_Close
+  246   246                              PUBLIC  _dtyEelReq
+  247   247                              PUBLIC  _dubWriteBuffer
+  248   248                              PUBLIC  _dubReadBuffer
+  249   249                              PUBLIC  _fdlStatus
+  250   250                              PUBLIC  _EEL_BusyCheck
+  251   251                              PUBLIC  _EEL_init
+  252   252                              PUBLIC  _EEL_Write
+  253   253                              PUBLIC  _EEL_Read
+  254   254                              PUBLIC  _EEL_Stop
+  255   255        (FEF00)       _D_Stack        EQU     0FEF00H
+  256   256                      
+  257   257 -----                @@BITS  BSEG
+  258   258                      
+  259   259 -----                @@CNST  CSEG    MIRRORP
+  260   260 00000  0A            _NZPhaseDB:     DB      0AH     ; 10
+  261   261 00001  0C                    DB      0CH     ; 12
+  262   262 00002  05                    DB      05H     ; 5
+  263   263 00003  03                    DB      03H     ; 3
+  264   264 00004  E803          _RearLocation:  DW      03E8H   ; 1000
+  265   265 00006  E605                  DW      05E6H   ; 1510
+  266   266 00008  3606                  DW      0636H   ; 1590
+  267   267 0000A  8606                  DW      0686H   ; 1670
+  268   268 0000C  D606                  DW      06D6H   ; 1750
+  269   269 0000E  2607                  DW      0726H   ; 1830
+  270   270 00010  3408                  DW      0834H   ; 2100
+  271   271 00012  E803          _FrontLocation: DW      03E8H   ; 1000
+  272   272 00014  E605                  DW      05E6H   ; 1510
+  273   273 00016  3606                  DW      0636H   ; 1590
+  274   274 00018  8606                  DW      0686H   ; 1670
+  275   275 0001A  D606                  DW      06D6H   ; 1750
+  276   276 0001C  2607                  DW      0726H   ; 1830
+  277   277 0001E  3408                  DW      0834H   ; 2100
+  278   278 00020  E803          _WidRearLocation:       DW      03E8H   ; 1000
+  279   279 00022  E605                  DW      05E6H   ; 1510
+  280   280 00024  3606                  DW      0636H   ; 1590
+  281   281 00026  8606                  DW      0686H   ; 1670
+  282   282 00028  D606                  DW      06D6H   ; 1750
+  283   283 0002A  2607                  DW      0726H   ; 1830
+  284   284 0002C  3408                  DW      0834H   ; 2100
+  285   285 0002E  DC05          _RearMLocation: DW      05DCH   ; 1500
+  286   286 00030  5E06                  DW      065EH   ; 1630
+  287   287 00032  F005                  DW      05F0H   ; 1520
+  288   288 00034  7C06                  DW      067CH   ; 1660
+  289   289 00036  4006                  DW      0640H   ; 1600
+  290   290 00038  CC06                  DW      06CCH   ; 1740
+  291   291 0003A  9006                  DW      0690H   ; 1680
+  292   292 0003C  1C07                  DW      071CH   ; 1820
+  293   293 0003E  E006                  DW      06E0H   ; 1760
+  294   294 00040  6C07                  DW      076CH   ; 1900
+  295   295 00042  A005          _FrontMLocation:        DW      05A0H   ; 1440
+  296   296 00044  2C06                  DW      062CH   ; 1580
+  297   297 00046  F005                  DW      05F0H   ; 1520
+  298   298 00048  7C06                  DW      067CH   ; 1660
+  299   299 0004A  4006                  DW      0640H   ; 1600
+  300   300 0004C  CC06                  DW      06CCH   ; 1740
+  301   301 0004E  9006                  DW      0690H   ; 1680
+  302   302 00050  1C07                  DW      071CH   ; 1820
+  303   303 00052  E006                  DW      06E0H   ; 1760
+  304   304 00054  6C07                  DW      076CH   ; 1900
+  305   305 00056  A005          _WidRearMLocation:      DW      05A0H   ; 1440
+  306   306 00058  2C06                  DW      062CH   ; 1580
+  307   307 0005A  F005                  DW      05F0H   ; 1520
+  308   308 0005C  7C06                  DW      067CH   ; 1660
+  309   309 0005E  4006                  DW      0640H   ; 1600
+  310   310 00060  CC06                  DW      06CCH   ; 1740
+  311   311 00062  9006                  DW      0690H   ; 1680
+  312   312 00064  1C07                  DW      071CH   ; 1820
+  313   313 00066  E006                  DW      06E0H   ; 1760
+  314   314 00068  6C07                  DW      076CH   ; 1900
+  315   315 0006A  90            _FVPhaseDB:     DB      090H    ; 144
+  316   316 0006B  C0                    DB      0C0H    ; 192
+  317   317 0006C  60                    DB      060H    ; 96
+  318   318 0006D  30                    DB      030H    ; 48
+  319   319 0006E  5406          _DT_FVRLocation:        DW      0654H   ; 1620
+  320   320 00070  4E07                  DW      074EH   ; 1870
+  321   321 00072  8007                  DW      0780H   ; 1920
+  322   322 00074  BC07                  DW      07BCH   ; 1980
+  323   323 00076  F807                  DW      07F8H   ; 2040
+  324   324 00078  4808                  DW      0848H   ; 2120
+  325   325 0007A  8E08                  DW      088EH   ; 2190
+  326   326 0007C  5406          _DT_FVFLocation:        DW      0654H   ; 1620
+  327   327 0007E  6405                  DW      0564H   ; 1380
+  328   328 00080  5005                  DW      0550H   ; 1360
+  329   329 00082  3205                  DW      0532H   ; 1330
+  330   330 00084  F604                  DW      04F6H   ; 1270
+  331   331 00086  CE04                  DW      04CEH   ; 1230
+  332   332 00088  5406          _DT_FVWLocation:        DW      0654H   ; 1620
+  333   333 0008A  BA09                  DW      09BAH   ; 2490
+  334   334 0008C  EC09                  DW      09ECH   ; 2540
+  335   335 0008E  500A                  DW      0A50H   ; 2640
+  336   336 00090  820A                  DW      0A82H   ; 2690
+  337   337 00092  040B                  DW      0B04H   ; 2820
+  338   338 00094  00            _DT_AdcChannel: DB      00H     ; 0
+  339   339 00095  01                    DB      01H     ; 1
+  340   340 00096  02                    DB      02H     ; 2
+  341   341 00097  00                    DB      (1)
+  342   342 00098  0000          _DT_WtParametor:        DW      00H     ; 0
+  343   343 0009A  0000                  DW      00H     ; 0
+  344   344 0009C  0000                  DW      00H     ; 0
+  345   345 0009E  0000                  DW      00H     ; 0
+  346   346 000A0  0000                  DW      00H     ; 0
+  347   347 000A2  0000                  DW      00H     ; 0
+  348   348 000A4  0000                  DW      00H     ; 0
+  349   349 000A6  0000                  DW      00H     ; 0
+  350   350 000A8  0000                  DW      00H     ; 0
+  351   351 000AA  0000                  DW      00H     ; 0
+  352   352 000AC  0000                  DW      00H     ; 0
+  353   353 000AE  0000                  DW      00H     ; 0
+  354   354 000B0  0000                  DW      00H     ; 0
+  355   355 000B2  0000                  DW      00H     ; 0
+  356   356 000B4  0000                  DW      00H     ; 0
+  357   357 000B6  0000                  DW      00H     ; 0
+  358   358 000B8  0000                  DW      00H     ; 0
+  359   359 000BA  0000                  DW      00H     ; 0
+  360   360 000BC  0000                  DW      00H     ; 0
+  361   361 000BE  0000                  DW      00H     ; 0
+  362   362 000C0  C800                  DW      0C8H    ; 200
+  363   363 000C2  CD00                  DW      0CDH    ; 205
+  364   364 000C4  DC00                  DW      0DCH    ; 220
+  365   365 000C6  E100                  DW      0E1H    ; 225
+  366   366 000C8  EB00                  DW      0EBH    ; 235
+  367   367 000CA  F000                  DW      0F0H    ; 240
+  368   368 000CC  FA00                  DW      0FAH    ; 250
+  369   369 000CE  FF00                  DW      0FFH    ; 255
+  370   370 000D0  0901                  DW      0109H   ; 265
+  371   371 000D2  0E01                  DW      010EH   ; 270
+  372   372 000D4  1801                  DW      0118H   ; 280
+  373   373 000D6  1D01                  DW      011DH   ; 285
+  374   374 000D8  2201                  DW      0122H   ; 290
+  375   375 000DA  2701                  DW      0127H   ; 295
+  376   376 000DC  3101                  DW      0131H   ; 305
+  377   377 000DE  3601                  DW      0136H   ; 310
+  378   378 000E0  4001                  DW      0140H   ; 320
+  379   379 000E2  4501                  DW      0145H   ; 325
+  380   380 000E4  4A01                  DW      014AH   ; 330
+  381   381 000E6  5401                  DW      0154H   ; 340
+  382   382 000E8  5901                  DW      0159H   ; 345
+  383   383 000EA  5E01                  DW      015EH   ; 350
+  384   384 000EC  6301                  DW      0163H   ; 355
+  385   385 000EE  6801                  DW      0168H   ; 360
+  386   386 000F0  6D01                  DW      016DH   ; 365
+  387   387 000F2  7201                  DW      0172H   ; 370
+  388   388 000F4  7C01                  DW      017CH   ; 380
+  389   389 000F6  8601                  DW      0186H   ; 390
+  390   390 000F8  8B01                  DW      018BH   ; 395
+  391   391 000FA  9001                  DW      0190H   ; 400
+  392   392 000FC  9501                  DW      0195H   ; 405
+  393   393 000FE  9A01                  DW      019AH   ; 410
+  394   394 00100  A401                  DW      01A4H   ; 420
+  395   395 00102  A901                  DW      01A9H   ; 425
+  396   396 00104  AE01                  DW      01AEH   ; 430
+  397   397 00106  B801                  DW      01B8H   ; 440
+  398   398 00108  BD01                  DW      01BDH   ; 445
+  399   399 0010A  C701                  DW      01C7H   ; 455
+  400   400 0010C  CC01                  DW      01CCH   ; 460
+  401   401 0010E  D601                  DW      01D6H   ; 470
+  402   402 00110  DB01                  DW      01DBH   ; 475
+  403   403 00112  E001                  DW      01E0H   ; 480
+  404   404 00114  E501                  DW      01E5H   ; 485
+  405   405 00116  EA01                  DW      01EAH   ; 490
+  406   406 00118  EF01                  DW      01EFH   ; 495
+  407   407 0011A  F401                  DW      01F4H   ; 500
+  408   408 0011C  F901                  DW      01F9H   ; 505
+  409   409 0011E  FE01                  DW      01FEH   ; 510
+  410   410 00120  0802                  DW      0208H   ; 520
+  411   411 00122  0D02                  DW      020DH   ; 525
+  412   412 00124  1702                  DW      0217H   ; 535
+  413   413 00126  1C02                  DW      021CH   ; 540
+  414   414 00128  2602                  DW      0226H   ; 550
+  415   415 0012A  3002                  DW      0230H   ; 560
+  416   416 0012C  3A02                  DW      023AH   ; 570
+  417   417 0012E  3F02                  DW      023FH   ; 575
+  418   418 00130  4902                  DW      0249H   ; 585
+  419   419 00132  4E02                  DW      024EH   ; 590
+  420   420 00134  4E02                  DW      024EH   ; 590
+  421   421 00136  5302                  DW      0253H   ; 595
+  422   422 00138  5802                  DW      0258H   ; 600
+  423   423 0013A  5D02                  DW      025DH   ; 605
+  424   424 0013C  6202                  DW      0262H   ; 610
+  425   425 0013E  6702                  DW      0267H   ; 615
+  426   426 00140  6C02                  DW      026CH   ; 620
+  427   427 00142  7102                  DW      0271H   ; 625
+  428   428 00144  7602                  DW      0276H   ; 630
+  429   429 00146  7B02                  DW      027BH   ; 635
+  430   430 00148  8502                  DW      0285H   ; 645
+  431   431 0014A  8502                  DW      0285H   ; 645
+  432   432 0014C  8A02                  DW      028AH   ; 650
+  433   433 0014E  8A02                  DW      028AH   ; 650
+  434   434 00150  8A02                  DW      028AH   ; 650
+  435   435 00152  9402                  DW      0294H   ; 660
+  436   436 00154  9402                  DW      0294H   ; 660
+  437   437 00156  9402                  DW      0294H   ; 660
+  438   438 00158  9402                  DW      0294H   ; 660
+  439   439 0015A  9402                  DW      0294H   ; 660
+  440   440 0015C  9402                  DW      0294H   ; 660
+  441   441 0015E  9402                  DW      0294H   ; 660
+  442   442 00160  9E02                  DW      029EH   ; 670
+  443   443 00162  9E02                  DW      029EH   ; 670
+  444   444 00164  9E02                  DW      029EH   ; 670
+  445   445 00166  9E02                  DW      029EH   ; 670
+  446   446 00168  9E02                  DW      029EH   ; 670
+  447   447 0016A  9E02                  DW      029EH   ; 670
+  448   448 0016C  A802                  DW      02A8H   ; 680
+  449   449 0016E  A802                  DW      02A8H   ; 680
+  450   450 00170  A802                  DW      02A8H   ; 680
+  451   451 00172  A802                  DW      02A8H   ; 680
+  452   452 00174  0000          _DT_WtSetTemp:  DW      00H     ; 0
+  453   453 00176  4A01                  DW      014AH   ; 330
+  454   454 00178  6801                  DW      0168H   ; 360
+  455   455 0017A  8B01                  DW      018BH   ; 395
+  456   456 0017C  3200                  DW      032H    ; 50
+  457   457 0017E  0000          _DT_SsSetTemp:  DW      00H     ; 0
+  458   458 00180  6301                  DW      0163H   ; 355
+  459   459 00182  8101                  DW      0181H   ; 385
+  460   460 00184  A701                  DW      01A7H   ; 423
+  461   461 00186  2701                  DW      0127H   ; 295
+  462   462 00188  32            _DT_DYFan:      DB      032H    ; 50
+  463   463 00189  64                    DB      064H    ; 100
+  464   464 0018A  00            _DT_DYHeat_Turbo:       DB      00H     ; 0
+  465   465 0018B  04                    DB      04H     ; 4
+  466   466 0018C  06                    DB      06H     ; 6
+  467   467 0018D  07                    DB      07H     ; 7
+  468   468 0018E  09                    DB      09H     ; 9
+  469   469 0018F  0B                    DB      0BH     ; 11
+  470   470 00190  00            _DT_DYHeat_Soft:        DB      00H     ; 0
+  471   471 00191  03                    DB      03H     ; 3
+  472   472 00192  05                    DB      05H     ; 5
+  473   473 00193  06                    DB      06H     ; 6
+  474   474 00194  07                    DB      07H     ; 7
+  475   475 00195  08                    DB      08H     ; 8
+  476   476 00196  0C            _DRYPhaseDB:    DB      0CH     ; 12
+  477   477 00197  06                    DB      06H     ; 6
+  478   478 00198  03                    DB      03H     ; 3
+  479   479 00199  09                    DB      09H     ; 9
+  480   480 0019A  E803          _DryLocation:   DW      03E8H   ; 1000
+  481   481 0019C  B004                  DW      04B0H   ; 1200
+  482   482 0019E  7805                  DW      0578H   ; 1400
+  483   483 001A0  4006                  DW      0640H   ; 1600
+  484   484 001A2  9E07                  DW      079EH   ; 1950
+  485   485 001A4  00            _DT_EepBlockInit:       DB      00H     ; 0
+  486   486 001A5  00                    DB      00H     ; 0
+  487   487 001A6  80                    DB      080H    ; 128
+  488   488 001A7  22                    DB      022H    ; 34
+  489   489 001A8  22                    DB      022H    ; 34
+  490   490 001A9  22                    DB      022H    ; 34
+  491   491 001AA  80                    DB      080H    ; 128
+  492   492 001AB  35                    DB      035H    ; 53
+  493   493 001AC  40                    DB      040H    ; 64
+  494   494 001AD  80                    DB      080H    ; 128
+  495   495 001AE  00                    DB      00H     ; 0
+  496   496 001AF  20                    DB      020H    ; 32
+  497   497 001B0  10                    DB      010H    ; 16
+  498   498 001B1  08                    DB      08H     ; 8
+  499   499 001B2  04                    DB      04H     ; 4
+  500   500 001B3  02                    DB      02H     ; 2
+  501   501 001B4  02                    DB      02H     ; 2
+  502   502 001B5  00                    DB      (1)
+  503   503                      
+  504   504 -----                @@R_INIT        CSEG    UNIT64KP
+  505   505 00000  00                    DB      00H     ; 0
+  506   506 00001  00                    DB      (1)
+  507   507                      
+  508   508 -----                @@INIT  DSEG    BASEP
+  509   509 00000                _fdlStatus:     DS      (1)
+  510   510 00001                        DS      (1)
+  511   511                      
+  512   512 -----                @@DATA  DSEG    BASEP
+  513   513 00000                _dtyEelReq:     DS      (6)
+  514   514 00006                _dubWriteBuffer:        DS      (10)
+  515   515 00010                _dubReadBuffer: DS      (10)
+  516   516                      
+  517   517 -----                @@R_INIS        CSEG    UNIT64KP
+  518   518                      
+  519   519 -----                @@INIS  DSEG    SADDRP
+  520   520                      
+  521   521 -----                @@DATS  DSEG    SADDRP
+  522   522                      
+  523   523 -----                @@CNSTL CSEG    PAGE64KP
+  524   524                      
+  525   525 -----                @@RLINIT        CSEG    UNIT64KP
+  526   526                      
+  527   527 -----                @@INITL DSEG    UNIT64KP
+  528   528                      
+  529   529 -----                @@DATAL DSEG    UNIT64KP
+  530   530                      
+  531   531 -----                @@CALT  CSEG    CALLT0
+  532   532                      
+  533   533                      ; line    22
+  534   534                      ; line    23
+  535   535                      ; line    24
+  536   536                      ; line    25
+  537   537                      ; line    26
+  538   538                      ; line    27
+  539   539                      ; line    28
+  540   540                      ; line    39
+  541   541                      ; line    52
+  542   542                      ; line    59
+  543   543                      ; line    67
+  544   544                      ; line   101
+  545   545                      ; line   113
+  546   546                      ; line   122
+  547   547                      ; line   130
+  548   548                      ; line   135
+  549   549                      ; line   142
+  550   550                      ; line   143
+  551   551                      ; line    17
+  552   552                      ; line    27
+  553   553                      ; line    28
+  554   554                      ; line    29
+  555   555                      ; line    30
+  556   556                      ; line    31
+  557   557                      ; line    32
+  558   558                      ; line    37
+  559   559                      ; line    38
+  560   560                      ; line    39
+  561   561                      ; line    38
+  562   562                      ; line    39
+  563   563                      ; line    44
+  564   564                      ; line    45
+  565   565                      ; line    46
+  566   566                      ; line    47
+  567   567                      ; line    48
+  568   568                      ; line    49
+  569   569                      ; line    35
+  570   570                      ; line    36
+  571   571                      ; line    37
+  572   572                      ; line    38
+  573   573                      ; line    39
+  574   574                      ; line    40
+  575   575                      ; line    44
+  576   576                      ; line    51
+  577   577                      ; line    52
+  578   578                      ; line    53
+  579   579                      ; line    58
+  580   580                      ; line    59
+  581   581                      ; line    60
+  582   582                      ; line    64
+  583   583                      ; line    65
+  584   584                      ; line    66
+  585   585                      ; line    67
+  586   586                      ; line    68
+  587   587                      ; line    69
+  588   588                      ; line    70
+  589   589                      ; line    71
+  590   590                      ; line    72
+  591   591                      ; line    73
+  592   592                      ; line    74
+  593   593                      ; line    75
+  594   594                      ; line    76
+  595   595                      ; line   102
+  596   596                      ; line   103
+  597   597                      ; line   104
+  598   598                      ; line   105
+  599   599                      ; line   106
+  600   600                      ; line   107
+  601   601                      ; line   108
+  602   602                      ; line   112
+  603   603                      ; line   114
+  604   604                      ; line   115
+  605   605                      ; line   116
+  606   606                      ; line   118
+  607   607                      ; line   119
+  608   608                      ; line   120
+  609   609                      ; line   121
+  610   610                      ; line   122
+  611   611                      ; line   123
+  612   612                      ; line   124
+  613   613                      ; line   125
+  614   614                      ; line   126
+  615   615                      ; line   127
+  616   616                      ; line   128
+  617   617                      ; line   129
+  618   618                      ; line   130
+  619   619                      ; line   131
+  620   620                      ; line   132
+  621   621                      ; line   133
+  622   622                      ; line   134
+  623   623                      ; line   136
+  624   624                      ; line    32
+  625   625                      ; line    33
+  626   626                      ; line    38
+  627   627                      ; line    39
+  628   628                      ; line    40
+  629   629                      ; line    41
+  630   630                      ; line    44
+  631   631                      ; line    29
+  632   632                      ; line    30
+  633   633                      ; line    31
+  634   634                      ; line    32
+  635   635                      ; line    37
+  636   636                      ; line    38
+  637   637                      ; line    32
+  638   638                      ; line    33
+  639   639                      ; line    38
+  640   640                      ; line    39
+  641   641                      ; line    32
+  642   642                      ; line    33
+  643   643                      ; line    34
+  644   644                      ; line    35
+  645   645                      ; line    36
+  646   646                      ; line    37
+  647   647                      ; line    43
+  648   648                      ; line    44
+  649   649                      ; line    45
+  650   650                      ; line    46
+  651   651                      ; line    47
+  652   652                      ; line    48
+  653   653                      ; line    51
+  654   654                      ; line    56
+  655   655                      ; line    59
+  656   656                      ; line    84
+  657   657                      ; line    85
+  658   658                      ; line    86
+  659   659                      ; line    87
+  660   660                      ; line    88
+  661   661                      ; line    89
+  662   662                      ; line    90
+  663   663                      ; line    91
+  664   664                      ; line    92
+  665   665                      ; line    93
+  666   666                      ; line    98
+  667   667                      ; line    99
+  668   668                      ; line   100
+  669   669                      ; line   101
+  670   670                      ; line   102
+  671   671                      ; line   103
+  672   672                      ; line   104
+  673   673                      ; line   105
+  674   674                      ; line   106
+  675   675                      ; line   107
+  676   676                      ; line   108
+  677   677                      ; line   109
+  678   678                      ; line   110
+  679   679                      ; line   111
+  680   680                      ; line   112
+  681   681                      ; line   114
+  682   682                      ; line   115
+  683   683                      ; line   116
+  684   684                      ; line   117
+  685   685                      ; line   118
+  686   686                      ; line   119
+  687   687                      ; line   121
+  688   688                      ; line   127
+  689   689                      ; line   137
+  690   690                      ; line   138
+  691   691                      ; line    34
+  692   692                      ; line    35
+  693   693                      ; line    40
+  694   694                      ; line    41
+  695   695                      ; line    42
+  696   696                      ; line    43
+  697   697                      ; line    44
+  698   698                      ; line    51
+  699   699                      ; line    57
+  700   700                      ; line    58
+  701   701                      ; line    59
+  702   702                      ; line    60
+  703   703                      ; line    61
+  704   704                      ; line    62
+  705   705                      ; line    63
+  706   706                      ; line    93
+  707   707                      ; line    94
+  708   708                      ; line    95
+  709   709                      ; line    96
+  710   710                      ; line    97
+  711   711                      ; line    98
+  712   712                      ; line    99
+  713   713                      ; line   100
+  714   714                      ; line   101
+  715   715                      ; line   102
+  716   716                      ; line   104
+  717   717                      ; line   105
+  718   718                      ; line   112
+  719   719                      ; line   113
+  720   720                      ; line   114
+  721   721                      ; line   118
+  722   722                      ; line   119
+  723   723                      ; line   120
+  724   724                      ; line   121
+  725   725                      ; line   122
+  726   726                      ; line   123
+  727   727                      ; line   124
+  728   728                      ; line   125
+  729   729                      ; line   126
+  730   730                      ; line   127
+  731   731                      ; line   129
+  732   732                      ; line   130
+  733   733                      ; line   131
+  734   734                      ; line   132
+  735   735                      ; line   133
+  736   736                      ; line   136
+  737   737                      ; line   143
+  738   738                      ; line   148
+  739   739                      ; line   165
+  740   740                      ; line   176
+  741   741                      ; line   193
+  742   742                      ; line   210
+  743   743                      ; line   222
+  744   744                      ; line   227
+  745   745                      ; line   245
+  746   746                      ; line   246
+  747   747                      ; line   247
+  748   748                      ; line   248
+  749   749                      ; line   249
+  750   750                      ; line   250
+  751   751                      ; line   251
+  752   752                      ; line   252
+  753   753                      ; line   253
+  754   754                      ; line   254
+  755   755                      ; line   255
+  756   756                      ; line   256
+  757   757                      ; line   257
+  758   758                      ; line   258
+  759   759                      ; line   259
+  760   760                      ; line   260
+  761   761                      ; line   261
+  762   762                      ; line   262
+  763   763                      ; line    75
+  764   764                      ; line    76
+  765   765                      ; line    77
+  766   766                      ; line    78
+  767   767                      ; line    79
+  768   768                      ; line    80
+  769   769                      ; line    81
+  770   770                      ; line    82
+  771   771                      ; line    83
+  772   772                      ; line    84
+  773   773                      ; line    88
+  774   774                      ; line    89
+  775   775                      ; line    90
+  776   776                      ; line    91
+  777   777                      ; line    92
+  778   778                      ; line    93
+  779   779                      ; line    94
+  780   780                      ; line    95
+  781   781                      ; line    96
+  782   782                      ; line    97
+  783   783                      ; line   100
+  784   784                      ; line   101
+  785   785                      ; line   102
+  786   786                      ; line   103
+  787   787                      ; line   104
+  788   788                      ; line   105
+  789   789                      ; line   106
+  790   790                      ; line   114
+  791   791                      ; line   116
+  792   792                      ; line   117
+  793   793                      ; line   118
+  794   794                      ; line   119
+  795   795                      ; line   120
+  796   796                      ; line   121
+  797   797                      ; line   123
+  798   798                      ; line   128
+  799   799                      ; line   129
+  800   800                      ; line   130
+  801   801                      ; line   131
+  802   802                      ; line   132
+  803   803                      ; line   133
+  804   804                      ; line   134
+  805   805                      ; line   135
+  806   806                      ; line   136
+  807   807                      ; line   137
+  808   808                      ; line   138
+  809   809                      ; line   141
+  810   810                      ; line   143
+  811   811                      ; line   144
+  812   812                      ; line   145
+  813   813                      ; line   147
+  814   814                      ; line   148
+  815   815                      ; line   150
+  816   816                      ; line   151
+  817   817                      ; line   152
+  818   818                      ; line   153
+  819   819                      ; line   155
+  820   820                      ; line   156
+  821   821                      ; line   157
+  822   822                      ; line   158
+  823   823                      ; line    43
+  824   824                      ; line    44
+  825   825                      ; line    45
+  826   826                      ; line    46
+  827   827                      ; line    47
+  828   828                      ; line    55
+  829   829                      ; line    57
+  830   830                      ; line    58
+  831   831                      ; line    59
+  832   832                      ; line    60
+  833   833                      ; line    61
+  834   834                      ; line    62
+  835   835                      ; line    63
+  836   836                      ; line    64
+  837   837                      ; line    65
+  838   838                      ; line    68
+  839   839                      ; line    69
+  840   840                      ; line    71
+  841   841                      ; line    73
+  842   842                      ; line    76
+  843   843                      ; line    78
+  844   844                      ; line    81
+  845   845                      ; line    82
+  846   846                      ; line    83
+  847   847                      ; line    84
+  848   848                      ; line    86
+  849   849                      ; line    37
+  850   850                      ; line    44
+  851   851                      ; line    46
+  852   852                      ; line    51
+  853   853                      ; line    54
+  854   854                      ; line    63
+  855   855                      ; line    64
+  856   856                      ; line    65
+  857   857                      ; line    66
+  858   858                      ; line    67
+  859   859                      ; line    68
+  860   860                      ; line    73
+  861   861                      ; line    74
+  862   862                      ; line    75
+  863   863                      ; line    76
+  864   864                      ; line    79
+  865   865                      ; line    80
+  866   866                      ; line    81
+  867   867                      ; line    82
+  868   868                      ; line    84
+  869   869                      ; line    85
+  870   870                      ; line    87
+  871   871                      ; line    88
+  872   872                      ; line    89
+  873   873                      ; line    90
+  874   874                      ; line    92
+  875   875                      ; line    94
+  876   876                      ; line    45
+  877   877                      ; line    46
+  878   878                      ; line    47
+  879   879                      ; line    48
+  880   880                      ; line    49
+  881   881                      ; line    50
+  882   882                      ; line    51
+  883   883                      ; line    52
+  884   884                      ; line    53
+  885   885                      ; line    56
+  886   886                      ; line    57
+  887   887                      ; line    58
+  888   888                      ; line    59
+  889   889                      ; line    60
+  890   890                      ; line    61
+  891   891                      ; line    62
+  892   892                      ; line    63
+  893   893                      ; line    64
+  894   894                      ; line    65
+  895   895                      ; line    66
+  896   896                      ; line    75
+  897   897                      ; line    79
+  898   898                      ; line    80
+  899   899                      ; line    81
+  900   900                      ; line    82
+  901   901                      ; line    83
+  902   902                      ; line    84
+  903   903                      ; line    85
+  904   904                      ; line    86
+  905   905                      ; line    87
+  906   906                      ; line    88
+  907   907                      ; line    89
+  908   908                      ; line    90
+  909   909                      ; line    91
+  910   910                      ; line    92
+  911   911                      ; line    93
+  912   912                      ; line    94
+  913   913                      ; line    95
+  914   914                      ; line    96
+  915   915                      ; line    97
+  916   916                      ; line    99
+  917   917                      ; line   100
+  918   918                      ; line   101
+  919   919                      ; line   102
+  920   920                      ; line   103
+  921   921                      ; line   104
+  922   922                      ; line   144
+  923   923                      ; line    34
+  924   924                      ; line    35
+  925   925                      ; line    36
+  926   926                      ; line    37
+  927   927                      ; line    38
+  928   928                      ; line    39
+  929   929                      ; line    40
+  930   930                      ; line    41
+  931   931                      ; line    42
+  932   932                      ; line    43
+  933   933                      ; line    44
+  934   934                      ; line    45
+  935   935                      ; line    47
+  936   936                      ; line    48
+  937   937                      ; line    49
+  938   938                      ; line    50
+  939   939                      ; line    51
+  940   940                      ; line    52
+  941   941                      ; line    53
+  942   942                      ; line    54
+  943   943                      ; line    21
+  944   944                      ; line    22
+  945   945                      ; line    23
+  946   946                      ; line    39
+  947   947                      ; line    46
+  948   948                      ; line    63
+  949   949                      ; line    71
+  950   950                      ; line    76
+  951   951                      ; line    77
+  952   952                      ; line    78
+  953   953                      ; line   100
+  954   954                      ; line   121
+  955   955                      ; line   132
+  956   956                      ; line   147
+  957   957                      ; line   177
+  958   958                      ; line   178
+  959   959                      ; line   189
+  960   960                      ; line   198
+  961   961                      ; line   208
+  962   962                      ; line   219
+  963   963                      ; line   229
+  964   964                      ; line   240
+  965   965                      ; line   252
+  966   966                      ; line   263
+  967   967                      ; line   283
+  968   968                      ; line   295
+  969   969                      ; line   309
+  970   970                      ; line   328
+  971   971                      ; line   339
+  972   972                      ; line   352
+  973   973                      ; line   366
+  974   974                      ; line   380
+  975   975                      ; line   391
+  976   976                      ; line   443
+  977   977                      ; line   444
+  978   978                      ; line   445
+  979   979                      ; line   446
+  980   980                      ; line   447
+  981   981                      ; line   448
+  982   982                      ; line   449
+  983   983                      ; line   450
+  984   984                      ; line   451
+  985   985                      ; line   452
+  986   986                      ; line   453
+  987   987                      ; line   454
+  988   988                      ; line   455
+  989   989                      ; line   456
+  990   990                      ; line   457
+  991   991                      ; line   458
+  992   992                      ; line   473
+  993   993                      ; line   476
+  994   994                      ; line   482
+  995   995                      ; line   483
+  996   996                      ; line   484
+  997   997                      ; line   485
+  998   998                      ; line   486
+  999   999                      ; line   487
+ 1000  1000                      ; line   488
+ 1001  1001                      ; line   489
+ 1002  1002                      ; line   490
+ 1003  1003                      ; line   496
+ 1004  1004                      ; line   498
+ 1005  1005                      ; line   499
+ 1006  1006                      ; line   500
+ 1007  1007                      ; line   501
+ 1008  1008                      ; line   504
+ 1009  1009                      ; line   505
+ 1010  1010                      ; line   506
+ 1011  1011                      ; line   507
+ 1012  1012                      ; line   508
+ 1013  1013                      ; line   509
+ 1014  1014                      ; line   510
+ 1015  1015                      ; line    13
+ 1016  1016                      ; line    14
+ 1017  1017                      ; line    16
+ 1018  1018                      ; line    18
+ 1019  1019                      ; line    19
+ 1020  1020                      ; line    20
+ 1021  1021                      ; line    21
+ 1022  1022                      ; line    22
+ 1023  1023                      ; line    23
+ 1024  1024                      ; line    24
+ 1025  1025                      ; line    25
+ 1026  1026                      ; line    26
+ 1027  1027                      ; line    27
+ 1028  1028                      ; line    28
+ 1029  1029                      ; line    29
+ 1030  1030                      ; line    30
+ 1031  1031                      ; line    31
+ 1032  1032                      ; line    32
+ 1033  1033                      ; line    33
+ 1034  1034                      ; line    35
+ 1035  1035                      ; line    37
+ 1036  1036                      ; line    38
+ 1037  1037                      ; line    39
+ 1038  1038                      ; line    40
+ 1039  1039                      ; line    43
+ 1040  1040                      ; line    45
+ 1041  1041                      ; line    46
+ 1042  1042                      ; line    47
+ 1043  1043                      ; line    48
+ 1044  1044                      ; line    49
+ 1045  1045                      ; line    50
+ 1046  1046                      ; line    51
+ 1047  1047                      ; line    52
+ 1048  1048                      ; line    53
+ 1049  1049                      ; line    54
+ 1050  1050                      ; line    55
+ 1051  1051                      ; line    56
+ 1052  1052                      ; line    57
+ 1053  1053                      ; line    58
+ 1054  1054                      ; line    59
+ 1055  1055                      ; line    60
+ 1056  1056                      ; line    62
+ 1057  1057                      ; line    64
+ 1058  1058                      ; line    65
+ 1059  1059                      ; line    66
+ 1060  1060                      ; line    69
+ 1061  1061                      ; line    71
+ 1062  1062                      ; line    72
+ 1063  1063                      ; line    73
+ 1064  1064                      ; line    74
+ 1065  1065                      ; line    75
+ 1066  1066                      ; line    76
+ 1067  1067                      ; line    77
+ 1068  1068                      ; line    78
+ 1069  1069                      ; line    79
+ 1070  1070                      ; line    80
+ 1071  1071                      ; line    81
+ 1072  1072                      ; line    82
+ 1073  1073                      ; line    83
+ 1074  1074                      ; line    84
+ 1075  1075                      ; line    85
+ 1076  1076                      ; line    86
+ 1077  1077                      ; line    88
+ 1078  1078                      ; line    90
+ 1079  1079                      ; line    91
+ 1080  1080                      ; line    92
+ 1081  1081                      ; line    81
+ 1082  1082                      ; line    82
+ 1083  1083                      ; line    83
+ 1084  1084                      ; line    84
+ 1085  1085                      ; line    89
+ 1086  1086                      
+ 1087  1087 -----                @@CODEL CSEG
+ 1088  1088 00000                _EEL_BusyCheck:
+ 1089  1089                      $DGL    1,128
+ 1090  1090 00000                ??bf_EEL_BusyCheck:
+ 1091  1091                      ; line    90
+ 1092  1092                      $DGL    0,2
+ 1093  1093 00000 R300000                movw    ax,#loww (_dtyEelReq)                           ;[INF] 3, 1
+ 1094  1094 00003 RFC000000              call    !!_EEL_Execute                                  ;[INF] 4, 3
+ 1095  1095                      ; line    93
+ 1096  1096                      $DGL    0,5
+ 1097  1097 00007                ?L0003:
+ 1098  1098 00007 R40040001              cmp     !_dtyEelReq+4,#01H      ; 1                     ;[INF] 4, 1
+ 1099  1099 0000B  DF06                  bnz     $?L0004                                         ;[INF] 2, 4
+ 1100  1100                      ; line    94
+ 1101  1101 0000D                ??bb00_EEL_BusyCheck:
+ 1102  1102                      ; line    95
+ 1103  1103                      $DGL    0,7
+ 1104  1104 0000D RFC000000              call    !!_EEL_Handler                                  ;[INF] 4, 3
+ 1105  1105 00011                ??eb00_EEL_BusyCheck:
+ 1106  1106                      ; line    96
+ 1107  1107                      $DGL    0,8
+ 1108  1108 00011  EFF4                  br      $?L0003                                         ;[INF] 2, 3
+ 1109  1109 00013                ?L0004:
+ 1110  1110                      ; line    97
+ 1111  1111                      $DGL    0,9
+ 1112  1112 00013                ??ef_EEL_BusyCheck:
+ 1113  1113 00013  D7                    ret                                                     ;[INF] 1, 6
+ 1114  1114 00014                ??ee_EEL_BusyCheck:
+ 1115  1115                      ; line   101
+ 1116  1116 00014                _EEL_init:
+ 1117  1117                      $DGL    1,138
+ 1118  1118 00014                ??bf_EEL_init:
+ 1119  1119                      ; line   103
+ 1120  1120                      $DGL    0,3
+ 1121  1121 00014  F6                    clrw    ax                                              ;[INF] 1, 1
+ 1122  1122 00015 RBF0000                movw    !_dtyEelReq,ax                                  ;[INF] 3, 1
+ 1123  1123                      ; line   104
+ 1124  1124                      $DGL    0,4
+ 1125  1125 00018 RF50200                clrb    !_dtyEelReq+2                                   ;[INF] 3, 1
+ 1126  1126                      ; line   105
+ 1127  1127                      $DGL    0,5
+ 1128  1128 0001B RF50300                clrb    !_dtyEelReq+3                                   ;[INF] 3, 1
+ 1129  1129                      ; line   106
+ 1130  1130                      $DGL    0,6
+ 1131  1131 0001E RF50400                clrb    !_dtyEelReq+4                                   ;[INF] 3, 1
+ 1132  1132                      ; line   114
+ 1133  1133                      $DGL    0,14
+ 1134  1134 00021 R300000                movw    ax,#loww (_fdl_descriptor_str)                  ;[INF] 3, 1
+ 1135  1135 00024 R5200                  mov     c,#highw (_fdl_descriptor_str)                  ;[INF] 2, 1
+ 1136  1136 00026  F3                    clrb    b                                               ;[INF] 1, 1
+ 1137  1137 00027 RFC000000              call    !!_FDL_Init                                     ;[INF] 4, 3
+ 1138  1138 0002B  62                    mov     a,c                                             ;[INF] 1, 1
+ 1139  1139 0002C R9F0000                mov     !_fdlStatus,a                                   ;[INF] 3, 1
+ 1140  1140                      ; line   115
+ 1141  1141                      $DGL    0,15
+ 1142  1142 0002F RD50000                cmp0    !_fdlStatus                                     ;[INF] 3, 1
+ 1143  1143 00032  DF35                  bnz     $?L0016                                         ;[INF] 2, 4
+ 1144  1144                      ; line   116
+ 1145  1145 00034                ??bb00_EEL_init:
+ 1146  1146                      ; line   117
+ 1147  1147 00034                ??eb00_EEL_init:
+ 1148  1148                      ; line   118
+ 1149  1149                      ; line   121
+ 1150  1150                      $DGL    0,21
+ 1151  1151 00034 RFC000000              call    !!_FDL_Open                                     ;[INF] 4, 3
+ 1152  1152                      ; line   124
+ 1153  1153                      $DGL    0,24
+ 1154  1154 00038 RFC000000              call    !!_EEL_Init                                     ;[INF] 4, 3
+ 1155  1155 0003C  62                    mov     a,c                                             ;[INF] 1, 1
+ 1156  1156 0003D R9F0400                mov     !_dtyEelReq+4,a                                 ;[INF] 3, 1
+ 1157  1157                      ; line   125
+ 1158  1158                      $DGL    0,25
+ 1159  1159 00040 RD50400                cmp0    !_dtyEelReq+4                                   ;[INF] 3, 1
+ 1160  1160 00043  DF24                  bnz     $?L0016                                         ;[INF] 2, 4
+ 1161  1161                      ; line   126
+ 1162  1162 00045                ??bb01_EEL_init:
+ 1163  1163                      ; line   127
+ 1164  1164 00045                ??eb01_EEL_init:
+ 1165  1165                      ; line   129
+ 1166  1166                      ; line   132
+ 1167  1167                      $DGL    0,32
+ 1168  1168 00045 RFC000000              call    !!_EEL_Open                                     ;[INF] 4, 3
+ 1169  1169                      ; line   139
+ 1170  1170 00049                ?L0011:
+ 1171  1171 00049                ??bb02_EEL_init:
+ 1172  1172                      ; line   141
+ 1173  1173                      $DGL    0,41
+ 1174  1174 00049 RE50300                oneb    !_dtyEelReq+3                                   ;[INF] 3, 1
+ 1175  1175                      ; line   142
+ 1176  1176                      $DGL    0,42
+ 1177  1177 0004C RFC000000              call    !!_EEL_BusyCheck                                ;[INF] 4, 3
+ 1178  1178                      ; line   146
+ 1179  1179                      $DGL    0,46
+ 1180  1180 00050 R4004008A              cmp     !_dtyEelReq+4,#08AH     ; 138                   ;[INF] 4, 1
+ 1181  1181 00054  DF08                  bnz     $?L0014                                         ;[INF] 2, 4
+ 1182  1182                      ; line   147
+ 1183  1183 00056                ??bb03_EEL_init:
+ 1184  1184                      ; line   149
+ 1185  1185                      $DGL    0,49
+ 1186  1186 00056 RCF030006              mov     !_dtyEelReq+3,#06H      ; 6                     ;[INF] 4, 1
+ 1187  1187                      ; line   150
+ 1188  1188                      $DGL    0,50
+ 1189  1189 0005A RFC000000              call    !!_EEL_BusyCheck                                ;[INF] 4, 3
+ 1190  1190 0005E                ??eb03_EEL_init:
+ 1191  1191                      ; line   151
+ 1192  1192 0005E                ?L0014:
+ 1193  1193 0005E                ??eb02_EEL_init:
+ 1194  1194                      ; line   156
+ 1195  1195                      ; line   157
+ 1196  1196                      $DGL    0,57
+ 1197  1197 0005E R40030006              cmp     !_dtyEelReq+3,#06H      ; 6                     ;[INF] 4, 1
+ 1198  1198 00062  DF05                  bnz     $?L0016                                         ;[INF] 2, 4
+ 1199  1199 00064 RD50400                cmp0    !_dtyEelReq+4                                   ;[INF] 3, 1
+ 1200  1200 00067  DDE0                  bz      $?L0011                                         ;[INF] 2, 4
+ 1201  1201 00069                ?L0016:
+ 1202  1202                      ; line   158
+ 1203  1203                      ; line   158
+ 1204  1204                      $DGL    0,58
+ 1205  1205 00069                ??ef_EEL_init:
+ 1206  1206 00069  D7                    ret                                                     ;[INF] 1, 6
+ 1207  1207 0006A                ??ee_EEL_init:
+ 1208  1208                      ; line   162
+ 1209  1209 0006A                _EEL_Write:
+ 1210  1210                      $DGL    1,160
+ 1211  1211 0006A  C7                    push    hl                                              ;[INF] 1, 1
+ 1212  1212 0006B  8806                  mov     a,[sp+6]                                        ;[INF] 2, 1
+ 1213  1213 0006D  16                    movw    hl,ax                                           ;[INF] 1, 1
+ 1214  1214 0006E                ??bf_EEL_Write:
+ 1215  1215                      ; line   163
+ 1216  1216 0006E                ?L0019:
+ 1217  1217 0006E                ??bb00_EEL_Write:
+ 1218  1218                      ; line   168
+ 1219  1219                      $DGL    0,7
+ 1220  1220 0006E  67                    mov     a,h                                             ;[INF] 1, 1
+ 1221  1221 0006F R9F0600                mov     !_dubWriteBuffer,a                              ;[INF] 3, 1
+ 1222  1222                      ; line   171
+ 1223  1223                      $DGL    0,10
+ 1224  1224 00072 R300600                movw    ax,#loww (_dubWriteBuffer)                      ;[INF] 3, 1
+ 1225  1225 00075 RBF0000                movw    !_dtyEelReq,ax                                  ;[INF] 3, 1
+ 1226  1226                      ; line   172
+ 1227  1227                      $DGL    0,11
+ 1228  1228 00078  66                    mov     a,l                                             ;[INF] 1, 1
+ 1229  1229 00079 R9F0200                mov     !_dtyEelReq+2,a                                 ;[INF] 3, 1
+ 1230  1230                      ; line   173
+ 1231  1231                      $DGL    0,12
+ 1232  1232 0007C RCF030002              mov     !_dtyEelReq+3,#02H      ; 2                     ;[INF] 4, 1
+ 1233  1233                      ; line   175
+ 1234  1234                      $DGL    0,14
+ 1235  1235 00080 RFC000000              call    !!_EEL_BusyCheck                                ;[INF] 4, 3
+ 1236  1236                      ; line   178
+ 1237  1237                      $DGL    0,17
+ 1238  1238 00084 R40040089              cmp     !_dtyEelReq+4,#089H     ; 137                   ;[INF] 4, 1
+ 1239  1239 00088  DF08                  bnz     $?L0022                                         ;[INF] 2, 4
+ 1240  1240                      ; line   179
+ 1241  1241 0008A                ??bb01_EEL_Write:
+ 1242  1242                      ; line   181
+ 1243  1243                      $DGL    0,20
+ 1244  1244 0008A RCF030004              mov     !_dtyEelReq+3,#04H      ; 4                     ;[INF] 4, 1
+ 1245  1245                      ; line   182
+ 1246  1246                      $DGL    0,21
+ 1247  1247 0008E RFC000000              call    !!_EEL_BusyCheck                                ;[INF] 4, 3
+ 1248  1248 00092                ??eb01_EEL_Write:
+ 1249  1249                      ; line   183
+ 1250  1250 00092                ?L0022:
+ 1251  1251 00092                ??eb00_EEL_Write:
+ 1252  1252                      ; line   187
+ 1253  1253                      ; line   188
+ 1254  1254                      $DGL    0,27
+ 1255  1255 00092 R40030004              cmp     !_dtyEelReq+3,#04H      ; 4                     ;[INF] 4, 1
+ 1256  1256 00096  DF05                  bnz     $?L0024                                         ;[INF] 2, 4
+ 1257  1257 00098 RD50400                cmp0    !_dtyEelReq+4                                   ;[INF] 3, 1
+ 1258  1258 0009B  DDD1                  bz      $?L0019                                         ;[INF] 2, 4
+ 1259  1259 0009D                ?L0024:
+ 1260  1260                      ; line   189
+ 1261  1261                      $DGL    0,28
+ 1262  1262 0009D                ??ef_EEL_Write:
+ 1263  1263 0009D  C6                    pop     hl                                              ;[INF] 1, 1
+ 1264  1264 0009E  D7                    ret                                                     ;[INF] 1, 6
+ 1265  1265 0009F                ??ee_EEL_Write:
+ 1266  1266                      ; line   192
+ 1267  1267 0009F                _EEL_Read:
+ 1268  1268                      $DGL    1,176
+ 1269  1269 0009F  C7                    push    hl                                              ;[INF] 1, 1
+ 1270  1270 000A0  16                    movw    hl,ax                                           ;[INF] 1, 1
+ 1271  1271 000A1                ??bf_EEL_Read:
+ 1272  1272                      ; line   198
+ 1273  1273                      $DGL    0,7
+ 1274  1274 000A1 R301000                movw    ax,#loww (_dubReadBuffer)                       ;[INF] 3, 1
+ 1275  1275 000A4 RBF0000                movw    !_dtyEelReq,ax                                  ;[INF] 3, 1
+ 1276  1276                      ; line   199
+ 1277  1277                      $DGL    0,8
+ 1278  1278 000A7  66                    mov     a,l                                             ;[INF] 1, 1
+ 1279  1279 000A8 R9F0200                mov     !_dtyEelReq+2,a                                 ;[INF] 3, 1
+ 1280  1280                      ; line   200
+ 1281  1281                      $DGL    0,9
+ 1282  1282 000AB RCF030003              mov     !_dtyEelReq+3,#03H      ; 3                     ;[INF] 4, 1
+ 1283  1283                      ; line   202
+ 1284  1284                      $DGL    0,11
+ 1285  1285 000AF RFC000000              call    !!_EEL_BusyCheck                                ;[INF] 4, 3
+ 1286  1286                      ; line   204
+ 1287  1287                      $DGL    0,13
+ 1288  1288 000B3 REB0000                movw    de,!_dtyEelReq                                  ;[INF] 3, 1
+ 1289  1289 000B6  89                    mov     a,[de]                                          ;[INF] 1, 1
+ 1290  1290 000B7  72                    mov     c,a                                             ;[INF] 1, 1
+ 1291  1291 000B8  66                    mov     a,l                                             ;[INF] 1, 1
+ 1292  1292 000B9  318F                  sarw    ax,8                                            ;[INF] 2, 1
+ 1293  1293 000BB R040000                addw    ax,#loww (_SetData)                             ;[INF] 3, 1
+ 1294  1294 000BE  14                    movw    de,ax                                           ;[INF] 1, 1
+ 1295  1295 000BF  62                    mov     a,c                                             ;[INF] 1, 1
+ 1296  1296 000C0  99                    mov     [de],a                                          ;[INF] 1, 1
+ 1297  1297                      ; line   205
+ 1298  1298                      $DGL    0,14
+ 1299  1299 000C1                ??ef_EEL_Read:
+ 1300  1300 000C1  C6                    pop     hl                                              ;[INF] 1, 1
+ 1301  1301 000C2  D7                    ret                                                     ;[INF] 1, 6
+ 1302  1302 000C3                ??ee_EEL_Read:
+ 1303  1303                      ; line   208
+ 1304  1304 000C3                _EEL_Stop:
+ 1305  1305                      $DGL    1,183
+ 1306  1306 000C3                ??bf_EEL_Stop:
+ 1307  1307                      ; line   209
+ 1308  1308                      $DGL    0,2
+ 1309  1309 000C3 RCF030007              mov     !_dtyEelReq+3,#07H      ; 7                     ;[INF] 4, 1
+ 1310  1310                      ; line   210
+ 1311  1311                      $DGL    0,3
+ 1312  1312 000C7 RFC000000              call    !!_EEL_BusyCheck                                ;[INF] 4, 3
+ 1313  1313                      ; line   212
+ 1314  1314                      $DGL    0,5
+ 1315  1315 000CB RFC000000              call    !!_EEL_Close                                    ;[INF] 4, 3
+ 1316  1316                      ; line   213
+ 1317  1317                      $DGL    0,6
+ 1318  1318 000CF REC000000              br      !!_FDL_Close                                    ;[INF] 4, 3
+ 1319  1319 000D3                ??ef_EEL_Stop:
+ 1320  1320 000D3                ??ee_EEL_Stop:
+ 1321  1321                      
+ 1322  1322 -----                @@CODE  CSEG    BASE
+ 1323  1323                      
+ 1324  1324 -----                @@BASE  CSEG    BASE
+ 1325  1325                              END
+ 1326  1326                      
+ 1327  1327                      
+ 1328  1328                      ; *** Code Information ***
+ 1329  1329                      ;
+ 1330  1330                      ; $FILE D:\THEinus_CK\1. ING\3. MCU CHANGE\3. IS-11D_RENESAS\PROGRAM\IS-11D_REN
+ 1331  1331                      ;       ESAS\Source\smprl78\C\r_eel_sample_c.c
+ 1332  1332                      ;
+ 1333  1333                      ; $FUNC EEL_BusyCheck(89)
+ 1334  1334                      ;       void=(void)
+ 1335  1335                      ;       CODE SIZE= 20 bytes, CLOCK_SIZE= 21 clocks, STACK_SIZE= 4 bytes
+ 1336  1336                      ;
+ 1337  1337                      ; $CALL EEL_Execute(90)
+ 1338  1338                      ;       void=(pointer:ax)
+ 1339  1339                      ;
+ 1340  1340                      ; $CALL EEL_Handler(95)
+ 1341  1341                      ;       void=(void)
+ 1342  1342                      ;
+ 1343  1343                      ; $FUNC EEL_init(101)
+ 1344  1344                      ;       void=(void)
+ 1345  1345                      ;       CODE SIZE= 86 bytes, CLOCK_SIZE= 63 clocks, STACK_SIZE= 4 bytes
+ 1346  1346                      ;
+ 1347  1347                      ; $CALL FDL_Init(114)
+ 1348  1348                      ;       bc=(pointer:ax,bc)
+ 1349  1349                      ;
+ 1350  1350                      ; $CALL FDL_Open(121)
+ 1351  1351                      ;       void=(void)
+ 1352  1352                      ;
+ 1353  1353                      ; $CALL EEL_Init(124)
+ 1354  1354                      ;       bc=(void)
+ 1355  1355                      ;
+ 1356  1356                      ; $CALL EEL_Open(132)
+ 1357  1357                      ;       void=(void)
+ 1358  1358                      ;
+ 1359  1359                      ; $CALL EEL_BusyCheck(142)
+ 1360  1360                      ;       void=(void)
+ 1361  1361                      ;
+ 1362  1362                      ; $CALL EEL_BusyCheck(150)
+ 1363  1363                      ;       void=(void)
+ 1364  1364                      ;
+ 1365  1365                      ; $FUNC EEL_Write(162)
+ 1366  1366                      ;       void=(char ID:x, char Data:[sp+6])
+ 1367  1367                      ;       CODE SIZE= 53 bytes, CLOCK_SIZE= 39 clocks, STACK_SIZE= 6 bytes
+ 1368  1368                      ;
+ 1369  1369                      ; $CALL EEL_BusyCheck(175)
+ 1370  1370                      ;       void=(void)
+ 1371  1371                      ;
+ 1372  1372                      ; $CALL EEL_BusyCheck(182)
+ 1373  1373                      ;       void=(void)
+ 1374  1374                      ;
+ 1375  1375                      ; $FUNC EEL_Read(192)
+ 1376  1376                      ;       void=(char ID:x)
+ 1377  1377                      ;       CODE SIZE= 36 bytes, CLOCK_SIZE= 26 clocks, STACK_SIZE= 6 bytes
+ 1378  1378                      ;
+ 1379  1379                      ; $CALL EEL_BusyCheck(202)
+ 1380  1380                      ;       void=(void)
+ 1381  1381                      ;
+ 1382  1382                      ; $FUNC EEL_Stop(208)
+ 1383  1383                      ;       void=(void)
+ 1384  1384                      ;       CODE SIZE= 16 bytes, CLOCK_SIZE= 10 clocks, STACK_SIZE= 4 bytes
+ 1385  1385                      ;
+ 1386  1386                      ; $CALL EEL_BusyCheck(210)
+ 1387  1387                      ;       void=(void)
+ 1388  1388                      ;
+ 1389  1389                      ; $CALL EEL_Close(212)
+ 1390  1390                      ;       void=(void)
+ 1391  1391                      ;
+ 1392  1392                      ; $CALL FDL_Close(213)
+ 1393  1393                      ;       void=(void)
+ 1394  1394                      
+ 1395  1395                      ; Target chip : R5F100LE
+ 1396  1396                      ; Device file : V1.14 
+
+Segment informations:
+
+ADRS  LEN      NAME
+
+00000 00000H.0 @@BITS
+00000 001B6H   @@CNST
+00000 00002H   @@R_INIT
+00000 00002H   @@INIT
+00000 0001AH   @@DATA
+00000 00000H   @@R_INIS
+00000 00000H   @@INIS
+00000 00000H   @@DATS
+00000 00000H   @@CNSTL
+00000 00000H   @@RLINIT
+00000 00000H   @@INITL
+00000 00000H   @@DATAL
+00000 00000H   @@CALT
+00000 000D3H   @@CODEL
+00000 00000H   @@CODE
+00000 00000H   @@BASE
+
+ Target chip : R5F100LE
+ Device file : V1.14
+Assembly complete,     0 error(s) and     0 warning(s) found. (    0)
+
